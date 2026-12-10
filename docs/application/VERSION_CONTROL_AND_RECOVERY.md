@@ -15,7 +15,20 @@ git tag --list
 git remote -v
 ```
 
-The initial release checkpoint is `v1.0-full-dashboard` on `backup/full-dashboard-v1`. The working feature branch is `feature/heat-risk-minimal-ui`. No remote is configured; no repository has been created and nothing has been pushed.
+The initial release checkpoint is `v1.0-full-dashboard` on `main` and `backup/full-dashboard-v1`. The development branch is `feature/heat-risk-minimal-ui`. The private GitHub repository `https://github.com/Abhishekrana-stay/urban-green-intelligence` is configured as `origin`; its private visibility was confirmed by the repository owner. The `main` and `backup/full-dashboard-v1` branches and annotated release tag were pushed at the release checkpoint. The development branch tracks `origin/feature/heat-risk-minimal-ui`.
+
+## GitHub remote backup
+
+The verified release checkpoint is commit `281b1875efc5e2eedebddfcf83ad85ca16feda19`. At the time the remote backup was verified, `main`, `backup/full-dashboard-v1`, and `feature/heat-risk-minimal-ui` all resolved to that commit. The annotated `v1.0-full-dashboard` tag points to the same commit. The release tag and backup branch are preserved; later development documentation commits belong only on the feature branch.
+
+Push a future feature-branch update with:
+
+```powershell
+git switch feature/heat-risk-minimal-ui
+git push origin feature/heat-risk-minimal-ui
+```
+
+Do not force-push the protected release refs. The GitHub repository contains the tracked source, configuration and documentation only; scientific datasets and trained model binaries remain in the separately verified local backup and are excluded from Git.
 
 To inspect the preserved release without changing the active branch:
 

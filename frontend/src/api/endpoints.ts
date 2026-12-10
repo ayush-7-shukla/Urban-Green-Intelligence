@@ -1,5 +1,5 @@
 import { qs, request } from './client'
-import type { Envelope, FeatureCollection, ForecastAvailability, ForecastMap, ForecastSummary, GridDetails, HistoricalRecord, ModelMetric, PredictionSample, Region, VegetationCell } from '../types/api'
+import type { Envelope, FeatureCollection, ForecastAvailability, ForecastMap, ForecastSummary, GridDetails, HistoricalRecord, HeatRiskAvailability, HeatRiskForecast, HeatRiskGridDetail, HeatRiskThresholds, ModelMetric, PredictionSample, Region, VegetationCell } from '../types/api'
 
 export const api = {
   ready: (signal?: AbortSignal) => request<Envelope<Record<string, unknown>>>('/ready', { signal }),
@@ -25,4 +25,11 @@ export const api = {
   hyperparameters: (signal?: AbortSignal) => request<Record<string, unknown>>('/models/hyperparameters', { signal }),
   sample: (filter: Record<string, string | number>, signal?: AbortSignal) => request<Envelope<PredictionSample[]>>(`/models/predictions/sample?${qs(filter)}`, { signal }),
   infer: (record_id: string, model_id: string, signal?: AbortSignal) => request<Envelope<Record<string, unknown>>>('/inference/archived', { method: 'POST', body: JSON.stringify({ record_id, model_id }), signal }),
+  heatRiskThresholds: (signal?: AbortSignal) => request<Envelope<HeatRiskThresholds>>('/heat-risk/thresholds', { signal }),
+  heatRiskAvailability: (filter: Record<string, string | number | undefined>, signal?: AbortSignal) => request<Envelope<HeatRiskAvailability[]>>(`/heat-risk/availability?${qs(filter)}`, { signal }),
+  heatRiskMap: (filter: Record<string, string | number | undefined>, signal?: AbortSignal) => request<Envelope<HeatRiskForecast>>(`/heat-risk/map?${qs(filter)}`, { signal }),
+  heatRiskSummary: (filter: Record<string, string | number | undefined>, signal?: AbortSignal) => request<Envelope<Omit<HeatRiskForecast, 'cells'>>>(`/heat-risk/summary?${qs(filter)}`, { signal }),
+  heatRiskGrid: (id: string, filter: Record<string, string | number | undefined>, signal?: AbortSignal) => request<Envelope<HeatRiskGridDetail>>(`/heat-risk/grid/${encodeURIComponent(id)}?${qs(filter)}`, { signal }),
+  heatRiskMetrics: (filter: Record<string, string | number | undefined>, signal?: AbortSignal) => request<Envelope<Record<string, unknown>>>(`/heat-risk/metrics?${qs(filter)}`, { signal }),
+  heatRiskConfusion: (filter: Record<string, string | number | undefined>, signal?: AbortSignal) => request<Envelope<Record<string, unknown>>>(`/heat-risk/confusion-matrix?${qs(filter)}`, { signal }),
 }

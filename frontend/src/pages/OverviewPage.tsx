@@ -1,49 +1,64 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useState } from 'react'
+import { useSearchParams } from 'react-router-dom'
+import { ArrowRight, Leaf, MapPinned, ThermometerSun } from 'lucide-react'
 import { Link } from 'react-router-dom'
-import { Activity, ArrowRight, ArrowUpRight, BarChart3, Clock3, Leaf, MapPinned, Satellite, Sparkles, ThermometerSun, Trees, Wifi } from 'lucide-react'
 import { useQuery } from '@tanstack/react-query'
 import { api } from '../api/endpoints'
-import type { ModelMetric } from '../types/api'
-import { MetricCard, SectionCard, DataBadge } from '../components/common/UI'
 import { ErrorState, LoadingState } from '../components/common/States'
+import { MetricCard, SectionCard } from '../components/common/UI'
 import { StudyRegionMap } from '../components/maps/Maps'
-import { ModelComparisonChart } from '../components/charts/Charts'
-import { count, number } from '../utils/format'
+import { count, localTime, number, percent } from '../utils/format'
 
+const names: Record<string, string> = { fri: 'FRI', clock_tower: 'Clock Tower', isbt: 'ISBT', rajpur: 'Rajpur', clement_town: 'Clement Town', rispana: 'Rispana' }
 export default function OverviewPage() {
-  const summary = useQuery({ queryKey: ['project-summary'], queryFn: ({ signal }) => api.summary(signal) })
-  const regions = useQuery({ queryKey: ['regions'], queryFn: ({ signal }) => api.regions(signal) })
-  const map = useQuery({ queryKey: ['region-geometry'], queryFn: ({ signal }) => api.regionGeo(signal), staleTime: Infinity })
-  const comparison = useQuery({ queryKey: ['model-comparison'], queryFn: ({ signal }) => api.comparison(signal) })
-  const historyLST = useQuery({ queryKey: ['historical-lst-count'], queryFn: ({ signal }) => api.historical('lst', { frequency: 'acquisition' }, signal), staleTime: Infinity })
-  const [selected, setSelected] = useState('')
-  const data = summary.data?.data
-  const appData = data?.application_data as Record<string, unknown> | undefined
-  const histRows = historyLST.data?.data ?? []
-  const lstCellRows = histRows.reduce((sum, row) => sum + Number(row.accepted_rows ?? 0), 0)
-  const modelMetrics = useMemo(() => (comparison.data?.metrics ?? []) as ModelMetric[], [comparison.data])
-  if (summary.isLoading || regions.isLoading || map.isLoading) return <LoadingState label="Loading verified project overview…" />
-  if (summary.isError || regions.isError || map.isError) return <ErrorState error={summary.error || regions.error || map.error} retry={() => { summary.refetch(); regions.refetch(); map.refetch() }} />
-  const registered = Array.isArray(data?.forecasting_methods) ? data.forecasting_methods : []
-  const overviewActions = [
-    { to: '/forecast', title: 'Explore LST forecasts', copy: 'Compare archived surface-temperature scenarios.', icon: ThermometerSun, tint: 'mint' },
-    { to: '/vegetation', title: 'Monitor vegetation', copy: 'Explore accepted satellite index observations.', icon: Leaf, tint: 'leaf' },
-    { to: '/models', title: 'Compare AI models', copy: 'Review validation metrics and temporal evaluation.', icon: BarChart3, tint: 'violet' },
-    { to: '/prediction-lab', title: 'Run archived inference', copy: 'Replay saved models on an approved validation record.', icon: Sparkles, tint: 'amber' },
-  ]
-  return <div className="page-stack">
-    <section className="hero-overview"><div className="hero-copy"><div className="eyebrow light"><span className="pulse-dot" /> SATELLITE-POWERED ENVIRONMENTAL INTELLIGENCE</div><h1>Urban Green<br /><em>Intelligence</em></h1><p>Explore surface temperature, vegetation patterns and archived model results across six Dehradun study regions.</p><div className="hero-meta"><span><MapPinned size={15} /> Dehradun, Uttarakhand</span><span><Clock3 size={15} /> Historical archive through May 2026</span></div></div><div className="hero-orbit"><div className="orbit orbit-one" /><div className="orbit orbit-two" /><div className="hero-satellite"><Satellite size={31} /></div><div className="hero-leaf"><Trees size={28} /></div><div className="hero-tag"><span>100 m</span><small>grid resolution</small></div></div><div className="hero-archive"><Wifi size={14} /> ARCHIVED RESEARCH DATA</div></section>
+  const [searchParams] = useSearchParams()
+  const [region, setRegion] = useState(searchParams.get('region') || 'clement_town')
+  const regions = useQuery({ queryKey: ['regions'], queryFn: ({ signal }) => api.regions(signal), staleTime: Infinity })
+  const boundaries = useQuery({ queryKey: ['region-geometry'], queryFn: ({ signal }) => api.regionGeo(signal), staleTime: Infinity })
+  const availability = useQuery({ queryKey: ['heat-risk-availability', region, 'ridge_regression', 24], queryFn: ({ signal }) => api.heatRiskAvailability({ region, model: 'ridge_regression', horizon_hours: 24 }, signal) })
+  const choices = availability.data?.data ?? []
+  const [selection, setSelection] = useState('')
+  useEffect(() => {
+    if (choices.some(row => `${row.target_acquisition_time_utc}|${row.forecast_issue_time_utc}` === selection)) return
+    const target = choices.find(row => row.target_acquisition_time_utc.startsWith('2026-05-17')) ?? choices.at(-1)
+    setSelection(target ? `${target.target_acquisition_time_utc}|${target.forecast_issue_time_utc}` : '')
+  }, [choices, selection])
+  const chosen = choices.find(row => `${row.target_acquisition_time_utc}|${row.forecast_issue_time_utc}` === selection)
+  const filter = chosen ? { region, model: 'ridge_regression', horizon_hours: 24, target_acquisition_time_utc: chosen.target_acquisition_time_utc, forecast_issue_time_utc: chosen.forecast_issue_time_utc } : null
+  const heat = useQuery({ queryKey: ['heat-risk-overview', region, selection], queryFn: ({ signal }) => api.heatRiskSummary(filter!, signal), enabled: Boolean(filter) })
+  const vegetationDates = useQuery({ queryKey: ['vegetation-dates-overview', 'fri'], queryFn: ({ signal }) => api.vegetationAvailability('fri', signal), staleTime: Infinity })
+  const vegDate = vegetationDates.data?.data.at(-1)?.observation_date ?? ''
+  const vegetation = useQuery({ queryKey: ['vegetation-overview', 'fri', vegDate], queryFn: ({ signal }) => api.vegetationMap('fri', vegDate, 'NDVI', signal), enabled: Boolean(vegDate) })
+  const vegCells = vegetation.data?.data.cells ?? []
+  const validVeg = vegCells.flatMap(cell => typeof cell.value === 'number' && Number.isFinite(cell.value) ? [cell.value] : [])
+  const vegMean = validVeg.length ? validVeg.reduce((sum, value) => sum + value, 0) / validVeg.length : null
+  const data = heat.data?.data
+  const total = data?.counts.classified_cells || 1
+  const regionName = names[region] ?? region
+  if (regions.isLoading || boundaries.isLoading) return <LoadingState label="Loading study overview…" />
+  if (regions.isError || boundaries.isError) return <ErrorState error={regions.error || boundaries.error} retry={() => { regions.refetch(); boundaries.refetch() }} />
+  return <div className="page-stack overview-minimal">
+    <div className="overview-welcome"><div><span className="eyebrow">URBAN GREEN INTELLIGENCE · DEHRADUN</span><h1>See where the surface is warmer.</h1><p>Explore archived surface heat-risk categories and satellite vegetation observations across six study regions.</p></div><Link to={`/heat-risk?region=${region}`} className="button button-primary">Open Heat Risk Forecast <ArrowRight size={16} /></Link></div>
+    <div className="metric-grid overview-minimal-kpis">
+      <MetricCard label="Study regions" value="6" caption="Across Dehradun" icon={<MapPinned size={18} />} />
+      <MetricCard label="Monitored grid cells" value="2,400" caption="Authoritative 100 m grid" icon={<MapPinned size={18} />} />
+      <MetricCard label="Selected forecast coverage" value={data ? percent(data.coverage.classification_coverage_pct) : availability.isLoading ? '…' : 'Unavailable'} caption={data ? `${regionName} · Ridge · 24 h` : 'Select a region below'} icon={<ThermometerSun size={18} />} />
+      <MetricCard label="Vegetation snapshot · FRI" value={vegDate || 'Loading'} caption={vegDate ? `NDVI · ${vegDate} · ${count(vegCells.length)} cells` : 'No accepted observation'} icon={<Leaf size={18} />} />
+    </div>
 
-    <div className="metric-grid overview-kpis"><MetricCard label="Study regions" value={count(data?.study_region_count)} caption="Across Dehradun" icon={<MapPinned size={18} />} /><MetricCard label="Authoritative grid cells" value={count(data?.unique_grid_cell_count)} caption={`${number(data?.nominal_grid_resolution_m, 0)} m nominal resolution`} icon={<Activity size={18} />} /><MetricCard label="Nominal grid area" value={`${number(data?.nominal_total_grid_area_km2, 1)} km²`} caption="24.024 km² source region area" icon={<Trees size={18} />} /><MetricCard label="Forecast methods" value={count(registered.length || data?.forecasting_method_count)} caption={`${count(data?.trained_ML_model_count)} trained ML models`} icon={<BarChart3 size={18} />} /></div>
-
-    <div className="overview-main-grid"><SectionCard title="Study regions" subtitle="Authoritative Google Earth Engine boundaries · WGS84" action={<DataBadge tone="green">6 regions · 2,400 cells</DataBadge>} className="region-panel"><div className="overview-map-wrap">{map.data && <StudyRegionMap data={map.data} selectedSlug={selected} onSelect={setSelected} />}</div><div className="region-list">{(regions.data?.data ?? []).map(region => <div key={region.region_id} className={`region-pill ${selected === region.region_slug ? 'selected' : ''}`}><button type="button" className="region-select" aria-pressed={selected === region.region_slug} onClick={() => setSelected(region.region_slug)}><span className="region-dot" />{region.region_name}<small>{region.grid_cell_count} cells</small></button><Link to={`/forecast?region=${region.region_slug}`} aria-label={`Forecast ${region.region_name}`} title={`Forecast ${region.region_name}`}><ArrowUpRight size={14} /></Link><Link to={`/vegetation?region=${region.region_slug}`} aria-label={`Monitor vegetation ${region.region_name}`} title={`Monitor vegetation ${region.region_name}`}><Leaf size={14} /></Link></div>)}</div></SectionCard>
-      <SectionCard title="Validation model performance" subtitle="MAE by method · lower is better" action={<Link className="plain-link" to="/models">Full analysis <ArrowRight size={14} /></Link>} className="overview-chart-panel">{comparison.isLoading ? <LoadingState label="Loading saved validation metrics…" /> : comparison.isError ? <ErrorState error={comparison.error} retry={() => comparison.refetch()} /> : <><ModelComparisonChart rows={modelMetrics} metric="MAE_Celsius" /><div className="model-callouts"><div><span className="callout-mark forest" /><p><strong>Climatology</strong><small>Strongest overall validation benchmark</small></p></div><div><span className="callout-mark leaf" /><p><strong>XGBoost</strong><small>Lowest row-level MAE among trained ML models</small></p></div></div><Link className="button button-secondary full-width" to="/models">Explore model analytics <ArrowRight size={16} /></Link></>}</SectionCard></div>
-
-    <div className="dataset-strip"><div className="dataset-intro"><span className="eyebrow">VERIFIED APPLICATION DATA</span><h2>One shared view of<br />the local environment.</h2><p>Prepared satellite and archived forecast products, joined to the permanent 100 m analysis grid.</p></div><div className="dataset-stats"><div><Leaf size={18} /><strong>{count(appData?.accepted_vegetation_observations)}</strong><span>accepted Sentinel-2 grid observations</span></div><div><ThermometerSun size={18} /><strong>{historyLST.isLoading ? '…' : count(lstCellRows)}</strong><span>accepted historical Landsat grid observations</span></div><div><Activity size={18} /><strong>{count(appData?.archived_validation_prediction_rows)}</strong><span>method-specific validation rows</span></div><div><Clock3 size={18} /><strong>{Array.isArray(data?.forecast_horizons_hours) ? data.forecast_horizons_hours.join(' · ') : '—'} h</strong><span>archived forecast horizons</span></div></div></div>
-
-    <SectionCard title="Research pipeline" subtitle="Verified project sources → prepared local artifacts → dashboard insights" className="pipeline-card"><div className="pipeline-flow">{[{ icon: Satellite, title: 'Satellite & weather', text: 'Sentinel-2 · Landsat 8/9 · ERA5 · ECMWF IFS' }, { icon: Activity, title: 'Quality control', text: 'Cloud, product and availability checks' }, { icon: MapPinned, title: '100 m grid', text: 'Authoritative region and cell geometry' }, { icon: BarChart3, title: 'Prepared analysis', text: 'Historical summaries and saved ML evaluation' }, { icon: Sparkles, title: 'Local dashboard', text: 'Archived maps, model analytics and replay' }].map((s, i, a) => <div className="pipeline-step" key={s.title}><div className="pipeline-icon"><s.icon size={19} /></div><strong>{s.title}</strong><span>{s.text}</span>{i < a.length - 1 && <i className="pipeline-arrow">→</i>}</div>)}</div><p className="pipeline-note">Products were processed upstream and are served from the verified local application package. The dashboard does not query Earth Engine or live weather services.</p></SectionCard>
-
-    <div className="quick-actions">{overviewActions.map(a => <Link to={a.to} className="quick-action" key={a.to}><span className={`quick-icon ${a.tint}`}><a.icon size={19} /></span><div><strong>{a.title}</strong><small>{a.copy}</small></div><ArrowRight size={16} /></Link>)}</div>
-    <div className="science-note"><div><span className="eyebrow">SCIENTIFIC SCOPE</span><p>This prototype analyzes daytime clear-sky Landsat land surface temperature and satellite spectral indices. LST is not air temperature or an independently validated human heat-risk measure. Final held-out test data remain locked.</p></div><Link to="/historical">Methodology & history <ArrowUpRight size={14} /></Link></div>
+    <div className="overview-minimal-grid">
+      <SectionCard title="Heat Risk Forecast" subtitle={data ? `${data.region} · Ridge Regression · 24-hour horizon · target ${localTime(data.target_acquisition_time_utc)} IST` : 'Archived validation example'} action={<Link className="plain-link" to={`/heat-risk?region=${region}`}>Open forecast <ArrowRight size={14} /></Link>} className="overview-risk-card">
+        {heat.isLoading || availability.isLoading ? <LoadingState label="Loading archived heat-risk summary…" /> : heat.isError ? <ErrorState error={heat.error} retry={() => heat.refetch()} /> : data && <>
+          <div className="overview-risk-counts"><div className="low"><span>Low</span><strong>{count(data.counts.low)}</strong></div><div className="moderate"><span>Moderate</span><strong>{count(data.counts.moderate)}</strong></div><div className="high"><span>High</span><strong>{count(data.counts.high)}</strong></div></div>
+          <div className="overview-risk-bar" role="img" aria-label={`Category distribution: ${data.counts.low} low, ${data.counts.moderate} moderate, ${data.counts.high} high`}><i className="low" style={{ width: `${data.counts.low / total * 100}%` }} /><i className="moderate" style={{ width: `${data.counts.moderate / total * 100}%` }} /><i className="high" style={{ width: `${data.counts.high / total * 100}%` }} /></div>
+          <div className="overview-risk-scope"><span>{count(data.counts.classified_cells)} of {count(data.counts.total_assigned_grid_cells)} assigned cells classified</span><span>{data.season} seasonal thresholds</span></div>
+          <p className="overview-scope-note">Relative surface heat risk from predicted Landsat surface temperature. Not a human health-risk score.</p>
+        </>}
+      </SectionCard>
+      <SectionCard title="Study regions" subtitle="Select a boundary to update the archived heat-risk summary." className="overview-region-card"><div className="overview-map-wrap"><StudyRegionMap data={boundaries.data!} selectedSlug={region} onSelect={setRegion} /></div><div className="overview-region-links">{(regions.data?.data ?? []).map(item => <button key={item.region_slug} className={region === item.region_slug ? 'active' : ''} onClick={() => setRegion(item.region_slug)}>{item.region_name}<small>{item.grid_cell_count}</small></button>)}</div></SectionCard>
+    </div>
+    <SectionCard title="Vegetation snapshot" subtitle={`NDVI indicates spectral vegetation greenness · FRI · ${vegDate || 'selected observation date'}`} action={<Link className="plain-link" to="/vegetation?region=fri">Open vegetation monitoring <ArrowRight size={14} /></Link>} className="overview-vegetation-card">
+      {vegetation.isLoading ? <LoadingState label="Loading accepted NDVI observation…" /> : vegetation.isError ? <ErrorState error={vegetation.error} retry={() => vegetation.refetch()} /> : <div className="overview-veg-summary"><div><span>Mean NDVI</span><strong>{number(vegMean, 3)}</strong></div><div><span>Grid coverage</span><strong>{percent(vegetation.data?.data.coverage.coverage_pct)}</strong></div><div><span>Observation date</span><strong>{vegDate || 'Unavailable'}</strong></div><span className="overview-veg-note">NDVI is not an exact vegetation coverage percentage.</span></div>}
+    </SectionCard>
   </div>
 }

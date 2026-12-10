@@ -11,7 +11,7 @@ class Settings:
     api_prefix: str = "/api/v1"
     api_version: str = "1.0.0"
     host: str = "127.0.0.1"
-    port: int = 8000
+    port: int = 8001
     allowed_origins: tuple[str, ...] = ("http://localhost:5173", "http://127.0.0.1:5173")
     logging_level: str = "INFO"
     cache_maxsize: int = 3
@@ -34,7 +34,7 @@ def get_settings() -> Settings:
     origins = tuple(x.strip() for x in os.getenv("UGI_ALLOWED_ORIGINS", "http://localhost:5173,http://127.0.0.1:5173").split(",") if x.strip())
     return Settings(project_root=root, api_prefix=os.getenv("UGI_API_PREFIX", "/api/v1"),
                     api_version=os.getenv("UGI_API_VERSION", "1.0.0"),
-                    host=os.getenv("UGI_HOST", "127.0.0.1"), port=int(os.getenv("UGI_PORT", "8000")),
+                    host=os.getenv("UGI_HOST", "127.0.0.1"), port=int(os.getenv("UGI_PORT", "8001")),
                     allowed_origins=origins, logging_level=os.getenv("UGI_LOG_LEVEL", "INFO"))
 
 

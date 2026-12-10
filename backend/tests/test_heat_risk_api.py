@@ -73,6 +73,9 @@ def test_grid_detail_returns_backend_category_thresholds_and_advanced_features()
         assert "NDVI" in technical["forecast_time_input_features"]
         assert technical["actual_is_retrospective_evaluation_only"] is True
         assert "observed_LST_Celsius_retrospective" in technical
+        assert technical["prediction_error_predicted_minus_observed_celsius"] == (
+            chosen["predicted_LST_Celsius"] - chosen["observed_LST_Celsius_retrospective"]
+        )
 
 
 def test_summary_metrics_confusion_and_invalid_selections():

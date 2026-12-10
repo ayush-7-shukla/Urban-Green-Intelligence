@@ -17,7 +17,7 @@ Open `http://127.0.0.1:5173/`. The Vite proxy sends `/api/*` and `/health` to `h
 .\.venv\Scripts\python.exe -m uvicorn backend.app.main:app --host 127.0.0.1 --port 8001
 ```
 
-The backend reads verified local project artifacts and saved Phase 2 models. It does not make external calls. This workstation already had an unidentified service bound to port 8000, so Phase 1C used 8001 and did not stop the other process. Change the proxy target in `vite.config.ts` if using a different backend port.
+The backend reads verified local project artifacts and saved Phase 2 models. It does not make external calls. The local source backend and Vite proxy use port 8001; port 8000 may be occupied by an unrelated service and is left untouched. If changing ports, update the backend UGI_PORT, scripts/start_backend.ps1, and vite.config.ts together.
 
 For a fixed API origin, copy `.env.example` to `.env.local` and set `VITE_API_BASE_URL` to `/api/v1` for the proxy or a local API URL. Do not put credentials in frontend variables.
 

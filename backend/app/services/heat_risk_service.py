@@ -127,6 +127,7 @@ def _summary(region_meta: dict, model_meta: dict, rows: pd.DataFrame, expected_i
                 "season": row.season, "p50_celsius": row.p50_celsius, "p90_celsius": row.p90_celsius,
                 "observed_LST_Celsius_retrospective": row.actual_LST_Celsius,
                 "observed_category_retrospective": row.observed_category, "NDVI": row.NDVI if hasattr(row, "NDVI") else None,
+                "prediction_error_predicted_minus_observed_celsius": float(row.predicted_LST_Celsius-row.actual_LST_Celsius) if pd.notna(row.predicted_LST_Celsius) and pd.notna(row.actual_LST_Celsius) else None,
             })
     pred_values = pd.to_numeric(pd.Series([cell["predicted_LST_Celsius"] for cell in cells]), errors="coerce")
     classified = [cell for cell in cells if cell["predicted_category"] in CATEGORIES]

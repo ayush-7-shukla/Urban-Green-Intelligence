@@ -76,3 +76,12 @@ The earlier Phase 1 approval gate above is historical and is superseded by the u
 - Frontend quality: strict TypeScript production build passed; focused Biome lint passed; 11 unit tests passed. Full project suite: 90 passed, 0 failed (one upstream Starlette/httpx deprecation warning).
 - Updated API/OpenAPI and Phase 1C user, developer, methodology and decision documents. Full historical collection is unchanged; no test rows/targets were used, no model was trained, and no held-out test result was accessed.
 - Phase 1C is ready for review. Stop before Phase 1D, deployment, full-history collection changes, or any ML/testing work that touches the held-out partition until explicitly approved.
+
+## Application Phase 2 — historical threshold calibration frozen (2026-12-10)
+
+- User explicitly authorized Heat Risk Classification and a minimal frontend redesign on `feature/heat-risk-minimal-ui`; preserved release tag/backup branch and main remain unchanged.
+- Verified the cutoff from frozen split metadata: earliest validation issue `2026-01-22T05:18:33.033Z`. No archived validation prediction rows or derived classification results were opened before calibration was frozen.
+- Used accepted annual Landsat LST only, requiring quality pass, finite temperature, acquisition strictly before cutoff, and `DATE_PRODUCT_GENERATED + 24 h` estimated availability strictly before cutoff. Collapsed duplicate grid/acquisition records by median.
+- Froze shared study-area P50/P90 with acquisition-balanced weights and weighted inverse empirical CDF. DJF: 18.8519/24.7212°C (40 acquisitions, 2,400 grids, 55,091 records); MAM: 35.0807/42.8132°C (36, 2,400, 66,389); SON: 26.1133/32.9403°C (29, 2,400, 46,135). JJA has 4 acquisitions and is unavailable under the minimum-five rule; JJA classifications must return `no_data`.
+- Added reproducible calibration code and cutoff/quantile/support tests. Focused tests: 6 passed. Artifacts and detailed support are under `data/app/heat_risk_v1/` and `reports/heat_risk_v1/`; methodology is documented in `docs/application/HEAT_RISK_METHODOLOGY.md`.
+- Next: inspect and classify archived validation forecasts only after committing the frozen calibration, then complete backend API/tests before frontend work. The held-out test remains locked; no model retraining or scientific source changes.

@@ -1,0 +1,50 @@
+[
+  {
+    "methodology_version": "heat-risk-v1.0.0",
+    "season": "DJF",
+    "season_months": "12,1,2",
+    "p50_celsius": 18.851882953596935,
+    "p90_celsius": 24.72121203348433,
+    "unweighted_p50_diagnostic_celsius": 19.427197377780914,
+    "unweighted_p90_diagnostic_celsius": 24.729281549713296,
+    "threshold_status": "supported",
+    "quantile_method": "acquisition-balanced weighted inverse empirical CDF; smallest value with cumulative weight >= q * total weight",
+    "acquisition_weight": "each acquisition has total weight 1; each collapsed grid observation within it receives 1 / acquisition_grid_count"
+  },
+  {
+    "methodology_version": "heat-risk-v1.0.0",
+    "season": "MAM",
+    "season_months": "3,4,5",
+    "p50_celsius": 35.080680915490625,
+    "p90_celsius": 42.813192051923366,
+    "unweighted_p50_diagnostic_celsius": 35.4709657257613,
+    "unweighted_p90_diagnostic_celsius": 43.07335737762376,
+    "threshold_status": "supported",
+    "quantile_method": "acquisition-balanced weighted inverse empirical CDF; smallest value with cumulative weight >= q * total weight",
+    "acquisition_weight": "each acquisition has total weight 1; each collapsed grid observation within it receives 1 / acquisition_grid_count"
+  },
+  {
+    "methodology_version": "heat-risk-v1.0.0",
+    "season": "JJA",
+    "season_months": "6,7,8",
+    "p50_celsius": null,
+    "p90_celsius": null,
+    "unweighted_p50_diagnostic_celsius": 44.16946868828673,
+    "unweighted_p90_diagnostic_celsius": 46.75349399047547,
+    "threshold_status": "insufficient_historical_support",
+    "quantile_method": "acquisition-balanced weighted inverse empirical CDF; smallest value with cumulative weight >= q * total weight",
+    "acquisition_weight": "each acquisition has total weight 1; each collapsed grid observation within it receives 1 / acquisition_grid_count"
+  },
+  {
+    "methodology_version": "heat-risk-v1.0.0",
+    "season": "SON",
+    "season_months": "9,10,11",
+    "p50_celsius": 26.113296549777022,
+    "p90_celsius": 32.94029000227768,
+    "unweighted_p50_diagnostic_celsius": 25.56365782215118,
+    "unweighted_p90_diagnostic_celsius": 31.999158608246212,
+    "threshold_status": "supported",
+    "quantile_method": "acquisition-balanced weighted inverse empirical CDF; smallest value with cumulative weight >= q * total weight",
+    "acquisition_weight": "each acquisition has total weight 1; each collapsed grid observation within it receives 1 / acquisition_grid_count"
+  }
+]

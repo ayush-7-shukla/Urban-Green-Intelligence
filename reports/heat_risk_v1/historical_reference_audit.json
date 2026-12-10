@@ -1,0 +1,69 @@
+{
+  "source_partitions": 9,
+  "source_rows": 197463,
+  "quality_pass_rows": 197463,
+  "finite_lst_rows": 197463,
+  "valid_timestamp_rows": 197463,
+  "eligible_before_cutoff_rows": 174924,
+  "eligible_after_duplicate_collapse": 174924,
+  "duplicate_rows_collapsed": 0,
+  "source_artifacts": [
+    {
+      "artifact_id": "data/processed/landsat/historical_by_year/year=2018/landsat_2018_clean.parquet",
+      "sha256": "fdf7b7a4323d17aa378d36e046769ec046c1a3e899653ee03f57b627a5bcd874",
+      "file_size_bytes": 647819,
+      "source_rows_in_partition": 17491
+    },
+    {
+      "artifact_id": "data/processed/landsat/historical_by_year/year=2019/landsat_2019_clean.parquet",
+      "sha256": "8df3daddce795f268386764313fa44171c4d34f9218bece231cfa48ed05cb9ea",
+      "file_size_bytes": 530890,
+      "source_rows_in_partition": 13857
+    },
+    {
+      "artifact_id": "data/processed/landsat/historical_by_year/year=2020/landsat_2020_clean.parquet",
+      "sha256": "3d5e085f46c57d490e3333b3a90100fd5a06ddf07bb75b6685184f349d94c054",
+      "file_size_bytes": 484467,
+      "source_rows_in_partition": 11971
+    },
+    {
+      "artifact_id": "data/processed/landsat/historical_by_year/year=2021/landsat_2021_clean.parquet",
+      "sha256": "61eacdf04e2efebcb301af0e14380da40b46ff420c78eb4732994b343bf73a70",
+      "file_size_bytes": 652432,
+      "source_rows_in_partition": 17482
+    },
+    {
+      "artifact_id": "data/processed/landsat/historical_by_year/year=2022/landsat_2022_clean.parquet",
+      "sha256": "810bf348897c041b18bea9607be85cfd4c8a0cceee9a1b76ba6d223f9a3f2125",
+      "file_size_bytes": 1077967,
+      "source_rows_in_partition": 29553
+    },
+    {
+      "artifact_id": "data/processed/landsat/historical_by_year/year=2023/landsat_2023_clean.parquet",
+      "sha256": "34400506900b89f93f1fe6cc9a43a242c6a2ef4af54d83ce689eeb263fa1c4eb",
+      "file_size_bytes": 1029683,
+      "source_rows_in_partition": 29781
+    },
+    {
+      "artifact_id": "data/processed/landsat/historical_by_year/year=2024/landsat_2024_clean.parquet",
+      "sha256": "1fd1931ee7c7529965b21b87421c7d5b8d8efc872a8e9e487885fe88cf3b4c11",
+      "file_size_bytes": 1055213,
+      "source_rows_in_partition": 28387
+    },
+    {
+      "artifact_id": "data/processed/landsat/historical_by_year/year=2025/landsat_2025_clean.parquet",
+      "sha256": "648eaca1aa71fe277175439ec9e2fd37d570a6f29b401faf456e2d3f00608c39",
+      "file_size_bytes": 842248,
+      "source_rows_in_partition": 23944
+    },
+    {
+      "artifact_id": "data/processed/landsat/historical_by_year/year=2026/landsat_2026_clean.parquet",
+      "sha256": "f3cbb5aeaddba4866d266a986bfb3cadc4d11aad8a9a4a21ac0539246b40fdb5",
+      "file_size_bytes": 903150,
+      "source_rows_in_partition": 24997
+    }
+  ],
+  "quality_rule": "quality_pass is true and LST_Celsius is finite",
+  "availability_rule": "acquisition_time < cutoff and product_generated_ms + 24 hours < cutoff",
+  "duplicate_rule": "median LST per grid_id, region_id, region_name, exact acquisition_time, and season"
+}

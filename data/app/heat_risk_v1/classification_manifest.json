@@ -1,0 +1,522 @@
+{
+  "methodology_version": "heat-risk-v1.0.0",
+  "reference_cutoff_utc": "2026-01-22T05:18:33.033000+00:00",
+  "reference_cutoff_source": "data/final/splits/UGI_Split_Manifest.csv validation.earliest_issue (frozen split metadata)",
+  "reference_cutoff_independent_check": "matches the application archive minimum validation issue metadata; prediction rows were not used to determine cutoff",
+  "source_artifacts": [
+    {
+      "artifact_id": "data/processed/landsat/historical_by_year/year=2018/landsat_2018_clean.parquet",
+      "sha256": "fdf7b7a4323d17aa378d36e046769ec046c1a3e899653ee03f57b627a5bcd874",
+      "file_size_bytes": 647819,
+      "source_rows_in_partition": 17491
+    },
+    {
+      "artifact_id": "data/processed/landsat/historical_by_year/year=2019/landsat_2019_clean.parquet",
+      "sha256": "8df3daddce795f268386764313fa44171c4d34f9218bece231cfa48ed05cb9ea",
+      "file_size_bytes": 530890,
+      "source_rows_in_partition": 13857
+    },
+    {
+      "artifact_id": "data/processed/landsat/historical_by_year/year=2020/landsat_2020_clean.parquet",
+      "sha256": "3d5e085f46c57d490e3333b3a90100fd5a06ddf07bb75b6685184f349d94c054",
+      "file_size_bytes": 484467,
+      "source_rows_in_partition": 11971
+    },
+    {
+      "artifact_id": "data/processed/landsat/historical_by_year/year=2021/landsat_2021_clean.parquet",
+      "sha256": "61eacdf04e2efebcb301af0e14380da40b46ff420c78eb4732994b343bf73a70",
+      "file_size_bytes": 652432,
+      "source_rows_in_partition": 17482
+    },
+    {
+      "artifact_id": "data/processed/landsat/historical_by_year/year=2022/landsat_2022_clean.parquet",
+      "sha256": "810bf348897c041b18bea9607be85cfd4c8a0cceee9a1b76ba6d223f9a3f2125",
+      "file_size_bytes": 1077967,
+      "source_rows_in_partition": 29553
+    },
+    {
+      "artifact_id": "data/processed/landsat/historical_by_year/year=2023/landsat_2023_clean.parquet",
+      "sha256": "34400506900b89f93f1fe6cc9a43a242c6a2ef4af54d83ce689eeb263fa1c4eb",
+      "file_size_bytes": 1029683,
+      "source_rows_in_partition": 29781
+    },
+    {
+      "artifact_id": "data/processed/landsat/historical_by_year/year=2024/landsat_2024_clean.parquet",
+      "sha256": "1fd1931ee7c7529965b21b87421c7d5b8d8efc872a8e9e487885fe88cf3b4c11",
+      "file_size_bytes": 1055213,
+      "source_rows_in_partition": 28387
+    },
+    {
+      "artifact_id": "data/processed/landsat/historical_by_year/year=2025/landsat_2025_clean.parquet",
+      "sha256": "648eaca1aa71fe277175439ec9e2fd37d570a6f29b401faf456e2d3f00608c39",
+      "file_size_bytes": 842248,
+      "source_rows_in_partition": 23944
+    },
+    {
+      "artifact_id": "data/processed/landsat/historical_by_year/year=2026/landsat_2026_clean.parquet",
+      "sha256": "f3cbb5aeaddba4866d266a986bfb3cadc4d11aad8a9a4a21ac0539246b40fdb5",
+      "file_size_bytes": 903150,
+      "source_rows_in_partition": 24997
+    }
+  ],
+  "source_hashes": [
+    {
+      "artifact_id": "data/processed/landsat/historical_by_year/year=2018/landsat_2018_clean.parquet",
+      "sha256": "fdf7b7a4323d17aa378d36e046769ec046c1a3e899653ee03f57b627a5bcd874"
+    },
+    {
+      "artifact_id": "data/processed/landsat/historical_by_year/year=2019/landsat_2019_clean.parquet",
+      "sha256": "8df3daddce795f268386764313fa44171c4d34f9218bece231cfa48ed05cb9ea"
+    },
+    {
+      "artifact_id": "data/processed/landsat/historical_by_year/year=2020/landsat_2020_clean.parquet",
+      "sha256": "3d5e085f46c57d490e3333b3a90100fd5a06ddf07bb75b6685184f349d94c054"
+    },
+    {
+      "artifact_id": "data/processed/landsat/historical_by_year/year=2021/landsat_2021_clean.parquet",
+      "sha256": "61eacdf04e2efebcb301af0e14380da40b46ff420c78eb4732994b343bf73a70"
+    },
+    {
+      "artifact_id": "data/processed/landsat/historical_by_year/year=2022/landsat_2022_clean.parquet",
+      "sha256": "810bf348897c041b18bea9607be85cfd4c8a0cceee9a1b76ba6d223f9a3f2125"
+    },
+    {
+      "artifact_id": "data/processed/landsat/historical_by_year/year=2023/landsat_2023_clean.parquet",
+      "sha256": "34400506900b89f93f1fe6cc9a43a242c6a2ef4af54d83ce689eeb263fa1c4eb"
+    },
+    {
+      "artifact_id": "data/processed/landsat/historical_by_year/year=2024/landsat_2024_clean.parquet",
+      "sha256": "1fd1931ee7c7529965b21b87421c7d5b8d8efc872a8e9e487885fe88cf3b4c11"
+    },
+    {
+      "artifact_id": "data/processed/landsat/historical_by_year/year=2025/landsat_2025_clean.parquet",
+      "sha256": "648eaca1aa71fe277175439ec9e2fd37d570a6f29b401faf456e2d3f00608c39"
+    },
+    {
+      "artifact_id": "data/processed/landsat/historical_by_year/year=2026/landsat_2026_clean.parquet",
+      "sha256": "f3cbb5aeaddba4866d266a986bfb3cadc4d11aad8a9a4a21ac0539246b40fdb5"
+    }
+  ],
+  "season_definitions": {
+    "DJF": [
+      12,
+      1,
+      2
+    ],
+    "MAM": [
+      3,
+      4,
+      5
+    ],
+    "JJA": [
+      6,
+      7,
+      8
+    ],
+    "SON": [
+      9,
+      10,
+      11
+    ]
+  },
+  "season_timezone": "Asia/Kolkata local acquisition month",
+  "percentiles": {
+    "P50": 0.5,
+    "P90": 0.9
+  },
+  "weighting_method": "Each eligible acquisition has equal total weight; each median-collapsed grid-acquisition observation within an acquisition receives equal share of that acquisition weight.",
+  "weighted_quantile_convention": "weighted inverse empirical CDF: smallest observed value whose cumulative weight is greater than or equal to q times total weight; stable mergesort for ties",
+  "deduplication_method": "Median LST for duplicate records sharing grid_id, region_id, region_name and exact acquisition timestamp, after quality and temporal eligibility filtering.",
+  "quality_and_temporal_eligibility": "quality_pass is true and LST_Celsius is finite; acquisition_time < cutoff and product_generated_ms + 24 hours < cutoff",
+  "support_minimums": {
+    "distinct_acquisitions": 5,
+    "distinct_grid_cells": 100,
+    "accepted_grid_acquisition_observations": 500
+  },
+  "support": {
+    "minimum_support_rule": {
+      "distinct_acquisitions": 5,
+      "distinct_grid_cells": 100,
+      "accepted_grid_acquisition_observations": 500
+    },
+    "seasons": {
+      "DJF": {
+        "accepted_grid_acquisition_observations": 55091,
+        "distinct_acquisitions": 40,
+        "distinct_grid_cells": 2400,
+        "first_acquisition_utc": "2018-01-03T05:18:35.645000+00:00",
+        "last_acquisition_utc": "2026-01-09T05:18:33.058000+00:00",
+        "first_estimated_available_at_utc": "2020-08-24T14:01:56+00:00",
+        "last_estimated_available_at_utc": "2026-01-16T00:33:07+00:00",
+        "support_status": "supported"
+      },
+      "MAM": {
+        "accepted_grid_acquisition_observations": 66389,
+        "distinct_acquisitions": 36,
+        "distinct_grid_cells": 2400,
+        "first_acquisition_utc": "2018-03-08T05:18:05.478000+00:00",
+        "last_acquisition_utc": "2025-05-14T05:17:51.485000+00:00",
+        "first_estimated_available_at_utc": "2020-08-21T17:06:29+00:00",
+        "last_estimated_available_at_utc": "2025-05-29T23:43:22+00:00",
+        "support_status": "supported"
+      },
+      "JJA": {
+        "accepted_grid_acquisition_observations": 7309,
+        "distinct_acquisitions": 4,
+        "distinct_grid_cells": 2400,
+        "first_acquisition_utc": "2019-06-15T05:18:16.700000+00:00",
+        "last_acquisition_utc": "2024-06-12T05:17:31.381000+00:00",
+        "first_estimated_available_at_utc": "2020-08-29T17:13:23+00:00",
+        "last_estimated_available_at_utc": "2024-06-29T05:27:40+00:00",
+        "support_status": "insufficient_historical_support"
+      },
+      "SON": {
+        "accepted_grid_acquisition_observations": 46135,
+        "distinct_acquisitions": 29,
+        "distinct_grid_cells": 2400,
+        "first_acquisition_utc": "2018-10-02T05:18:11.954000+00:00",
+        "last_acquisition_utc": "2025-11-22T05:18:45.614000+00:00",
+        "first_estimated_available_at_utc": "2020-08-26T01:41:17+00:00",
+        "last_estimated_available_at_utc": "2025-12-03T18:53:45+00:00",
+        "support_status": "supported"
+      }
+    },
+    "study_area_support": {
+      "accepted_grid_acquisition_observations": 174924,
+      "distinct_acquisitions": 109,
+      "distinct_grid_cells": 2400,
+      "first_acquisition_utc": "2018-01-03T05:18:35.645000+00:00",
+      "last_acquisition_utc": "2026-01-09T05:18:33.058000+00:00",
+      "first_estimated_available_at_utc": "2020-08-21T17:06:29+00:00",
+      "last_estimated_available_at_utc": "2026-01-16T00:33:07+00:00"
+    },
+    "region_support": [
+      {
+        "season": "DJF",
+        "region_name": "Clement Town",
+        "accepted_grid_acquisition_observations": 11061,
+        "distinct_acquisitions": 33,
+        "distinct_grid_cells": 400,
+        "first_acquisition_utc": "2018-01-03T05:18:35.645000+00:00",
+        "last_acquisition_utc": "2026-01-09T05:18:33.058000+00:00",
+        "first_estimated_available_at_utc": "2020-08-24T14:01:56+00:00",
+        "last_estimated_available_at_utc": "2026-01-16T00:33:07+00:00"
+      },
+      {
+        "season": "DJF",
+        "region_name": "Clock Tower",
+        "accepted_grid_acquisition_observations": 10178,
+        "distinct_acquisitions": 27,
+        "distinct_grid_cells": 400,
+        "first_acquisition_utc": "2018-01-03T05:18:35.645000+00:00",
+        "last_acquisition_utc": "2026-01-09T05:18:33.058000+00:00",
+        "first_estimated_available_at_utc": "2020-08-24T14:01:56+00:00",
+        "last_estimated_available_at_utc": "2026-01-16T00:33:07+00:00"
+      },
+      {
+        "season": "DJF",
+        "region_name": "FRI",
+        "accepted_grid_acquisition_observations": 9560,
+        "distinct_acquisitions": 36,
+        "distinct_grid_cells": 400,
+        "first_acquisition_utc": "2018-01-03T05:18:35.645000+00:00",
+        "last_acquisition_utc": "2026-01-09T05:18:33.058000+00:00",
+        "first_estimated_available_at_utc": "2020-08-24T14:01:56+00:00",
+        "last_estimated_available_at_utc": "2026-01-16T00:33:07+00:00"
+      },
+      {
+        "season": "DJF",
+        "region_name": "ISBT",
+        "accepted_grid_acquisition_observations": 11113,
+        "distinct_acquisitions": 34,
+        "distinct_grid_cells": 400,
+        "first_acquisition_utc": "2018-01-03T05:18:35.645000+00:00",
+        "last_acquisition_utc": "2026-01-09T05:18:33.058000+00:00",
+        "first_estimated_available_at_utc": "2020-08-24T14:01:56+00:00",
+        "last_estimated_available_at_utc": "2026-01-16T00:33:07+00:00"
+      },
+      {
+        "season": "DJF",
+        "region_name": "Rajpur",
+        "accepted_grid_acquisition_observations": 2204,
+        "distinct_acquisitions": 18,
+        "distinct_grid_cells": 400,
+        "first_acquisition_utc": "2018-01-03T05:18:35.645000+00:00",
+        "last_acquisition_utc": "2025-12-24T05:18:42.718000+00:00",
+        "first_estimated_available_at_utc": "2020-08-24T14:01:56+00:00",
+        "last_estimated_available_at_utc": "2026-01-07T00:13:31+00:00"
+      },
+      {
+        "season": "DJF",
+        "region_name": "Rispana",
+        "accepted_grid_acquisition_observations": 10975,
+        "distinct_acquisitions": 30,
+        "distinct_grid_cells": 400,
+        "first_acquisition_utc": "2018-01-03T05:18:35.645000+00:00",
+        "last_acquisition_utc": "2026-01-09T05:18:33.058000+00:00",
+        "first_estimated_available_at_utc": "2020-08-24T14:01:56+00:00",
+        "last_estimated_available_at_utc": "2026-01-16T00:33:07+00:00"
+      },
+      {
+        "season": "MAM",
+        "region_name": "Clement Town",
+        "accepted_grid_acquisition_observations": 13159,
+        "distinct_acquisitions": 34,
+        "distinct_grid_cells": 400,
+        "first_acquisition_utc": "2018-03-08T05:18:05.478000+00:00",
+        "last_acquisition_utc": "2025-05-14T05:17:51.485000+00:00",
+        "first_estimated_available_at_utc": "2020-08-21T17:06:29+00:00",
+        "last_estimated_available_at_utc": "2025-05-29T23:43:22+00:00"
+      },
+      {
+        "season": "MAM",
+        "region_name": "Clock Tower",
+        "accepted_grid_acquisition_observations": 12284,
+        "distinct_acquisitions": 32,
+        "distinct_grid_cells": 400,
+        "first_acquisition_utc": "2018-03-08T05:18:05.478000+00:00",
+        "last_acquisition_utc": "2025-05-14T05:17:51.485000+00:00",
+        "first_estimated_available_at_utc": "2020-08-21T17:06:29+00:00",
+        "last_estimated_available_at_utc": "2025-05-29T23:43:22+00:00"
+      },
+      {
+        "season": "MAM",
+        "region_name": "FRI",
+        "accepted_grid_acquisition_observations": 11584,
+        "distinct_acquisitions": 33,
+        "distinct_grid_cells": 400,
+        "first_acquisition_utc": "2018-03-08T05:18:05.478000+00:00",
+        "last_acquisition_utc": "2025-05-14T05:17:51.485000+00:00",
+        "first_estimated_available_at_utc": "2020-08-21T17:06:29+00:00",
+        "last_estimated_available_at_utc": "2025-05-29T23:43:22+00:00"
+      },
+      {
+        "season": "MAM",
+        "region_name": "ISBT",
+        "accepted_grid_acquisition_observations": 12777,
+        "distinct_acquisitions": 33,
+        "distinct_grid_cells": 400,
+        "first_acquisition_utc": "2018-03-08T05:18:05.478000+00:00",
+        "last_acquisition_utc": "2025-05-14T05:17:51.485000+00:00",
+        "first_estimated_available_at_utc": "2020-08-21T17:06:29+00:00",
+        "last_estimated_available_at_utc": "2025-05-29T23:43:22+00:00"
+      },
+      {
+        "season": "MAM",
+        "region_name": "Rajpur",
+        "accepted_grid_acquisition_observations": 3689,
+        "distinct_acquisitions": 25,
+        "distinct_grid_cells": 400,
+        "first_acquisition_utc": "2018-03-08T05:18:05.478000+00:00",
+        "last_acquisition_utc": "2025-04-28T05:17:52.184000+00:00",
+        "first_estimated_available_at_utc": "2020-08-29T19:55:45+00:00",
+        "last_estimated_available_at_utc": "2025-05-09T00:09:23+00:00"
+      },
+      {
+        "season": "MAM",
+        "region_name": "Rispana",
+        "accepted_grid_acquisition_observations": 12896,
+        "distinct_acquisitions": 33,
+        "distinct_grid_cells": 400,
+        "first_acquisition_utc": "2018-03-08T05:18:05.478000+00:00",
+        "last_acquisition_utc": "2025-05-14T05:17:51.485000+00:00",
+        "first_estimated_available_at_utc": "2020-08-21T17:06:29+00:00",
+        "last_estimated_available_at_utc": "2025-05-29T23:43:22+00:00"
+      },
+      {
+        "season": "JJA",
+        "region_name": "Clement Town",
+        "accepted_grid_acquisition_observations": 1200,
+        "distinct_acquisitions": 3,
+        "distinct_grid_cells": 400,
+        "first_acquisition_utc": "2019-06-15T05:18:16.700000+00:00",
+        "last_acquisition_utc": "2024-06-12T05:17:31.381000+00:00",
+        "first_estimated_available_at_utc": "2020-08-29T17:13:23+00:00",
+        "last_estimated_available_at_utc": "2024-06-29T05:27:40+00:00"
+      },
+      {
+        "season": "JJA",
+        "region_name": "Clock Tower",
+        "accepted_grid_acquisition_observations": 1240,
+        "distinct_acquisitions": 4,
+        "distinct_grid_cells": 400,
+        "first_acquisition_utc": "2019-06-15T05:18:16.700000+00:00",
+        "last_acquisition_utc": "2024-06-12T05:17:31.381000+00:00",
+        "first_estimated_available_at_utc": "2020-08-29T17:13:23+00:00",
+        "last_estimated_available_at_utc": "2024-06-29T05:27:40+00:00"
+      },
+      {
+        "season": "JJA",
+        "region_name": "FRI",
+        "accepted_grid_acquisition_observations": 1263,
+        "distinct_acquisitions": 4,
+        "distinct_grid_cells": 400,
+        "first_acquisition_utc": "2019-06-15T05:18:16.700000+00:00",
+        "last_acquisition_utc": "2024-06-12T05:17:31.381000+00:00",
+        "first_estimated_available_at_utc": "2020-08-29T17:13:23+00:00",
+        "last_estimated_available_at_utc": "2024-06-29T05:27:40+00:00"
+      },
+      {
+        "season": "JJA",
+        "region_name": "ISBT",
+        "accepted_grid_acquisition_observations": 1200,
+        "distinct_acquisitions": 3,
+        "distinct_grid_cells": 400,
+        "first_acquisition_utc": "2019-06-15T05:18:16.700000+00:00",
+        "last_acquisition_utc": "2024-06-12T05:17:31.381000+00:00",
+        "first_estimated_available_at_utc": "2020-08-29T17:13:23+00:00",
+        "last_estimated_available_at_utc": "2024-06-29T05:27:40+00:00"
+      },
+      {
+        "season": "JJA",
+        "region_name": "Rajpur",
+        "accepted_grid_acquisition_observations": 1200,
+        "distinct_acquisitions": 3,
+        "distinct_grid_cells": 400,
+        "first_acquisition_utc": "2019-06-15T05:18:16.700000+00:00",
+        "last_acquisition_utc": "2024-06-12T05:17:31.381000+00:00",
+        "first_estimated_available_at_utc": "2020-08-29T17:13:23+00:00",
+        "last_estimated_available_at_utc": "2024-06-29T05:27:40+00:00"
+      },
+      {
+        "season": "JJA",
+        "region_name": "Rispana",
+        "accepted_grid_acquisition_observations": 1206,
+        "distinct_acquisitions": 4,
+        "distinct_grid_cells": 400,
+        "first_acquisition_utc": "2019-06-15T05:18:16.700000+00:00",
+        "last_acquisition_utc": "2024-06-12T05:17:31.381000+00:00",
+        "first_estimated_available_at_utc": "2020-08-29T17:13:23+00:00",
+        "last_estimated_available_at_utc": "2024-06-29T05:27:40+00:00"
+      },
+      {
+        "season": "SON",
+        "region_name": "Clement Town",
+        "accepted_grid_acquisition_observations": 9286,
+        "distinct_acquisitions": 25,
+        "distinct_grid_cells": 400,
+        "first_acquisition_utc": "2018-10-02T05:18:11.954000+00:00",
+        "last_acquisition_utc": "2025-11-22T05:18:45.614000+00:00",
+        "first_estimated_available_at_utc": "2020-08-26T01:41:17+00:00",
+        "last_estimated_available_at_utc": "2025-12-03T18:53:45+00:00"
+      },
+      {
+        "season": "SON",
+        "region_name": "Clock Tower",
+        "accepted_grid_acquisition_observations": 8117,
+        "distinct_acquisitions": 25,
+        "distinct_grid_cells": 400,
+        "first_acquisition_utc": "2019-10-21T05:18:50.999000+00:00",
+        "last_acquisition_utc": "2025-11-22T05:18:45.614000+00:00",
+        "first_estimated_available_at_utc": "2020-08-26T01:41:17+00:00",
+        "last_estimated_available_at_utc": "2025-12-03T18:53:45+00:00"
+      },
+      {
+        "season": "SON",
+        "region_name": "FRI",
+        "accepted_grid_acquisition_observations": 7735,
+        "distinct_acquisitions": 26,
+        "distinct_grid_cells": 400,
+        "first_acquisition_utc": "2019-10-21T05:18:50.999000+00:00",
+        "last_acquisition_utc": "2025-11-22T05:18:45.614000+00:00",
+        "first_estimated_available_at_utc": "2020-08-26T01:41:17+00:00",
+        "last_estimated_available_at_utc": "2025-12-03T18:53:45+00:00"
+      },
+      {
+        "season": "SON",
+        "region_name": "ISBT",
+        "accepted_grid_acquisition_observations": 9084,
+        "distinct_acquisitions": 26,
+        "distinct_grid_cells": 400,
+        "first_acquisition_utc": "2018-10-02T05:18:11.954000+00:00",
+        "last_acquisition_utc": "2025-11-22T05:18:45.614000+00:00",
+        "first_estimated_available_at_utc": "2020-08-26T01:41:17+00:00",
+        "last_estimated_available_at_utc": "2025-12-03T18:53:45+00:00"
+      },
+      {
+        "season": "SON",
+        "region_name": "Rajpur",
+        "accepted_grid_acquisition_observations": 2927,
+        "distinct_acquisitions": 20,
+        "distinct_grid_cells": 400,
+        "first_acquisition_utc": "2019-10-21T05:18:50.999000+00:00",
+        "last_acquisition_utc": "2025-11-22T05:18:45.614000+00:00",
+        "first_estimated_available_at_utc": "2020-08-26T07:54:49+00:00",
+        "last_estimated_available_at_utc": "2025-12-03T18:53:45+00:00"
+      },
+      {
+        "season": "SON",
+        "region_name": "Rispana",
+        "accepted_grid_acquisition_observations": 8986,
+        "distinct_acquisitions": 25,
+        "distinct_grid_cells": 400,
+        "first_acquisition_utc": "2018-10-02T05:18:11.954000+00:00",
+        "last_acquisition_utc": "2025-11-22T05:18:45.614000+00:00",
+        "first_estimated_available_at_utc": "2020-08-26T01:41:17+00:00",
+        "last_estimated_available_at_utc": "2025-12-03T18:53:45+00:00"
+      }
+    ]
+  },
+  "thresholds": [
+    {
+      "methodology_version": "heat-risk-v1.0.0",
+      "season": "DJF",
+      "season_months": "12,1,2",
+      "p50_celsius": 18.851882953596935,
+      "p90_celsius": 24.72121203348433,
+      "unweighted_p50_diagnostic_celsius": 19.427197377780914,
+      "unweighted_p90_diagnostic_celsius": 24.729281549713296,
+      "threshold_status": "supported",
+      "quantile_method": "acquisition-balanced weighted inverse empirical CDF; smallest value with cumulative weight >= q * total weight",
+      "acquisition_weight": "each acquisition has total weight 1; each collapsed grid observation within it receives 1 / acquisition_grid_count"
+    },
+    {
+      "methodology_version": "heat-risk-v1.0.0",
+      "season": "MAM",
+      "season_months": "3,4,5",
+      "p50_celsius": 35.080680915490625,
+      "p90_celsius": 42.813192051923366,
+      "unweighted_p50_diagnostic_celsius": 35.4709657257613,
+      "unweighted_p90_diagnostic_celsius": 43.07335737762376,
+      "threshold_status": "supported",
+      "quantile_method": "acquisition-balanced weighted inverse empirical CDF; smallest value with cumulative weight >= q * total weight",
+      "acquisition_weight": "each acquisition has total weight 1; each collapsed grid observation within it receives 1 / acquisition_grid_count"
+    },
+    {
+      "methodology_version": "heat-risk-v1.0.0",
+      "season": "JJA",
+      "season_months": "6,7,8",
+      "p50_celsius": null,
+      "p90_celsius": null,
+      "unweighted_p50_diagnostic_celsius": 44.16946868828673,
+      "unweighted_p90_diagnostic_celsius": 46.75349399047547,
+      "threshold_status": "insufficient_historical_support",
+      "quantile_method": "acquisition-balanced weighted inverse empirical CDF; smallest value with cumulative weight >= q * total weight",
+      "acquisition_weight": "each acquisition has total weight 1; each collapsed grid observation within it receives 1 / acquisition_grid_count"
+    },
+    {
+      "methodology_version": "heat-risk-v1.0.0",
+      "season": "SON",
+      "season_months": "9,10,11",
+      "p50_celsius": 26.113296549777022,
+      "p90_celsius": 32.94029000227768,
+      "unweighted_p50_diagnostic_celsius": 25.56365782215118,
+      "unweighted_p90_diagnostic_celsius": 31.999158608246212,
+      "threshold_status": "supported",
+      "quantile_method": "acquisition-balanced weighted inverse empirical CDF; smallest value with cumulative weight >= q * total weight",
+      "acquisition_weight": "each acquisition has total weight 1; each collapsed grid observation within it receives 1 / acquisition_grid_count"
+    }
+  ],
+  "classification_boundaries": {
+    "predicted_lst < P50": "low",
+    "P50 <= predicted_lst < P90": "moderate",
+    "predicted_lst >= P90": "high",
+    "missing_non_finite_unsupported_or_invalid": "no_data"
+  },
+  "limitations": [
+    "Categories describe predicted Landsat land-surface temperature relative to historical study-area conditions, not air temperature or independently validated human health risk.",
+    "Landsat scenes are clear-sky daytime snapshots and not daily maximum temperature.",
+    "Product generation plus 24 hours is a conservative estimated availability bound, not measured per-asset publication time.",
+    "Minimum support values are engineering safeguards, not externally validated scientific standards."
+  ]
+}

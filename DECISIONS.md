@@ -64,3 +64,5 @@ Local authoritative region/grid GeoJSONs and archived validation joins pass fina
 
 | D042 | Make Heat Risk Forecast the primary application feature and move model/evaluation detail under Research & Analytics | The primary audience needs interpretable categories and a map before ML diagnostics | Existing regression analytics and AI Prediction Lab remain accessible in the secondary section; technical inputs and distributions use progressive disclosure |
 | D043 | Leave JJA classification unavailable under the frozen historical-support gate | Four eligible JJA acquisitions do not satisfy the pre-set minimum of five | Return no_data rather than inventing thresholds or relaxing support after validation outcomes are known |
+
+| D044 | Push the tested Phase 2 implementation only to `feature/heat-risk-minimal-ui` and preserve the release refs | The user authorized the feature work and an existing private backup remote | Remote branch verification confirms the feature tip changed while `main`, backup branch and original annotated tag remain at the release commit; no merge or force push |

@@ -43,3 +43,14 @@ Source integrity: 128/128 SHA-256 checks passed, with locked test file verificat
 ## Limitations and readiness
 
 Categories are relative surface-temperature bins, not human health-risk estimates. JJA is unsupported. Validation uses seven independent target acquisitions and does not establish test-set or operational accuracy. Implementation and verification are complete for review; do not begin held-out testing, merging, or broader deployment without the relevant approval.
+
+## Git checkpoint and remote verification
+
+- Calibration: `2afa52c` (`feat: freeze acquisition-balanced heat risk thresholds`).
+- Backend/evaluation: `598fdad` (`feat: add archived heat risk API and evaluation`).
+- Frontend redesign: `b126e77` (`feat: redesign minimal heat risk application UI`).
+- Final integration: `bbbf586` (`docs: finalize heat risk phase 2 integration`).
+- Push to the user's private origin `https://github.com/Abhishekrana-stay/urban-green-intelligence` succeeded for `feature/heat-risk-minimal-ui`; `git ls-remote` verified it at `bbbf586c5aa38b4d3b207a32d903a43b12b6e1e4`.
+- Remote `main`, `backup/full-dashboard-v1`, and the peeled annotated `v1.0-full-dashboard` tag still resolve to the preserved release `281b1875efc5e2eedebddfcf83ad85ca16feda19`. No merge was performed.
+- Final integration checks: 106 Python tests, 11 frontend tests, strict TypeScript/production build and lint passed; source integrity 128/128 SHA-256 checks passed with locked test artifacts hashed only.
+- The user's previously verified backup at `E:\ugi_backups\ugi_major_project_full_20261210_215115` remains the 3,493/3,493-file recovery copy. No source artifacts were changed in this phase.

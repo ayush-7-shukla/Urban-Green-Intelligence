@@ -1,0 +1,5 @@
+model_name,training_runtime_seconds,model_size_bytes,resumed_saved_model,worker_limit
+linear_regression,0.243984199987608,2050,False,1
+ridge_regression,0.0702469999960158,1890,False,1
+random_forest,17.275734299997566,3882657,False,1
+xgboost,4.771244500007015,1957090,False,1

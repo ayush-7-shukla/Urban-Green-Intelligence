@@ -1,0 +1,3069 @@
+{
+  "app_data_version": "1.0.0",
+  "generated_at_utc": "2026-12-10T13:38:52.775867+00:00",
+  "root": "data/app/v1/",
+  "artifact_count": 79,
+  "manifest_excludes_own_checksum": true,
+  "test_isolation": "Locked test rows and targets were not opened or included.",
+  "artifacts": [
+    {
+      "relative_path": "charts/acquisition_coverage.csv",
+      "format": "csv",
+      "file_size_bytes": 70954,
+      "sha256": "c3458d3e5fc2d3664b8454fae883f1f36207d45120fc09ab58a33f15b824b15a",
+      "record_or_feature_count": 522,
+      "schema": [
+        "region_name",
+        "region_id",
+        "target_acquisition_time",
+        "forecast_issue_time",
+        "forecast_horizon_hours",
+        "model_name",
+        "available_grid_cells",
+        "rows",
+        "unique_record_ids",
+        "expected_grid_cells",
+        "missing_grid_cells",
+        "coverage_pct",
+        "target_date_utc",
+        "target_date_asia_kolkata"
+      ],
+      "source": "Phase 1/2 verified artifacts or existing grid metadata",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2026-01-25T05:18:33.033000+00:00",
+        "end_utc": "2026-05-17T05:17:34.218000+00:00"
+      },
+      "region_coverage": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rajpur",
+        "Rispana"
+      ],
+      "data_classification": "chart-ready data",
+      "contains_actual_validation_outcomes": true,
+      "test_isolation_status": "Test rows not opened; application historical cutoff is exclusive at 2026-05-25T00:00:00+00:00.",
+      "generated_at_utc": "2026-12-10T13:38:51.248836+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "charts/acquisition_performance.csv",
+      "format": "csv",
+      "file_size_bytes": 11611,
+      "sha256": "e7e2028ab4bf3ebc01bfd15cafaf47aa6cd4f255af8cc5cae5afe85972eaa130",
+      "record_or_feature_count": 42,
+      "schema": [
+        "model_name",
+        "target_acquisition_time",
+        "records",
+        "acquisitions",
+        "MAE_Celsius",
+        "RMSE_Celsius",
+        "R2",
+        "bias_pred_minus_actual_Celsius",
+        "median_absolute_error_Celsius",
+        "p90_absolute_error_Celsius",
+        "max_absolute_error_Celsius",
+        "within_1C_pct",
+        "within_2C_pct",
+        "within_3C_pct",
+        "acquisition_balanced_MAE_Celsius",
+        "acquisition_balanced_RMSE_Celsius"
+      ],
+      "source": "Phase 1/2 verified artifacts or existing grid metadata",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2026-01-25T05:18:33.033000+00:00",
+        "end_utc": "2026-05-17T05:17:34.218000+00:00"
+      },
+      "region_coverage": [
+        "FRI",
+        "Clock Tower",
+        "ISBT",
+        "Rajpur",
+        "Clement Town",
+        "Rispana"
+      ],
+      "data_classification": "chart-ready data",
+      "contains_actual_validation_outcomes": true,
+      "test_isolation_status": "Test rows not opened; application historical cutoff is exclusive at 2026-05-25T00:00:00+00:00.",
+      "generated_at_utc": "2026-12-10T13:38:51.264685+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "charts/actual_vs_predicted_sample.csv",
+      "format": "csv",
+      "file_size_bytes": 546101,
+      "sha256": "f5ae2dc14ab54cdd8b6ccf0df8b36bfa7405e93cd54221ea8f7e65ef5c9b582e",
+      "record_or_feature_count": 3000,
+      "schema": [
+        "record_id",
+        "grid_id",
+        "model_name",
+        "actual_LST_Celsius",
+        "predicted_LST_Celsius",
+        "signed_error_Celsius",
+        "forecast_horizon_hours",
+        "target_acquisition_time"
+      ],
+      "source": "Phase 1/2 verified artifacts or existing grid metadata",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2026-02-26T05:18:27.071000+00:00",
+        "end_utc": "2026-05-17T05:17:34.218000+00:00"
+      },
+      "region_coverage": [
+        "FRI",
+        "Clock Tower",
+        "ISBT",
+        "Rajpur",
+        "Clement Town",
+        "Rispana"
+      ],
+      "data_classification": "chart-ready data",
+      "contains_actual_validation_outcomes": true,
+      "test_isolation_status": "Test rows not opened; application historical cutoff is exclusive at 2026-05-25T00:00:00+00:00.",
+      "generated_at_utc": "2026-12-10T13:38:51.287806+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "charts/feature_importance.csv",
+      "format": "csv",
+      "file_size_bytes": 3943,
+      "sha256": "166f8ada66dc956156abcd1a550bb835a60b3fa83b02e1052540ea4f3c92ab08",
+      "record_or_feature_count": 52,
+      "schema": [
+        "model_name",
+        "feature",
+        "importance_type",
+        "importance",
+        "booster_feature_name"
+      ],
+      "source": "Phase 1/2 verified artifacts or existing grid metadata",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "status": "not time-indexed (static metadata or no single date range)"
+      },
+      "region_coverage": [
+        "FRI",
+        "Clock Tower",
+        "ISBT",
+        "Rajpur",
+        "Clement Town",
+        "Rispana"
+      ],
+      "data_classification": "chart-ready data",
+      "contains_actual_validation_outcomes": false,
+      "test_isolation_status": "No test data included.",
+      "generated_at_utc": "2026-12-10T13:38:51.292809+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "charts/historical_lst_trends.csv",
+      "format": "csv",
+      "file_size_bytes": 24448,
+      "sha256": "64645b32b2d380ab01c659ccc39fc47e984f698a1acbf7d404ceea817b07e65d",
+      "record_or_feature_count": 356,
+      "schema": [
+        "region_name",
+        "year",
+        "month",
+        "contributing_acquisitions",
+        "mean_acquisition_grid_count",
+        "mean_spatial_coverage_pct",
+        "LST_Celsius_mean_equal_acquisition",
+        "LST_Celsius_median_acquisition_mean"
+      ],
+      "source": "Phase 1/2 verified artifacts or existing grid metadata",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2018-01",
+        "end_utc": "2026-05"
+      },
+      "region_coverage": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rajpur",
+        "Rispana"
+      ],
+      "data_classification": "chart-ready data",
+      "contains_actual_validation_outcomes": false,
+      "test_isolation_status": "No test data included.",
+      "generated_at_utc": "2026-12-10T13:38:51.307626+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "charts/historical_vegetation_trends.csv",
+      "format": "csv",
+      "file_size_bytes": 92940,
+      "sha256": "768031eb90a1bebe89c2a0528433292ba586f5012d9434522c02582e5cbc7cc4",
+      "record_or_feature_count": 587,
+      "schema": [
+        "region_name",
+        "year",
+        "month",
+        "contributing_acquisitions",
+        "mean_acquisition_grid_count",
+        "mean_spatial_coverage_pct",
+        "NDVI_mean_equal_acquisition",
+        "NDVI_median_acquisition_mean",
+        "NDBI_mean_equal_acquisition",
+        "NDBI_median_acquisition_mean",
+        "NDWI_mean_equal_acquisition",
+        "NDWI_median_acquisition_mean"
+      ],
+      "source": "data/processed/sentinel2/historical_by_year/",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2018-01",
+        "end_utc": "2026-05"
+      },
+      "region_coverage": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rajpur",
+        "Rispana"
+      ],
+      "data_classification": "chart-ready data",
+      "contains_actual_validation_outcomes": false,
+      "test_isolation_status": "No test data included.",
+      "generated_at_utc": "2026-12-10T13:38:51.324515+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "charts/horizon_comparison.csv",
+      "format": "csv",
+      "file_size_bytes": 4803,
+      "sha256": "bc0cddc5ae73a0ccba562cc86ff2813447ce1e71e0878f35d5794cc0364ed796",
+      "record_or_feature_count": 18,
+      "schema": [
+        "model_name",
+        "forecast_horizon_hours",
+        "records",
+        "acquisitions",
+        "MAE_Celsius",
+        "RMSE_Celsius",
+        "R2",
+        "bias_pred_minus_actual_Celsius",
+        "median_absolute_error_Celsius",
+        "p90_absolute_error_Celsius",
+        "max_absolute_error_Celsius",
+        "within_1C_pct",
+        "within_2C_pct",
+        "within_3C_pct",
+        "acquisition_balanced_MAE_Celsius",
+        "acquisition_balanced_RMSE_Celsius"
+      ],
+      "source": "Phase 1/2 verified artifacts or existing grid metadata",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2026-01-25T05:18:33.033000+00:00",
+        "end_utc": "2026-05-17T05:17:34.218000+00:00",
+        "cohort": "external validation development cohort"
+      },
+      "region_coverage": [
+        "FRI",
+        "Clock Tower",
+        "ISBT",
+        "Rajpur",
+        "Clement Town",
+        "Rispana"
+      ],
+      "data_classification": "chart-ready data",
+      "contains_actual_validation_outcomes": true,
+      "test_isolation_status": "Test rows not opened; application historical cutoff is exclusive at 2026-05-25T00:00:00+00:00.",
+      "generated_at_utc": "2026-12-10T13:38:51.336740+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "charts/model_bias.csv",
+      "format": "csv",
+      "file_size_bytes": 258,
+      "sha256": "48f878a51dd0370b8d91f5c9528c3637ce9869c6de33e5da1481e56df5a82da9",
+      "record_or_feature_count": 6,
+      "schema": [
+        "model_name",
+        "bias_pred_minus_actual_Celsius"
+      ],
+      "source": "Phase 1/2 verified artifacts or existing grid metadata",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2026-01-25T05:18:33.033000+00:00",
+        "end_utc": "2026-05-17T05:17:34.218000+00:00",
+        "cohort": "external validation development cohort"
+      },
+      "region_coverage": [
+        "FRI",
+        "Clock Tower",
+        "ISBT",
+        "Rajpur",
+        "Clement Town",
+        "Rispana"
+      ],
+      "data_classification": "chart-ready data",
+      "contains_actual_validation_outcomes": true,
+      "test_isolation_status": "Test rows not opened; application historical cutoff is exclusive at 2026-05-25T00:00:00+00:00.",
+      "generated_at_utc": "2026-12-10T13:38:51.344738+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "charts/model_mae.csv",
+      "format": "csv",
+      "file_size_bytes": 231,
+      "sha256": "73b41841121c45149fde68d664d243f50fb38d8cd234c9e4bada40cc3064ff9b",
+      "record_or_feature_count": 6,
+      "schema": [
+        "model_name",
+        "MAE_Celsius"
+      ],
+      "source": "Phase 1/2 verified artifacts or existing grid metadata",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2026-01-25T05:18:33.033000+00:00",
+        "end_utc": "2026-05-17T05:17:34.218000+00:00",
+        "cohort": "external validation development cohort"
+      },
+      "region_coverage": [
+        "FRI",
+        "Clock Tower",
+        "ISBT",
+        "Rajpur",
+        "Clement Town",
+        "Rispana"
+      ],
+      "data_classification": "chart-ready data",
+      "contains_actual_validation_outcomes": true,
+      "test_isolation_status": "Test rows not opened; application historical cutoff is exclusive at 2026-05-25T00:00:00+00:00.",
+      "generated_at_utc": "2026-12-10T13:38:51.352816+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "charts/model_r2.csv",
+      "format": "csv",
+      "file_size_bytes": 227,
+      "sha256": "ca99ca6028fbf81f1e44d4535ca7b2f6eb6ffd6ce557923d6b9280060deb9343",
+      "record_or_feature_count": 6,
+      "schema": [
+        "model_name",
+        "R2"
+      ],
+      "source": "Phase 1/2 verified artifacts or existing grid metadata",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2026-01-25T05:18:33.033000+00:00",
+        "end_utc": "2026-05-17T05:17:34.218000+00:00",
+        "cohort": "external validation development cohort"
+      },
+      "region_coverage": [
+        "FRI",
+        "Clock Tower",
+        "ISBT",
+        "Rajpur",
+        "Clement Town",
+        "Rispana"
+      ],
+      "data_classification": "chart-ready data",
+      "contains_actual_validation_outcomes": true,
+      "test_isolation_status": "Test rows not opened; application historical cutoff is exclusive at 2026-05-25T00:00:00+00:00.",
+      "generated_at_utc": "2026-12-10T13:38:51.361925+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "charts/model_rmse.csv",
+      "format": "csv",
+      "file_size_bytes": 230,
+      "sha256": "715097b757a7bc54140f86000d6c83c8141a2542adede472ae8357f5c7e6cd95",
+      "record_or_feature_count": 6,
+      "schema": [
+        "model_name",
+        "RMSE_Celsius"
+      ],
+      "source": "Phase 1/2 verified artifacts or existing grid metadata",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2026-01-25T05:18:33.033000+00:00",
+        "end_utc": "2026-05-17T05:17:34.218000+00:00",
+        "cohort": "external validation development cohort"
+      },
+      "region_coverage": [
+        "FRI",
+        "Clock Tower",
+        "ISBT",
+        "Rajpur",
+        "Clement Town",
+        "Rispana"
+      ],
+      "data_classification": "chart-ready data",
+      "contains_actual_validation_outcomes": true,
+      "test_isolation_status": "Test rows not opened; application historical cutoff is exclusive at 2026-05-25T00:00:00+00:00.",
+      "generated_at_utc": "2026-12-10T13:38:51.372234+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "charts/phase1_vs_phase2_mae.csv",
+      "format": "csv",
+      "file_size_bytes": 485,
+      "sha256": "d72621741fe92a8c981050b09f272ef8539cbadb086147b121c631e83df0ffec",
+      "record_or_feature_count": 6,
+      "schema": [
+        "model_name",
+        "phase1_MAE_Celsius",
+        "phase2_MAE_Celsius",
+        "percentage_MAE_improvement"
+      ],
+      "source": "Phase 1/2 verified artifacts or existing grid metadata",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2026-01-25T05:18:33.033000+00:00",
+        "end_utc": "2026-05-17T05:17:34.218000+00:00",
+        "cohort": "external validation development cohort"
+      },
+      "region_coverage": [
+        "FRI",
+        "Clock Tower",
+        "ISBT",
+        "Rajpur",
+        "Clement Town",
+        "Rispana"
+      ],
+      "data_classification": "chart-ready data",
+      "contains_actual_validation_outcomes": true,
+      "test_isolation_status": "Test rows not opened; application historical cutoff is exclusive at 2026-05-25T00:00:00+00:00.",
+      "generated_at_utc": "2026-12-10T13:38:51.380987+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "charts/region_model_performance.csv",
+      "format": "csv",
+      "file_size_bytes": 9172,
+      "sha256": "b54ed5bcb7080e73176b5be75ee9b25a337d8ba4c4b72149786bd37f71ec7ef2",
+      "record_or_feature_count": 36,
+      "schema": [
+        "model_name",
+        "region_name",
+        "records",
+        "acquisitions",
+        "MAE_Celsius",
+        "RMSE_Celsius",
+        "R2",
+        "bias_pred_minus_actual_Celsius",
+        "median_absolute_error_Celsius",
+        "p90_absolute_error_Celsius",
+        "max_absolute_error_Celsius",
+        "within_1C_pct",
+        "within_2C_pct",
+        "within_3C_pct",
+        "acquisition_balanced_MAE_Celsius",
+        "acquisition_balanced_RMSE_Celsius"
+      ],
+      "source": "Phase 1/2 verified artifacts or existing grid metadata",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2026-01-25T05:18:33.033000+00:00",
+        "end_utc": "2026-05-17T05:17:34.218000+00:00",
+        "cohort": "external validation development cohort"
+      },
+      "region_coverage": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rajpur",
+        "Rispana"
+      ],
+      "data_classification": "chart-ready data",
+      "contains_actual_validation_outcomes": true,
+      "test_isolation_status": "Test rows not opened; application historical cutoff is exclusive at 2026-05-25T00:00:00+00:00.",
+      "generated_at_utc": "2026-12-10T13:38:51.392886+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "charts/regional_vegetation_comparison.csv",
+      "format": "csv",
+      "file_size_bytes": 1036,
+      "sha256": "164e8a3b4d04a5f7426896389e7ceb0c071b8dad6dcce67f2fb81418affdbb78",
+      "record_or_feature_count": 6,
+      "schema": [
+        "region_name",
+        "acquisitions",
+        "average_observed_cells",
+        "mean_NDVI",
+        "median_NDVI",
+        "mean_NDBI",
+        "median_NDBI",
+        "mean_NDWI",
+        "median_NDWI"
+      ],
+      "source": "data/processed/sentinel2/historical_by_year/",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "status": "not time-indexed (static metadata or no single date range)"
+      },
+      "region_coverage": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rajpur",
+        "Rispana"
+      ],
+      "data_classification": "chart-ready data",
+      "contains_actual_validation_outcomes": false,
+      "test_isolation_status": "No test data included.",
+      "generated_at_utc": "2026-12-10T13:38:51.401964+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "charts/residual_distribution.json",
+      "format": "json",
+      "file_size_bytes": 57931,
+      "sha256": "1a12c87271f5b6b8318bb4b3fa0ef89d62992673960ffd82f8b58e7227b15287",
+      "record_or_feature_count": 0,
+      "schema": [
+        "bin_width_Celsius",
+        "histogram_counts"
+      ],
+      "source": "Phase 1/2 verified artifacts or existing grid metadata",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2026-01-25T05:18:33.033000+00:00",
+        "end_utc": "2026-05-17T05:17:34.218000+00:00",
+        "cohort": "external validation development cohort"
+      },
+      "region_coverage": [
+        "FRI",
+        "Clock Tower",
+        "ISBT",
+        "Rajpur",
+        "Clement Town",
+        "Rispana"
+      ],
+      "data_classification": "chart-ready data",
+      "contains_actual_validation_outcomes": true,
+      "test_isolation_status": "Test rows not opened; application historical cutoff is exclusive at 2026-05-25T00:00:00+00:00.",
+      "generated_at_utc": "2026-12-10T13:38:51.410480+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "charts/temporal_cv_structure.csv",
+      "format": "csv",
+      "file_size_bytes": 2240,
+      "sha256": "d48816a06b9c7cdb02ef3ec596a98e211afde60d7051b679515c572751509c7a",
+      "record_or_feature_count": 3,
+      "schema": [
+        "fold_id",
+        "training_acquisition_dates",
+        "validation_acquisition_dates",
+        "training_rows",
+        "validation_rows",
+        "purged_acquisitions",
+        "purged_rows",
+        "latest_estimated_training_label_availability",
+        "earliest_validation_forecast_issue",
+        "temporal_clearance_hours",
+        "leakage_check_pass"
+      ],
+      "source": "Phase 1/2 verified artifacts or existing grid metadata",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "status": "not time-indexed (static metadata or no single date range)"
+      },
+      "region_coverage": [
+        "FRI",
+        "Clock Tower",
+        "ISBT",
+        "Rajpur",
+        "Clement Town",
+        "Rispana"
+      ],
+      "data_classification": "chart-ready data",
+      "contains_actual_validation_outcomes": false,
+      "test_isolation_status": "No test data included.",
+      "generated_at_utc": "2026-12-10T13:38:51.415642+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "charts/training_vs_validation_mae.csv",
+      "format": "csv",
+      "file_size_bytes": 415,
+      "sha256": "20e59da8d91df74acaf031eb48559c43ae5d0907d73efc2b51eedcb33fd48192",
+      "record_or_feature_count": 6,
+      "schema": [
+        "model_name",
+        "phase",
+        "training_MAE_Celsius",
+        "validation_MAE_Celsius"
+      ],
+      "source": "Phase 1/2 verified artifacts or existing grid metadata",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2026-01-25T05:18:33.033000+00:00",
+        "end_utc": "2026-05-17T05:17:34.218000+00:00",
+        "cohort": "external validation development cohort"
+      },
+      "region_coverage": [
+        "FRI",
+        "Clock Tower",
+        "ISBT",
+        "Rajpur",
+        "Clement Town",
+        "Rispana"
+      ],
+      "data_classification": "chart-ready data",
+      "contains_actual_validation_outcomes": true,
+      "test_isolation_status": "Test rows not opened; application historical cutoff is exclusive at 2026-05-25T00:00:00+00:00.",
+      "generated_at_utc": "2026-12-10T13:38:51.422186+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "config/application_metadata.json",
+      "format": "json",
+      "file_size_bytes": 1308,
+      "sha256": "c048a8aa6a3680ff7f31da667b8fbb897075d602c682ccd0e91a6b8957d065c7",
+      "record_or_feature_count": 0,
+      "schema": [
+        "app_data_version",
+        "application_mode",
+        "target",
+        "live_forecasts",
+        "test_included",
+        "limited_independent_acquisitions",
+        "spatial_rows_correlated",
+        "multiple_horizons_share_targets",
+        "summer_monsoon_coverage_limited",
+        "weather_inputs_coarse_grid",
+        "previous_satellite_inputs_may_be_stale",
+        "source_availability_timestamps_estimated",
+        "spatial_coverage_varies_by_acquisition",
+        "final_test_evaluation_pending",
+        "historical_climatology_outperforms_ML_on_validation",
+        "human_heat_health_risk_validated",
+        "causal_vegetation_cooling_established",
+        "geometry_export_status",
+        "recommended_demo_combination",
+        "strongest_overall_validation_method",
+        "recommended_experimental_ML_model",
+        "lowest_row_level_ML_validation_MAE"
+      ],
+      "source": "Phase 1/2 verified artifacts or existing grid metadata",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2026-05-17T05:17:34.218000+00:00",
+        "end_utc": "2026-05-17T05:17:34.218000+00:00"
+      },
+      "region_coverage": [
+        "Clement Town"
+      ],
+      "data_classification": "metadata",
+      "contains_actual_validation_outcomes": false,
+      "test_isolation_status": "No test data included.",
+      "generated_at_utc": "2026-12-10T13:38:51.428698+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "config/map_layers.json",
+      "format": "json",
+      "file_size_bytes": 4702,
+      "sha256": "23299e997a9b27a6186c648e9b24c97a8635362d46fdba6dcb9962715ec5f4bf",
+      "record_or_feature_count": 0,
+      "schema": [
+        "domain_method",
+        "layers"
+      ],
+      "source": "Phase 1/2 verified artifacts or existing grid metadata",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "status": "not time-indexed (static metadata or no single date range)"
+      },
+      "region_coverage": [
+        "FRI",
+        "Clock Tower",
+        "ISBT",
+        "Rajpur",
+        "Clement Town",
+        "Rispana"
+      ],
+      "data_classification": "metadata",
+      "contains_actual_validation_outcomes": false,
+      "test_isolation_status": "No test data included.",
+      "generated_at_utc": "2026-12-10T13:38:51.431694+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "forecasting/archived_validation_predictions.parquet",
+      "format": "parquet",
+      "file_size_bytes": 4484360,
+      "sha256": "795e1908879bf4cf5a2e01de6ea956d8852404afb2310f398c67f9bb696472fb",
+      "record_or_feature_count": 120468,
+      "schema": [
+        "record_id",
+        "grid_id",
+        "region_id",
+        "region_name",
+        "forecast_issue_time",
+        "target_acquisition_time",
+        "target_time",
+        "forecast_horizon_hours",
+        "model_name",
+        "model_version",
+        "actual_LST_Celsius",
+        "predicted_LST_Celsius",
+        "signed_error_Celsius",
+        "absolute_error_Celsius",
+        "LST_age_days",
+        "satellite_index_age_days",
+        "previous_LST_Celsius",
+        "NDVI",
+        "NDBI",
+        "NDWI",
+        "elevation_m",
+        "forecast_air_temperature",
+        "forecast_solar_radiation",
+        "forecast_cloud_cover",
+        "lagged_7day_rainfall_mm",
+        "month",
+        "target_source_image_ids",
+        "target_valid_fraction",
+        "sentinel_observation_time",
+        "sentinel_available_at",
+        "previous_LST_observation_time",
+        "previous_LST_available_at",
+        "weather_model",
+        "weather_forecast_initialization_time",
+        "weather_forecast_valid_time",
+        "weather_forecast_available_at",
+        "rainfall_data_available_at",
+        "temporal_split",
+        "application_mode",
+        "actual_is_retrospective_outcome"
+      ],
+      "source": "data/predictions/ml_phase2/validation/UGI_All_Model_Validation_Predictions_Long.csv",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2026-01-25T05:18:33.033000+00:00",
+        "end_utc": "2026-05-17T05:17:34.218000+00:00"
+      },
+      "region_coverage": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rajpur",
+        "Rispana"
+      ],
+      "data_classification": "archived validation prediction",
+      "contains_actual_validation_outcomes": true,
+      "test_isolation_status": "Test rows not opened; application historical cutoff is exclusive at 2026-05-25T00:00:00+00:00.",
+      "generated_at_utc": "2026-12-10T13:38:51.531443+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "forecasting/availability_matrix.json",
+      "format": "json",
+      "file_size_bytes": 278670,
+      "sha256": "725a72ef6ca0d4ce0bfaf12222c4b6db6eb88b3767433d859e4a80e65e6e474e",
+      "record_or_feature_count": 522,
+      "schema": [
+        "mode",
+        "data_classification",
+        "test_included",
+        "expected_grid_cells_per_region",
+        "combinations"
+      ],
+      "source": "data/predictions/ml_phase2/validation/UGI_All_Model_Validation_Predictions_Long.csv",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2026-01-22T05:18:33.033000+00:00",
+        "end_utc": "2026-05-17T05:17:34.218000+00:00"
+      },
+      "region_coverage": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rajpur",
+        "Rispana"
+      ],
+      "data_classification": "availability metadata",
+      "contains_actual_validation_outcomes": true,
+      "test_isolation_status": "Test rows not opened; application historical cutoff is exclusive at 2026-05-25T00:00:00+00:00.",
+      "generated_at_utc": "2026-12-10T13:38:51.552523+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "forecasting/available_dates.json",
+      "format": "json",
+      "file_size_bytes": 4029,
+      "sha256": "ab93e9801078a07553d12b37ed0f2d1f9131b19172a781333fab462b4efcc4fd",
+      "record_or_feature_count": 7,
+      "schema": [
+        "mode",
+        "test_included",
+        "timezone",
+        "dates"
+      ],
+      "source": "data/predictions/ml_phase2/validation/UGI_All_Model_Validation_Predictions_Long.csv",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2026-01-25T05:18:33.033000+00:00",
+        "end_utc": "2026-05-17T05:17:34.218000+00:00"
+      },
+      "region_coverage": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rajpur",
+        "Rispana"
+      ],
+      "data_classification": "availability metadata",
+      "contains_actual_validation_outcomes": true,
+      "test_isolation_status": "Test rows not opened; application historical cutoff is exclusive at 2026-05-25T00:00:00+00:00.",
+      "generated_at_utc": "2026-12-10T13:38:51.559171+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "forecasting/coverage_summary.csv",
+      "format": "csv",
+      "file_size_bytes": 70954,
+      "sha256": "c3458d3e5fc2d3664b8454fae883f1f36207d45120fc09ab58a33f15b824b15a",
+      "record_or_feature_count": 522,
+      "schema": [
+        "region_name",
+        "region_id",
+        "target_acquisition_time",
+        "forecast_issue_time",
+        "forecast_horizon_hours",
+        "model_name",
+        "available_grid_cells",
+        "rows",
+        "unique_record_ids",
+        "expected_grid_cells",
+        "missing_grid_cells",
+        "coverage_pct",
+        "target_date_utc",
+        "target_date_asia_kolkata"
+      ],
+      "source": "data/predictions/ml_phase2/validation/UGI_All_Model_Validation_Predictions_Long.csv",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2026-01-25T05:18:33.033000+00:00",
+        "end_utc": "2026-05-17T05:17:34.218000+00:00"
+      },
+      "region_coverage": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rajpur",
+        "Rispana"
+      ],
+      "data_classification": "availability metadata",
+      "contains_actual_validation_outcomes": true,
+      "test_isolation_status": "Test rows not opened; application historical cutoff is exclusive at 2026-05-25T00:00:00+00:00.",
+      "generated_at_utc": "2026-12-10T13:38:51.577502+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "geometry/grid_100m.geojson",
+      "format": "geojson",
+      "file_size_bytes": 2718901,
+      "sha256": "bb54c66b89d3c30ffe1ca5d5bb617b69f72ecc175034e3f72f11332df98afbcf",
+      "record_or_feature_count": 2400,
+      "schema": [
+        "cell_area_m2",
+        "cell_size_m",
+        "centre_inside",
+        "easting",
+        "grid_column",
+        "grid_id",
+        "grid_row",
+        "inside_fraction",
+        "latitude",
+        "longitude",
+        "northing",
+        "region_id",
+        "region_name",
+        "region_slug"
+      ],
+      "source": "projects/subtle-osprey-517216-v7/assets/Dehradun_Grid_100m",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "status": "not time-indexed (static metadata or no single date range)"
+      },
+      "region_coverage": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rajpur",
+        "Rispana"
+      ],
+      "data_classification": "geometry",
+      "contains_actual_validation_outcomes": false,
+      "test_isolation_status": "No test data included.",
+      "generated_at_utc": "2026-12-10T13:38:51.740166+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "geometry/grid_catalog.csv",
+      "format": "csv",
+      "file_size_bytes": 516139,
+      "sha256": "84a3923830266acf2cdb9f8106af34480290421e830e2db0181f25b641001ee0",
+      "record_or_feature_count": 2400,
+      "schema": [
+        "grid_id",
+        "region_id",
+        "region_name",
+        "region_slug",
+        "latitude",
+        "longitude",
+        "easting",
+        "northing",
+        "grid_column",
+        "grid_row",
+        "cell_size_m",
+        "grid_area_m2",
+        "nominal_cell_area_m2",
+        "inside_fraction",
+        "centre_inside",
+        "elevation_m",
+        "center_bbox_west",
+        "center_bbox_south",
+        "center_bbox_east",
+        "center_bbox_north"
+      ],
+      "source": "Phase 1/2 verified artifacts or existing grid metadata",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "status": "not time-indexed (static metadata or no single date range)"
+      },
+      "region_coverage": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rajpur",
+        "Rispana"
+      ],
+      "data_classification": "geometry",
+      "contains_actual_validation_outcomes": false,
+      "test_isolation_status": "No test data included.",
+      "generated_at_utc": "2026-12-10T13:38:51.757974+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "geometry/grid_catalog.parquet",
+      "format": "parquet",
+      "file_size_bytes": 164141,
+      "sha256": "ff3f46279ed17cb12f878c322fa1149bbff1615e2afdb370467ea608dc5f0742",
+      "record_or_feature_count": 2400,
+      "schema": [
+        "grid_id",
+        "region_id",
+        "region_name",
+        "region_slug",
+        "latitude",
+        "longitude",
+        "easting",
+        "northing",
+        "grid_column",
+        "grid_row",
+        "cell_size_m",
+        "grid_area_m2",
+        "nominal_cell_area_m2",
+        "inside_fraction",
+        "centre_inside",
+        "elevation_m",
+        "center_bbox_west",
+        "center_bbox_south",
+        "center_bbox_east",
+        "center_bbox_north"
+      ],
+      "source": "Phase 1/2 verified artifacts or existing grid metadata",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "status": "not time-indexed (static metadata or no single date range)"
+      },
+      "region_coverage": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rajpur",
+        "Rispana"
+      ],
+      "data_classification": "geometry",
+      "contains_actual_validation_outcomes": false,
+      "test_isolation_status": "No test data included.",
+      "generated_at_utc": "2026-12-10T13:38:51.769289+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "geometry/region_catalog.json",
+      "format": "json",
+      "file_size_bytes": 4752,
+      "sha256": "1333eff193dfeb192ad2f169bba67627d885a5e53d6bf1b6b4875b6760870d16",
+      "record_or_feature_count": 0,
+      "schema": [
+        "crs",
+        "count",
+        "regions",
+        "area_note"
+      ],
+      "source": "Phase 1/2 verified artifacts or existing grid metadata",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "status": "not time-indexed (static metadata or no single date range)"
+      },
+      "region_coverage": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rajpur",
+        "Rispana"
+      ],
+      "data_classification": "geometry",
+      "contains_actual_validation_outcomes": false,
+      "test_isolation_status": "No test data included.",
+      "generated_at_utc": "2026-12-10T13:38:51.776392+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "geometry/regions/clement_town.geojson",
+      "format": "geojson",
+      "file_size_bytes": 457205,
+      "sha256": "d4815d542dd2ce08bd9c91233e14bb03994c94e1c5ad76fac8738963da0e5a76",
+      "record_or_feature_count": 400,
+      "schema": [
+        "cell_area_m2",
+        "cell_size_m",
+        "centre_inside",
+        "easting",
+        "grid_column",
+        "grid_id",
+        "grid_row",
+        "inside_fraction",
+        "latitude",
+        "longitude",
+        "northing",
+        "region_id",
+        "region_name",
+        "region_slug"
+      ],
+      "source": "Phase 1/2 verified artifacts or existing grid metadata",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "status": "not time-indexed (static metadata or no single date range)"
+      },
+      "region_coverage": [
+        "Clement Town"
+      ],
+      "data_classification": "geometry",
+      "contains_actual_validation_outcomes": false,
+      "test_isolation_status": "No test data included.",
+      "generated_at_utc": "2026-12-10T13:38:51.813316+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "geometry/regions/clock_tower.geojson",
+      "format": "geojson",
+      "file_size_bytes": 456266,
+      "sha256": "e0838393135cc2a27d805f605ad49bdef90ca71a93bf23211a622c71458a77e0",
+      "record_or_feature_count": 400,
+      "schema": [
+        "cell_area_m2",
+        "cell_size_m",
+        "centre_inside",
+        "easting",
+        "grid_column",
+        "grid_id",
+        "grid_row",
+        "inside_fraction",
+        "latitude",
+        "longitude",
+        "northing",
+        "region_id",
+        "region_name",
+        "region_slug"
+      ],
+      "source": "Phase 1/2 verified artifacts or existing grid metadata",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "status": "not time-indexed (static metadata or no single date range)"
+      },
+      "region_coverage": [
+        "Clock Tower"
+      ],
+      "data_classification": "geometry",
+      "contains_actual_validation_outcomes": false,
+      "test_isolation_status": "No test data included.",
+      "generated_at_utc": "2026-12-10T13:38:51.848761+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "geometry/regions/fri.geojson",
+      "format": "geojson",
+      "file_size_bytes": 449793,
+      "sha256": "7ed622aad09c1fafc1b6411d8e8ddd3f3d13bb19fbcbead311263e1665d43a1b",
+      "record_or_feature_count": 400,
+      "schema": [
+        "cell_area_m2",
+        "cell_size_m",
+        "centre_inside",
+        "easting",
+        "grid_column",
+        "grid_id",
+        "grid_row",
+        "inside_fraction",
+        "latitude",
+        "longitude",
+        "northing",
+        "region_id",
+        "region_name",
+        "region_slug"
+      ],
+      "source": "Phase 1/2 verified artifacts or existing grid metadata",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "status": "not time-indexed (static metadata or no single date range)"
+      },
+      "region_coverage": [
+        "FRI"
+      ],
+      "data_classification": "geometry",
+      "contains_actual_validation_outcomes": false,
+      "test_isolation_status": "No test data included.",
+      "generated_at_utc": "2026-12-10T13:38:51.877717+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "geometry/regions/isbt.geojson",
+      "format": "geojson",
+      "file_size_bytes": 450656,
+      "sha256": "34938de68e32d84cdbcd34c2fe4d2dfcb52cc123f4b67b4c90376362f69883ad",
+      "record_or_feature_count": 400,
+      "schema": [
+        "cell_area_m2",
+        "cell_size_m",
+        "centre_inside",
+        "easting",
+        "grid_column",
+        "grid_id",
+        "grid_row",
+        "inside_fraction",
+        "latitude",
+        "longitude",
+        "northing",
+        "region_id",
+        "region_name",
+        "region_slug"
+      ],
+      "source": "Phase 1/2 verified artifacts or existing grid metadata",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "status": "not time-indexed (static metadata or no single date range)"
+      },
+      "region_coverage": [
+        "ISBT"
+      ],
+      "data_classification": "geometry",
+      "contains_actual_validation_outcomes": false,
+      "test_isolation_status": "No test data included.",
+      "generated_at_utc": "2026-12-10T13:38:51.909077+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "geometry/regions/rajpur.geojson",
+      "format": "geojson",
+      "file_size_bytes": 452268,
+      "sha256": "b3cd14c41975c80d4c999cb93ed3d4dc29e53a8d7816225ed77e37e5320091b4",
+      "record_or_feature_count": 400,
+      "schema": [
+        "cell_area_m2",
+        "cell_size_m",
+        "centre_inside",
+        "easting",
+        "grid_column",
+        "grid_id",
+        "grid_row",
+        "inside_fraction",
+        "latitude",
+        "longitude",
+        "northing",
+        "region_id",
+        "region_name",
+        "region_slug"
+      ],
+      "source": "Phase 1/2 verified artifacts or existing grid metadata",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "status": "not time-indexed (static metadata or no single date range)"
+      },
+      "region_coverage": [
+        "Rajpur"
+      ],
+      "data_classification": "geometry",
+      "contains_actual_validation_outcomes": false,
+      "test_isolation_status": "No test data included.",
+      "generated_at_utc": "2026-12-10T13:38:51.937628+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "geometry/regions/rispana.geojson",
+      "format": "geojson",
+      "file_size_bytes": 452983,
+      "sha256": "aa1a76a43ab6d091d51c0bf881e2e3512a7e3eaab049ae6335bf03365d3ae6f3",
+      "record_or_feature_count": 400,
+      "schema": [
+        "cell_area_m2",
+        "cell_size_m",
+        "centre_inside",
+        "easting",
+        "grid_column",
+        "grid_id",
+        "grid_row",
+        "inside_fraction",
+        "latitude",
+        "longitude",
+        "northing",
+        "region_id",
+        "region_name",
+        "region_slug"
+      ],
+      "source": "Phase 1/2 verified artifacts or existing grid metadata",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "status": "not time-indexed (static metadata or no single date range)"
+      },
+      "region_coverage": [
+        "Rispana"
+      ],
+      "data_classification": "geometry",
+      "contains_actual_validation_outcomes": false,
+      "test_isolation_status": "No test data included.",
+      "generated_at_utc": "2026-12-10T13:38:51.964707+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "geometry/study_regions.geojson",
+      "format": "geojson",
+      "file_size_bytes": 5135,
+      "sha256": "12ff5ee4b3037b1e3f90b073fc91b6faa8dd1e59b3bbf8c4506314e6a9c0324e",
+      "record_or_feature_count": 6,
+      "schema": [
+        "area_km2",
+        "name",
+        "region_id",
+        "region_name",
+        "region_slug"
+      ],
+      "source": "projects/subtle-osprey-517216-v7/assets/Dehradun_Study_Regions",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "status": "not time-indexed (static metadata or no single date range)"
+      },
+      "region_coverage": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rajpur",
+        "Rispana"
+      ],
+      "data_classification": "geometry",
+      "contains_actual_validation_outcomes": false,
+      "test_isolation_status": "No test data included.",
+      "generated_at_utc": "2026-12-10T13:38:51.970946+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "historical/lst_acquisition_summary.parquet",
+      "format": "parquet",
+      "file_size_bytes": 42970,
+      "sha256": "86a9ca75360c5e03c4465df641ae8f63be11f8dd74846917bfc42edc6b1af0de",
+      "record_or_feature_count": 566,
+      "schema": [
+        "region_name",
+        "acquisition_time_utc",
+        "observation_date",
+        "year",
+        "month",
+        "season",
+        "LST_Celsius_mean",
+        "LST_Celsius_median",
+        "LST_Celsius_min",
+        "LST_Celsius_max",
+        "LST_Celsius_std",
+        "accepted_grid_cells",
+        "accepted_rows",
+        "valid_fraction_mean",
+        "expected_grid_cells",
+        "coverage_pct",
+        "source_dataset"
+      ],
+      "source": "data/processed/landsat/historical_by_year/",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2018-01-03T05:18:35.645000+00:00",
+        "end_utc": "2026-05-17T05:17:34.218000+00:00"
+      },
+      "region_coverage": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rajpur",
+        "Rispana"
+      ],
+      "data_classification": "historical observation",
+      "contains_actual_validation_outcomes": true,
+      "test_isolation_status": "Test rows not opened; application historical cutoff is exclusive at 2026-05-25T00:00:00+00:00.",
+      "generated_at_utc": "2026-12-10T13:38:51.984653+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "historical/lst_monthly_summary.csv",
+      "format": "csv",
+      "file_size_bytes": 24448,
+      "sha256": "64645b32b2d380ab01c659ccc39fc47e984f698a1acbf7d404ceea817b07e65d",
+      "record_or_feature_count": 356,
+      "schema": [
+        "region_name",
+        "year",
+        "month",
+        "contributing_acquisitions",
+        "mean_acquisition_grid_count",
+        "mean_spatial_coverage_pct",
+        "LST_Celsius_mean_equal_acquisition",
+        "LST_Celsius_median_acquisition_mean"
+      ],
+      "source": "data/processed/landsat/historical_by_year/",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2018-01",
+        "end_utc": "2026-05"
+      },
+      "region_coverage": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rajpur",
+        "Rispana"
+      ],
+      "data_classification": "historical observation",
+      "contains_actual_validation_outcomes": true,
+      "test_isolation_status": "Test rows not opened; application historical cutoff is exclusive at 2026-05-25T00:00:00+00:00.",
+      "generated_at_utc": "2026-12-10T13:38:52.004956+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "historical/lst_monthly_summary.parquet",
+      "format": "parquet",
+      "file_size_bytes": 13977,
+      "sha256": "b86f2d7b0d537ae474a4eeca40c2b698a7410bb22467f8d0886263ea678c6984",
+      "record_or_feature_count": 356,
+      "schema": [
+        "region_name",
+        "year",
+        "month",
+        "contributing_acquisitions",
+        "mean_acquisition_grid_count",
+        "mean_spatial_coverage_pct",
+        "LST_Celsius_mean_equal_acquisition",
+        "LST_Celsius_median_acquisition_mean"
+      ],
+      "source": "data/processed/landsat/historical_by_year/",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2018-01",
+        "end_utc": "2026-05"
+      },
+      "region_coverage": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rajpur",
+        "Rispana"
+      ],
+      "data_classification": "historical observation",
+      "contains_actual_validation_outcomes": true,
+      "test_isolation_status": "Test rows not opened; application historical cutoff is exclusive at 2026-05-25T00:00:00+00:00.",
+      "generated_at_utc": "2026-12-10T13:38:52.017735+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "historical/lst_seasonal_summary.csv",
+      "format": "csv",
+      "file_size_bytes": 13077,
+      "sha256": "f6a7cb93e2ff7dd39a2c02d34cafd514c1ae97fe6b25e975ee5215fd8635b56a",
+      "record_or_feature_count": 171,
+      "schema": [
+        "region_name",
+        "year",
+        "season",
+        "contributing_acquisitions",
+        "mean_acquisition_grid_count",
+        "mean_spatial_coverage_pct",
+        "LST_Celsius_mean_equal_acquisition",
+        "LST_Celsius_median_acquisition_mean"
+      ],
+      "source": "data/processed/landsat/historical_by_year/",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2018",
+        "end_utc": "2026"
+      },
+      "region_coverage": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rajpur",
+        "Rispana"
+      ],
+      "data_classification": "historical observation",
+      "contains_actual_validation_outcomes": true,
+      "test_isolation_status": "Test rows not opened; application historical cutoff is exclusive at 2026-05-25T00:00:00+00:00.",
+      "generated_at_utc": "2026-12-10T13:38:52.028284+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "historical/lst_seasonal_summary.parquet",
+      "format": "parquet",
+      "file_size_bytes": 10417,
+      "sha256": "7ffae59229bba69e0d071cc06dd999e323d3b7d24206d60bf488326d6f59edce",
+      "record_or_feature_count": 171,
+      "schema": [
+        "region_name",
+        "year",
+        "season",
+        "contributing_acquisitions",
+        "mean_acquisition_grid_count",
+        "mean_spatial_coverage_pct",
+        "LST_Celsius_mean_equal_acquisition",
+        "LST_Celsius_median_acquisition_mean"
+      ],
+      "source": "data/processed/landsat/historical_by_year/",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2018",
+        "end_utc": "2026"
+      },
+      "region_coverage": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rajpur",
+        "Rispana"
+      ],
+      "data_classification": "historical observation",
+      "contains_actual_validation_outcomes": true,
+      "test_isolation_status": "Test rows not opened; application historical cutoff is exclusive at 2026-05-25T00:00:00+00:00.",
+      "generated_at_utc": "2026-12-10T13:38:52.037815+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "historical/lst_yearly_summary.csv",
+      "format": "csv",
+      "file_size_bytes": 4465,
+      "sha256": "da50dddbc5f2eb7c967f0fe2e98df5300c4824e319062c4ae839c125b75f4e0c",
+      "record_or_feature_count": 54,
+      "schema": [
+        "region_name",
+        "year",
+        "contributing_acquisitions",
+        "mean_acquisition_grid_count",
+        "mean_spatial_coverage_pct",
+        "LST_Celsius_mean_equal_acquisition",
+        "LST_Celsius_median_acquisition_mean"
+      ],
+      "source": "data/processed/landsat/historical_by_year/",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2018",
+        "end_utc": "2026"
+      },
+      "region_coverage": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rajpur",
+        "Rispana"
+      ],
+      "data_classification": "historical observation",
+      "contains_actual_validation_outcomes": true,
+      "test_isolation_status": "Test rows not opened; application historical cutoff is exclusive at 2026-05-25T00:00:00+00:00.",
+      "generated_at_utc": "2026-12-10T13:38:52.047424+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "historical/lst_yearly_summary.parquet",
+      "format": "parquet",
+      "file_size_bytes": 7297,
+      "sha256": "4adc37fa76412eab867a4ce70056fe02817d5d0d6a65cdb573de508ad4c83732",
+      "record_or_feature_count": 54,
+      "schema": [
+        "region_name",
+        "year",
+        "contributing_acquisitions",
+        "mean_acquisition_grid_count",
+        "mean_spatial_coverage_pct",
+        "LST_Celsius_mean_equal_acquisition",
+        "LST_Celsius_median_acquisition_mean"
+      ],
+      "source": "data/processed/landsat/historical_by_year/",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2018",
+        "end_utc": "2026"
+      },
+      "region_coverage": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rajpur",
+        "Rispana"
+      ],
+      "data_classification": "historical observation",
+      "contains_actual_validation_outcomes": true,
+      "test_isolation_status": "Test rows not opened; application historical cutoff is exclusive at 2026-05-25T00:00:00+00:00.",
+      "generated_at_utc": "2026-12-10T13:38:52.057288+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "historical/vegetation_acquisition_summary.parquet",
+      "format": "parquet",
+      "file_size_bytes": 395626,
+      "sha256": "a18192bba7056737a3b36244e6ba01ed6829ac1bf89d72c9f6a62478ff12cb66",
+      "record_or_feature_count": 2599,
+      "schema": [
+        "region_name",
+        "acquisition_time_utc",
+        "observation_date",
+        "year",
+        "month",
+        "season",
+        "NDVI_mean",
+        "NDVI_median",
+        "NDVI_min",
+        "NDVI_max",
+        "NDVI_std",
+        "NDBI_mean",
+        "NDBI_median",
+        "NDBI_min",
+        "NDBI_max",
+        "NDBI_std",
+        "NDWI_mean",
+        "NDWI_median",
+        "NDWI_min",
+        "NDWI_max",
+        "NDWI_std",
+        "accepted_grid_cells",
+        "accepted_rows",
+        "valid_fraction_mean",
+        "expected_grid_cells",
+        "coverage_pct",
+        "source_dataset"
+      ],
+      "source": "data/processed/sentinel2/historical_by_year/",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2018-01-15T00:00:00+00:00",
+        "end_utc": "2026-05-23T00:00:00+00:00"
+      },
+      "region_coverage": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rajpur",
+        "Rispana"
+      ],
+      "data_classification": "historical observation",
+      "contains_actual_validation_outcomes": false,
+      "test_isolation_status": "No test data included.",
+      "generated_at_utc": "2026-12-10T13:38:52.102555+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "historical/vegetation_monthly_summary.csv",
+      "format": "csv",
+      "file_size_bytes": 92940,
+      "sha256": "768031eb90a1bebe89c2a0528433292ba586f5012d9434522c02582e5cbc7cc4",
+      "record_or_feature_count": 587,
+      "schema": [
+        "region_name",
+        "year",
+        "month",
+        "contributing_acquisitions",
+        "mean_acquisition_grid_count",
+        "mean_spatial_coverage_pct",
+        "NDVI_mean_equal_acquisition",
+        "NDVI_median_acquisition_mean",
+        "NDBI_mean_equal_acquisition",
+        "NDBI_median_acquisition_mean",
+        "NDWI_mean_equal_acquisition",
+        "NDWI_median_acquisition_mean"
+      ],
+      "source": "data/processed/sentinel2/historical_by_year/",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2018-01",
+        "end_utc": "2026-05"
+      },
+      "region_coverage": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rajpur",
+        "Rispana"
+      ],
+      "data_classification": "historical observation",
+      "contains_actual_validation_outcomes": false,
+      "test_isolation_status": "No test data included.",
+      "generated_at_utc": "2026-12-10T13:38:52.123368+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "historical/vegetation_monthly_summary.parquet",
+      "format": "parquet",
+      "file_size_bytes": 44246,
+      "sha256": "cbccbb47f8401faad7ffb68db437a7af2cd991f377ac21768cd428d27b92cb5b",
+      "record_or_feature_count": 587,
+      "schema": [
+        "region_name",
+        "year",
+        "month",
+        "contributing_acquisitions",
+        "mean_acquisition_grid_count",
+        "mean_spatial_coverage_pct",
+        "NDVI_mean_equal_acquisition",
+        "NDVI_median_acquisition_mean",
+        "NDBI_mean_equal_acquisition",
+        "NDBI_median_acquisition_mean",
+        "NDWI_mean_equal_acquisition",
+        "NDWI_median_acquisition_mean"
+      ],
+      "source": "data/processed/sentinel2/historical_by_year/",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2018-01",
+        "end_utc": "2026-05"
+      },
+      "region_coverage": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rajpur",
+        "Rispana"
+      ],
+      "data_classification": "historical observation",
+      "contains_actual_validation_outcomes": false,
+      "test_isolation_status": "No test data included.",
+      "generated_at_utc": "2026-12-10T13:38:52.140976+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "historical/vegetation_seasonal_summary.csv",
+      "format": "csv",
+      "file_size_bytes": 35556,
+      "sha256": "7e4703ed5b1a78b135d22eb4da9c25505bac253641be48be517b7e226b5a23b8",
+      "record_or_feature_count": 204,
+      "schema": [
+        "region_name",
+        "year",
+        "season",
+        "contributing_acquisitions",
+        "mean_acquisition_grid_count",
+        "mean_spatial_coverage_pct",
+        "NDVI_mean_equal_acquisition",
+        "NDVI_median_acquisition_mean",
+        "NDBI_mean_equal_acquisition",
+        "NDBI_median_acquisition_mean",
+        "NDWI_mean_equal_acquisition",
+        "NDWI_median_acquisition_mean"
+      ],
+      "source": "data/processed/sentinel2/historical_by_year/",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2018",
+        "end_utc": "2026"
+      },
+      "region_coverage": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rajpur",
+        "Rispana"
+      ],
+      "data_classification": "historical observation",
+      "contains_actual_validation_outcomes": false,
+      "test_isolation_status": "No test data included.",
+      "generated_at_utc": "2026-12-10T13:38:52.153014+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "historical/vegetation_seasonal_summary.parquet",
+      "format": "parquet",
+      "file_size_bytes": 22162,
+      "sha256": "c9ab28893d27cfb24d355a7fa4196bb110363c7a587d38ec53c8106a81d13853",
+      "record_or_feature_count": 204,
+      "schema": [
+        "region_name",
+        "year",
+        "season",
+        "contributing_acquisitions",
+        "mean_acquisition_grid_count",
+        "mean_spatial_coverage_pct",
+        "NDVI_mean_equal_acquisition",
+        "NDVI_median_acquisition_mean",
+        "NDBI_mean_equal_acquisition",
+        "NDBI_median_acquisition_mean",
+        "NDWI_mean_equal_acquisition",
+        "NDWI_median_acquisition_mean"
+      ],
+      "source": "data/processed/sentinel2/historical_by_year/",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2018",
+        "end_utc": "2026"
+      },
+      "region_coverage": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rajpur",
+        "Rispana"
+      ],
+      "data_classification": "historical observation",
+      "contains_actual_validation_outcomes": false,
+      "test_isolation_status": "No test data included.",
+      "generated_at_utc": "2026-12-10T13:38:52.164679+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "historical/vegetation_yearly_summary.csv",
+      "format": "csv",
+      "file_size_bytes": 9409,
+      "sha256": "5d133c636aabd40dad073472308498dc37de3cb3166f325926c464f50cb04a91",
+      "record_or_feature_count": 54,
+      "schema": [
+        "region_name",
+        "year",
+        "contributing_acquisitions",
+        "mean_acquisition_grid_count",
+        "mean_spatial_coverage_pct",
+        "NDVI_mean_equal_acquisition",
+        "NDVI_median_acquisition_mean",
+        "NDBI_mean_equal_acquisition",
+        "NDBI_median_acquisition_mean",
+        "NDWI_mean_equal_acquisition",
+        "NDWI_median_acquisition_mean"
+      ],
+      "source": "data/processed/sentinel2/historical_by_year/",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2018",
+        "end_utc": "2026"
+      },
+      "region_coverage": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rajpur",
+        "Rispana"
+      ],
+      "data_classification": "historical observation",
+      "contains_actual_validation_outcomes": false,
+      "test_isolation_status": "No test data included.",
+      "generated_at_utc": "2026-12-10T13:38:52.175305+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "historical/vegetation_yearly_summary.parquet",
+      "format": "parquet",
+      "file_size_bytes": 12244,
+      "sha256": "666bbccfe55445ad77877d44b28c9d5c8be028279ab0cf3c087a42891a0e035a",
+      "record_or_feature_count": 54,
+      "schema": [
+        "region_name",
+        "year",
+        "contributing_acquisitions",
+        "mean_acquisition_grid_count",
+        "mean_spatial_coverage_pct",
+        "NDVI_mean_equal_acquisition",
+        "NDVI_median_acquisition_mean",
+        "NDBI_mean_equal_acquisition",
+        "NDBI_median_acquisition_mean",
+        "NDWI_mean_equal_acquisition",
+        "NDWI_median_acquisition_mean"
+      ],
+      "source": "data/processed/sentinel2/historical_by_year/",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2018",
+        "end_utc": "2026"
+      },
+      "region_coverage": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rajpur",
+        "Rispana"
+      ],
+      "data_classification": "historical observation",
+      "contains_actual_validation_outcomes": false,
+      "test_isolation_status": "No test data included.",
+      "generated_at_utc": "2026-12-10T13:38:52.185160+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "models/acquisition_metrics.json",
+      "format": "json",
+      "file_size_bytes": 31610,
+      "sha256": "ad34a25f8a120c1e7128f6ce46e35bd08c9af9adcca0af5a832bf53a5c58cfb6",
+      "record_or_feature_count": 0,
+      "schema": [
+        "metrics"
+      ],
+      "source": "Phase 1/2 verified artifacts or existing grid metadata",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2026-01-25T05:18:33.033000+00:00",
+        "end_utc": "2026-05-17T05:17:34.218000+00:00"
+      },
+      "region_coverage": [
+        "FRI",
+        "Clock Tower",
+        "ISBT",
+        "Rajpur",
+        "Clement Town",
+        "Rispana"
+      ],
+      "data_classification": "model metric or registry metadata",
+      "contains_actual_validation_outcomes": true,
+      "test_isolation_status": "Test rows not opened; application historical cutoff is exclusive at 2026-05-25T00:00:00+00:00.",
+      "generated_at_utc": "2026-12-10T13:38:52.192775+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "models/feature_importance.json",
+      "format": "json",
+      "file_size_bytes": 13113,
+      "sha256": "a7339bac272f39128d06d3c1e7a2ec9959d1bb78e39e1d09f7dfb93441159062",
+      "record_or_feature_count": 0,
+      "schema": [
+        "measures",
+        "test_used"
+      ],
+      "source": "Phase 1/2 verified artifacts or existing grid metadata",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "status": "not time-indexed (static metadata or no single date range)"
+      },
+      "region_coverage": [
+        "FRI",
+        "Clock Tower",
+        "ISBT",
+        "Rajpur",
+        "Clement Town",
+        "Rispana"
+      ],
+      "data_classification": "model metric or registry metadata",
+      "contains_actual_validation_outcomes": false,
+      "test_isolation_status": "No test data included.",
+      "generated_at_utc": "2026-12-10T13:38:52.198320+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "models/horizon_metrics.json",
+      "format": "json",
+      "file_size_bytes": 13157,
+      "sha256": "8816c90380e1d32e574d658c41a498020590f204b88a79ce2ffc409370aa1022",
+      "record_or_feature_count": 0,
+      "schema": [
+        "metrics"
+      ],
+      "source": "Phase 1/2 verified artifacts or existing grid metadata",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2026-01-25T05:18:33.033000+00:00",
+        "end_utc": "2026-05-17T05:17:34.218000+00:00",
+        "cohort": "external validation development cohort"
+      },
+      "region_coverage": [
+        "FRI",
+        "Clock Tower",
+        "ISBT",
+        "Rajpur",
+        "Clement Town",
+        "Rispana"
+      ],
+      "data_classification": "model metric or registry metadata",
+      "contains_actual_validation_outcomes": true,
+      "test_isolation_status": "Test rows not opened; application historical cutoff is exclusive at 2026-05-25T00:00:00+00:00.",
+      "generated_at_utc": "2026-12-10T13:38:52.207818+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "models/model_comparison.json",
+      "format": "json",
+      "file_size_bytes": 6068,
+      "sha256": "4848e741d820fd261666481767342a2c4b597c97f936a5efe195ebaba6b3c46e",
+      "record_or_feature_count": 0,
+      "schema": [
+        "cohort",
+        "metrics"
+      ],
+      "source": "Phase 1/2 verified artifacts or existing grid metadata",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2026-01-25T05:18:33.033000+00:00",
+        "end_utc": "2026-05-17T05:17:34.218000+00:00",
+        "cohort": "external validation development cohort"
+      },
+      "region_coverage": [
+        "FRI",
+        "Clock Tower",
+        "ISBT",
+        "Rajpur",
+        "Clement Town",
+        "Rispana"
+      ],
+      "data_classification": "model metric or registry metadata",
+      "contains_actual_validation_outcomes": true,
+      "test_isolation_status": "Test rows not opened; application historical cutoff is exclusive at 2026-05-25T00:00:00+00:00.",
+      "generated_at_utc": "2026-12-10T13:38:52.216831+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "models/model_registry.json",
+      "format": "json",
+      "file_size_bytes": 8212,
+      "sha256": "0e9cf0e239b309265bcd45494be80a63f3dca6523700d90bbb2af1c76c28e15a",
+      "record_or_feature_count": 0,
+      "schema": [
+        "version",
+        "mode",
+        "target",
+        "metrics_cohort",
+        "models",
+        "test_included"
+      ],
+      "source": "Phase 1/2 verified artifacts or existing grid metadata",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "status": "not time-indexed (static metadata or no single date range)"
+      },
+      "region_coverage": [
+        "FRI",
+        "Clock Tower",
+        "ISBT",
+        "Rajpur",
+        "Clement Town",
+        "Rispana"
+      ],
+      "data_classification": "model metric or registry metadata",
+      "contains_actual_validation_outcomes": false,
+      "test_isolation_status": "No test data included.",
+      "generated_at_utc": "2026-12-10T13:38:52.221192+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "models/phase1_vs_phase2.json",
+      "format": "json",
+      "file_size_bytes": 3691,
+      "sha256": "c6f8b023ec9f49010bb50a9465535e21dcfd1515abe6c87c794519ff286d4859",
+      "record_or_feature_count": 0,
+      "schema": [
+        "results",
+        "interpretation"
+      ],
+      "source": "Phase 1/2 verified artifacts or existing grid metadata",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2026-01-25T05:18:33.033000+00:00",
+        "end_utc": "2026-05-17T05:17:34.218000+00:00",
+        "cohort": "external validation development cohort"
+      },
+      "region_coverage": [
+        "FRI",
+        "Clock Tower",
+        "ISBT",
+        "Rajpur",
+        "Clement Town",
+        "Rispana"
+      ],
+      "data_classification": "model metric or registry metadata",
+      "contains_actual_validation_outcomes": true,
+      "test_isolation_status": "Test rows not opened; application historical cutoff is exclusive at 2026-05-25T00:00:00+00:00.",
+      "generated_at_utc": "2026-12-10T13:38:52.230370+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "models/region_metrics.json",
+      "format": "json",
+      "file_size_bytes": 25853,
+      "sha256": "ad6a62f03e0864663bb6430c64c4078f86bf29e01edb705edf9f794f815fd546",
+      "record_or_feature_count": 0,
+      "schema": [
+        "metrics"
+      ],
+      "source": "Phase 1/2 verified artifacts or existing grid metadata",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2026-01-25T05:18:33.033000+00:00",
+        "end_utc": "2026-05-17T05:17:34.218000+00:00",
+        "cohort": "external validation development cohort"
+      },
+      "region_coverage": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rajpur",
+        "Rispana"
+      ],
+      "data_classification": "model metric or registry metadata",
+      "contains_actual_validation_outcomes": true,
+      "test_isolation_status": "Test rows not opened; application historical cutoff is exclusive at 2026-05-25T00:00:00+00:00.",
+      "generated_at_utc": "2026-12-10T13:38:52.243040+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "models/temporal_cv_summary.json",
+      "format": "json",
+      "file_size_bytes": 55947,
+      "sha256": "577b22b902f21a339b5db34940fc20c9ae1cd8e783ef6f2af8ca726ac5466875",
+      "record_or_feature_count": 0,
+      "schema": [
+        "selection_metric",
+        "external_validation_used_for_selection",
+        "frozen_before_validation",
+        "selected_configurations",
+        "candidates"
+      ],
+      "source": "Phase 1/2 verified artifacts or existing grid metadata",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "status": "not time-indexed (static metadata or no single date range)"
+      },
+      "region_coverage": [
+        "FRI",
+        "Clock Tower",
+        "ISBT",
+        "Rajpur",
+        "Clement Town",
+        "Rispana"
+      ],
+      "data_classification": "model metric or registry metadata",
+      "contains_actual_validation_outcomes": false,
+      "test_isolation_status": "No test data included.",
+      "generated_at_utc": "2026-12-10T13:38:52.248707+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "models/training_validation_metrics.json",
+      "format": "json",
+      "file_size_bytes": 2340,
+      "sha256": "4e363149b4ae29f88fd5f1a5371d624155f89967199dfccd290ae1ca663741d3",
+      "record_or_feature_count": 0,
+      "schema": [
+        "metrics",
+        "note"
+      ],
+      "source": "Phase 1/2 verified artifacts or existing grid metadata",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2026-01-25T05:18:33.033000+00:00",
+        "end_utc": "2026-05-17T05:17:34.218000+00:00",
+        "cohort": "external validation development cohort"
+      },
+      "region_coverage": [
+        "FRI",
+        "Clock Tower",
+        "ISBT",
+        "Rajpur",
+        "Clement Town",
+        "Rispana"
+      ],
+      "data_classification": "model metric or registry metadata",
+      "contains_actual_validation_outcomes": true,
+      "test_isolation_status": "Test rows not opened; application historical cutoff is exclusive at 2026-05-25T00:00:00+00:00.",
+      "generated_at_utc": "2026-12-10T13:38:52.257376+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "overview/app_demo_manifest.json",
+      "format": "json",
+      "file_size_bytes": 1008,
+      "sha256": "a0051e7d16789031022726eb5f8e432c96c487321ef5886e0b26cb0549246a38",
+      "record_or_feature_count": 0,
+      "schema": [
+        "dataset_version",
+        "mode",
+        "test_data_included",
+        "prediction_dataset",
+        "geometry",
+        "recommended_combination",
+        "coverage_rows",
+        "models",
+        "model_analytics",
+        "caveats"
+      ],
+      "source": "Phase 1/2 verified artifacts or existing grid metadata",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2026-05-17T05:17:34.218000+00:00",
+        "end_utc": "2026-05-17T05:17:34.218000+00:00"
+      },
+      "region_coverage": [
+        "Clement Town"
+      ],
+      "data_classification": "metadata",
+      "contains_actual_validation_outcomes": false,
+      "test_isolation_status": "No test data included.",
+      "generated_at_utc": "2026-12-10T13:38:52.264486+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "overview/dashboard_summary.json",
+      "format": "json",
+      "file_size_bytes": 3390,
+      "sha256": "46570760aa59cbb140fd9f10b9588981d49ece16f0e81408d39dceaef1a563e3",
+      "record_or_feature_count": 0,
+      "schema": [
+        "project_name",
+        "app_data_version",
+        "study_region_count",
+        "unique_grid_cell_count",
+        "nominal_grid_resolution_m",
+        "nominal_cell_area_m2",
+        "nominal_total_grid_area_km2",
+        "authoritative_study_region_area_km2",
+        "area_distinction",
+        "historical_LST_start_utc",
+        "historical_LST_end_utc",
+        "historical_vegetation_start_utc",
+        "historical_vegetation_end_utc",
+        "forecasting_record_count",
+        "train_records",
+        "validation_records",
+        "locked_test_record_count_from_manifest_metadata_only",
+        "training_acquisitions",
+        "validation_acquisitions",
+        "forecasting_method_count",
+        "trained_ML_model_count",
+        "forecast_horizons_hours",
+        "phase2_completed_configurations",
+        "phase2_temporal_folds",
+        "existing_project_test_suite",
+        "application_phase1a_test_suite",
+        "phase1_to_phase2_MAE_improvement_pct",
+        "best_overall_validation_benchmark",
+        "recommended_experimental_ML_model",
+        "lowest_row_level_ML_validation_MAE",
+        "test_status",
+        "geometry_status",
+        "application_data",
+        "data_manifest_version",
+        "limitations"
+      ],
+      "source": "Phase 1/2 verified artifacts or existing grid metadata",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "status": "not time-indexed (static metadata or no single date range)"
+      },
+      "region_coverage": [
+        "FRI",
+        "Clock Tower",
+        "ISBT",
+        "Rajpur",
+        "Clement Town",
+        "Rispana"
+      ],
+      "data_classification": "metadata",
+      "contains_actual_validation_outcomes": true,
+      "test_isolation_status": "Test rows not opened; application historical cutoff is exclusive at 2026-05-25T00:00:00+00:00.",
+      "generated_at_utc": "2026-12-10T13:38:52.268031+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "samples/forecast_rows_preview.json",
+      "format": "json",
+      "file_size_bytes": 3585,
+      "sha256": "a58e9509ea17392683252f1ee00e5e29f82dafe285c3666be7385ae374ae9a59",
+      "record_or_feature_count": 2,
+      "schema": [
+        "LST_age_days",
+        "NDBI",
+        "NDVI",
+        "NDWI",
+        "absolute_error_Celsius",
+        "actual_LST_Celsius",
+        "actual_is_retrospective_outcome",
+        "application_mode",
+        "elevation_m",
+        "forecast_air_temperature",
+        "forecast_cloud_cover",
+        "forecast_horizon_hours",
+        "forecast_issue_time",
+        "forecast_solar_radiation",
+        "grid_id",
+        "lagged_7day_rainfall_mm",
+        "model_name",
+        "model_version",
+        "month",
+        "predicted_LST_Celsius",
+        "previous_LST_Celsius",
+        "previous_LST_available_at",
+        "previous_LST_observation_time",
+        "rainfall_data_available_at",
+        "record_id",
+        "region_id",
+        "region_name",
+        "satellite_index_age_days",
+        "sentinel_available_at",
+        "sentinel_observation_time",
+        "signed_error_Celsius",
+        "target_acquisition_time",
+        "target_source_image_ids",
+        "target_time",
+        "target_valid_fraction",
+        "temporal_split",
+        "weather_forecast_available_at",
+        "weather_forecast_initialization_time",
+        "weather_forecast_valid_time",
+        "weather_model"
+      ],
+      "source": "Phase 1/2 verified artifacts or existing grid metadata",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2026-01-24T05:18:33.033000+00:00",
+        "end_utc": "2026-01-25T05:18:33.033000+00:00"
+      },
+      "region_coverage": [
+        "Clement Town"
+      ],
+      "data_classification": "human verification sample",
+      "contains_actual_validation_outcomes": false,
+      "test_isolation_status": "No test data included.",
+      "generated_at_utc": "2026-12-10T13:38:52.273129+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "samples/forecast_sample.csv",
+      "format": "csv",
+      "file_size_bytes": 91289,
+      "sha256": "513f98fd607e77c63e72b5ae1443d5b825117da00b7127636b3e51b36ce0ed99",
+      "record_or_feature_count": 120,
+      "schema": [
+        "record_id",
+        "grid_id",
+        "region_id",
+        "region_name",
+        "forecast_issue_time",
+        "target_acquisition_time",
+        "target_time",
+        "forecast_horizon_hours",
+        "model_name",
+        "model_version",
+        "actual_LST_Celsius",
+        "predicted_LST_Celsius",
+        "signed_error_Celsius",
+        "absolute_error_Celsius",
+        "LST_age_days",
+        "satellite_index_age_days",
+        "previous_LST_Celsius",
+        "NDVI",
+        "NDBI",
+        "NDWI",
+        "elevation_m",
+        "forecast_air_temperature",
+        "forecast_solar_radiation",
+        "forecast_cloud_cover",
+        "lagged_7day_rainfall_mm",
+        "month",
+        "target_source_image_ids",
+        "target_valid_fraction",
+        "sentinel_observation_time",
+        "sentinel_available_at",
+        "previous_LST_observation_time",
+        "previous_LST_available_at",
+        "weather_model",
+        "weather_forecast_initialization_time",
+        "weather_forecast_valid_time",
+        "weather_forecast_available_at",
+        "rainfall_data_available_at",
+        "temporal_split",
+        "application_mode",
+        "actual_is_retrospective_outcome"
+      ],
+      "source": "Phase 1/2 verified artifacts or existing grid metadata",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2026-01-25T05:18:33.033000+00:00",
+        "end_utc": "2026-01-25T05:18:33.033000+00:00"
+      },
+      "region_coverage": [
+        "Clement Town"
+      ],
+      "data_classification": "human verification sample",
+      "contains_actual_validation_outcomes": false,
+      "test_isolation_status": "No test data included.",
+      "generated_at_utc": "2026-12-10T13:38:52.292340+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "samples/grid_catalog_sample.csv",
+      "format": "csv",
+      "file_size_bytes": 6749,
+      "sha256": "2eaf00c415fd5cf0c1d5a089535d25f5493c99c024acd513d8da564de5c74a44",
+      "record_or_feature_count": 30,
+      "schema": [
+        "grid_id",
+        "region_id",
+        "region_name",
+        "region_slug",
+        "latitude",
+        "longitude",
+        "easting",
+        "northing",
+        "grid_column",
+        "grid_row",
+        "cell_size_m",
+        "grid_area_m2",
+        "nominal_cell_area_m2",
+        "inside_fraction",
+        "centre_inside",
+        "elevation_m",
+        "center_bbox_west",
+        "center_bbox_south",
+        "center_bbox_east",
+        "center_bbox_north"
+      ],
+      "source": "Phase 1/2 verified artifacts or existing grid metadata",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "status": "not time-indexed (static metadata or no single date range)"
+      },
+      "region_coverage": [
+        "ISBT"
+      ],
+      "data_classification": "human verification sample",
+      "contains_actual_validation_outcomes": false,
+      "test_isolation_status": "No test data included.",
+      "generated_at_utc": "2026-12-10T13:38:52.304808+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "samples/grid_inspection_sample.json",
+      "format": "json",
+      "file_size_bytes": 2076,
+      "sha256": "6ab38af976c00b3b3027384fa9b46636ff094c0658bb2bb24eaa55a7558b0466",
+      "record_or_feature_count": 0,
+      "schema": [
+        "mode",
+        "forecast",
+        "note"
+      ],
+      "source": "Phase 1/2 verified artifacts or existing grid metadata",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2026-05-16T05:17:34.218000+00:00",
+        "end_utc": "2026-05-17T05:17:34.218000+00:00"
+      },
+      "region_coverage": [
+        "Clement Town"
+      ],
+      "data_classification": "human verification sample",
+      "contains_actual_validation_outcomes": true,
+      "test_isolation_status": "Test rows not opened; application historical cutoff is exclusive at 2026-05-25T00:00:00+00:00.",
+      "generated_at_utc": "2026-12-10T13:38:52.310771+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "samples/map_response_sample.json",
+      "format": "json",
+      "file_size_bytes": 97382,
+      "sha256": "e5339ba14f5353bc09fc0c337c1a8c200589770ce1f37f0d4b9e0310504433cf",
+      "record_or_feature_count": 0,
+      "schema": [
+        "mode",
+        "region",
+        "region_id",
+        "model",
+        "forecast_horizon_hours",
+        "target_acquisition_time_utc",
+        "forecast_issue_time_utc",
+        "total_grid_cells",
+        "available_grid_cells",
+        "missing_grid_cells",
+        "coverage_pct",
+        "geometry_join",
+        "cells"
+      ],
+      "source": "Phase 1/2 verified artifacts or existing grid metadata",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2026-05-16T05:17:34.218000+00:00",
+        "end_utc": "2026-05-17T05:17:34.218000+00:00"
+      },
+      "region_coverage": [
+        "Clement Town"
+      ],
+      "data_classification": "human verification sample",
+      "contains_actual_validation_outcomes": true,
+      "test_isolation_status": "Test rows not opened; application historical cutoff is exclusive at 2026-05-25T00:00:00+00:00.",
+      "generated_at_utc": "2026-12-10T13:38:52.319530+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "samples/model_comparison_sample.json",
+      "format": "json",
+      "file_size_bytes": 1063,
+      "sha256": "ee2065a56512493da7adfa75e3950394dffff4bb8e9309d21008b4dce1315b52",
+      "record_or_feature_count": 0,
+      "schema": [
+        "cohort",
+        "metrics",
+        "note"
+      ],
+      "source": "Phase 1/2 verified artifacts or existing grid metadata",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2026-01-25T05:18:33.033000+00:00",
+        "end_utc": "2026-05-17T05:17:34.218000+00:00",
+        "cohort": "external validation development cohort"
+      },
+      "region_coverage": [
+        "FRI",
+        "Clock Tower",
+        "ISBT",
+        "Rajpur",
+        "Clement Town",
+        "Rispana"
+      ],
+      "data_classification": "human verification sample",
+      "contains_actual_validation_outcomes": true,
+      "test_isolation_status": "Test rows not opened; application historical cutoff is exclusive at 2026-05-25T00:00:00+00:00.",
+      "generated_at_utc": "2026-12-10T13:38:52.328686+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "samples/region_summary_sample.json",
+      "format": "json",
+      "file_size_bytes": 4389,
+      "sha256": "e2bb640e3ce86c95a30b44b4d8c6919ab8dccbbf0e572966699b87378f824826",
+      "record_or_feature_count": 0,
+      "schema": [
+        "region_name",
+        "metrics",
+        "cohort"
+      ],
+      "source": "Phase 1/2 verified artifacts or existing grid metadata",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "status": "not time-indexed (static metadata or no single date range)"
+      },
+      "region_coverage": [
+        "FRI"
+      ],
+      "data_classification": "human verification sample",
+      "contains_actual_validation_outcomes": true,
+      "test_isolation_status": "Test rows not opened; application historical cutoff is exclusive at 2026-05-25T00:00:00+00:00.",
+      "generated_at_utc": "2026-12-10T13:38:52.333218+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "samples/vegetation_sample.csv",
+      "format": "csv",
+      "file_size_bytes": 38707,
+      "sha256": "5ad53f7dbe329932a27c9dfb8ee051a2c424e2ff564c24fd6ee01a790262769f",
+      "record_or_feature_count": 100,
+      "schema": [
+        "grid_id",
+        "region_id",
+        "region_name",
+        "latitude",
+        "longitude",
+        "observation_date",
+        "NDVI",
+        "NDBI",
+        "NDWI",
+        "valid_fraction",
+        "quality_pass",
+        "source_image_ids",
+        "granule_count",
+        "earliest_acquisition_ms",
+        "latest_acquisition_ms",
+        "earliest_generation_ms",
+        "latest_generation_ms",
+        "inside_fraction",
+        "data_mode"
+      ],
+      "source": "data/processed/sentinel2/historical_by_year/",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2018-01-15T00:00:00+00:00",
+        "end_utc": "2022-01-14T00:00:00+00:00"
+      },
+      "region_coverage": [
+        "Clock Tower",
+        "FRI",
+        "Rajpur"
+      ],
+      "data_classification": "human verification sample",
+      "contains_actual_validation_outcomes": false,
+      "test_isolation_status": "No test data included.",
+      "generated_at_utc": "2026-12-10T13:38:52.351741+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "vegetation/available_dates.json",
+      "format": "json",
+      "file_size_bytes": 90266,
+      "sha256": "34d753461cbd2033fd718a81538c73be903f1f24c4525d55e7fe2c6b6390e87e",
+      "record_or_feature_count": 476,
+      "schema": [
+        "source",
+        "cutoff_exclusive_utc",
+        "test_isolation",
+        "dates"
+      ],
+      "source": "data/processed/sentinel2/historical_by_year/",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2018-01-15T00:00:00+00:00",
+        "end_utc": "2026-05-23T00:00:00+00:00"
+      },
+      "region_coverage": [
+        "FRI",
+        "Clock Tower",
+        "ISBT",
+        "Rajpur",
+        "Clement Town",
+        "Rispana"
+      ],
+      "data_classification": "historical observation",
+      "contains_actual_validation_outcomes": false,
+      "test_isolation_status": "No test data included.",
+      "generated_at_utc": "2026-12-10T13:38:52.361283+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "vegetation/grid_observations/sentinel2_observations_2018.parquet",
+      "format": "parquet",
+      "file_size_bytes": 2331701,
+      "sha256": "1df13b899ce4becc1e8924920283344c6b4aa897e5b584c988c87349e3b8ba74",
+      "record_or_feature_count": 76026,
+      "schema": [
+        "grid_id",
+        "region_id",
+        "region_name",
+        "latitude",
+        "longitude",
+        "observation_date",
+        "NDVI",
+        "NDBI",
+        "NDWI",
+        "valid_fraction",
+        "quality_pass",
+        "source_image_ids",
+        "granule_count",
+        "earliest_acquisition_ms",
+        "latest_acquisition_ms",
+        "earliest_generation_ms",
+        "latest_generation_ms",
+        "inside_fraction",
+        "data_mode"
+      ],
+      "source": "data/processed/sentinel2/historical_by_year/",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2018-01-15T00:00:00+00:00",
+        "end_utc": "2018-12-31T00:00:00+00:00"
+      },
+      "region_coverage": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rajpur",
+        "Rispana"
+      ],
+      "data_classification": "historical observation",
+      "contains_actual_validation_outcomes": false,
+      "test_isolation_status": "No test data included.",
+      "generated_at_utc": "2026-12-10T13:38:52.403814+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "vegetation/grid_observations/sentinel2_observations_2019.parquet",
+      "format": "parquet",
+      "file_size_bytes": 3141933,
+      "sha256": "daaf69fe699ec1d259def14a8b5a1220a191fd934b5a3572a756d25d59b6da6f",
+      "record_or_feature_count": 99993,
+      "schema": [
+        "grid_id",
+        "region_id",
+        "region_name",
+        "latitude",
+        "longitude",
+        "observation_date",
+        "NDVI",
+        "NDBI",
+        "NDWI",
+        "valid_fraction",
+        "quality_pass",
+        "source_image_ids",
+        "granule_count",
+        "earliest_acquisition_ms",
+        "latest_acquisition_ms",
+        "earliest_generation_ms",
+        "latest_generation_ms",
+        "inside_fraction",
+        "data_mode"
+      ],
+      "source": "data/processed/sentinel2/historical_by_year/",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2019-01-15T00:00:00+00:00",
+        "end_utc": "2019-12-31T00:00:00+00:00"
+      },
+      "region_coverage": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rajpur",
+        "Rispana"
+      ],
+      "data_classification": "historical observation",
+      "contains_actual_validation_outcomes": false,
+      "test_isolation_status": "No test data included.",
+      "generated_at_utc": "2026-12-10T13:38:52.448070+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "vegetation/grid_observations/sentinel2_observations_2020.parquet",
+      "format": "parquet",
+      "file_size_bytes": 3244126,
+      "sha256": "6b26b1f09d292078a58470c16bc01b7f57aa2e9192ede392490e4003f30b45f6",
+      "record_or_feature_count": 102952,
+      "schema": [
+        "grid_id",
+        "region_id",
+        "region_name",
+        "latitude",
+        "longitude",
+        "observation_date",
+        "NDVI",
+        "NDBI",
+        "NDWI",
+        "valid_fraction",
+        "quality_pass",
+        "source_image_ids",
+        "granule_count",
+        "earliest_acquisition_ms",
+        "latest_acquisition_ms",
+        "earliest_generation_ms",
+        "latest_generation_ms",
+        "inside_fraction",
+        "data_mode"
+      ],
+      "source": "data/processed/sentinel2/historical_by_year/",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2020-01-05T00:00:00+00:00",
+        "end_utc": "2020-12-30T00:00:00+00:00"
+      },
+      "region_coverage": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rajpur",
+        "Rispana"
+      ],
+      "data_classification": "historical observation",
+      "contains_actual_validation_outcomes": false,
+      "test_isolation_status": "No test data included.",
+      "generated_at_utc": "2026-12-10T13:38:52.491288+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "vegetation/grid_observations/sentinel2_observations_2021.parquet",
+      "format": "parquet",
+      "file_size_bytes": 3378654,
+      "sha256": "f9f5129d898aaf5c9b689323b27041b795b2ba735a00dacea07d0f11094acefe",
+      "record_or_feature_count": 108116,
+      "schema": [
+        "grid_id",
+        "region_id",
+        "region_name",
+        "latitude",
+        "longitude",
+        "observation_date",
+        "NDVI",
+        "NDBI",
+        "NDWI",
+        "valid_fraction",
+        "quality_pass",
+        "source_image_ids",
+        "granule_count",
+        "earliest_acquisition_ms",
+        "latest_acquisition_ms",
+        "earliest_generation_ms",
+        "latest_generation_ms",
+        "inside_fraction",
+        "data_mode"
+      ],
+      "source": "data/processed/sentinel2/historical_by_year/",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2021-01-04T00:00:00+00:00",
+        "end_utc": "2021-12-25T00:00:00+00:00"
+      },
+      "region_coverage": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rajpur",
+        "Rispana"
+      ],
+      "data_classification": "historical observation",
+      "contains_actual_validation_outcomes": false,
+      "test_isolation_status": "No test data included.",
+      "generated_at_utc": "2026-12-10T13:38:52.535778+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "vegetation/grid_observations/sentinel2_observations_2022.parquet",
+      "format": "parquet",
+      "file_size_bytes": 3319926,
+      "sha256": "a1673df776bc6e75f7407646b582ec991b42482b963af183a59869f144eabca2",
+      "record_or_feature_count": 107849,
+      "schema": [
+        "grid_id",
+        "region_id",
+        "region_name",
+        "latitude",
+        "longitude",
+        "observation_date",
+        "NDVI",
+        "NDBI",
+        "NDWI",
+        "valid_fraction",
+        "quality_pass",
+        "source_image_ids",
+        "granule_count",
+        "earliest_acquisition_ms",
+        "latest_acquisition_ms",
+        "earliest_generation_ms",
+        "latest_generation_ms",
+        "inside_fraction",
+        "data_mode"
+      ],
+      "source": "data/processed/sentinel2/historical_by_year/",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2022-01-09T00:00:00+00:00",
+        "end_utc": "2022-12-30T00:00:00+00:00"
+      },
+      "region_coverage": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rajpur",
+        "Rispana"
+      ],
+      "data_classification": "historical observation",
+      "contains_actual_validation_outcomes": false,
+      "test_isolation_status": "No test data included.",
+      "generated_at_utc": "2026-12-10T13:38:52.582450+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "vegetation/grid_observations/sentinel2_observations_2023.parquet",
+      "format": "parquet",
+      "file_size_bytes": 3129573,
+      "sha256": "dba6c670d7f20281a1808bf10ed2537aeb2f4dd95e04aa083a742d8bfa60e9c3",
+      "record_or_feature_count": 101710,
+      "schema": [
+        "grid_id",
+        "region_id",
+        "region_name",
+        "latitude",
+        "longitude",
+        "observation_date",
+        "NDVI",
+        "NDBI",
+        "NDWI",
+        "valid_fraction",
+        "quality_pass",
+        "source_image_ids",
+        "granule_count",
+        "earliest_acquisition_ms",
+        "latest_acquisition_ms",
+        "earliest_generation_ms",
+        "latest_generation_ms",
+        "inside_fraction",
+        "data_mode"
+      ],
+      "source": "data/processed/sentinel2/historical_by_year/",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2023-01-04T00:00:00+00:00",
+        "end_utc": "2023-12-30T00:00:00+00:00"
+      },
+      "region_coverage": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rajpur",
+        "Rispana"
+      ],
+      "data_classification": "historical observation",
+      "contains_actual_validation_outcomes": false,
+      "test_isolation_status": "No test data included.",
+      "generated_at_utc": "2026-12-10T13:38:52.623520+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "vegetation/grid_observations/sentinel2_observations_2024.parquet",
+      "format": "parquet",
+      "file_size_bytes": 3519643,
+      "sha256": "beed3cf8716245e454a103b9e0bccc07f2ffa3102f2d94e9ebf78d70e468b1be",
+      "record_or_feature_count": 114923,
+      "schema": [
+        "grid_id",
+        "region_id",
+        "region_name",
+        "latitude",
+        "longitude",
+        "observation_date",
+        "NDVI",
+        "NDBI",
+        "NDWI",
+        "valid_fraction",
+        "quality_pass",
+        "source_image_ids",
+        "granule_count",
+        "earliest_acquisition_ms",
+        "latest_acquisition_ms",
+        "earliest_generation_ms",
+        "latest_generation_ms",
+        "inside_fraction",
+        "data_mode"
+      ],
+      "source": "data/processed/sentinel2/historical_by_year/",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2024-01-04T00:00:00+00:00",
+        "end_utc": "2024-12-29T00:00:00+00:00"
+      },
+      "region_coverage": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rajpur",
+        "Rispana"
+      ],
+      "data_classification": "historical observation",
+      "contains_actual_validation_outcomes": false,
+      "test_isolation_status": "No test data included.",
+      "generated_at_utc": "2026-12-10T13:38:52.673987+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "vegetation/grid_observations/sentinel2_observations_2025.parquet",
+      "format": "parquet",
+      "file_size_bytes": 3935775,
+      "sha256": "ea393c00a10f5ca764dc45ddd7f325707adc0a7c2d2cf9ac9609269a237ccb7b",
+      "record_or_feature_count": 128827,
+      "schema": [
+        "grid_id",
+        "region_id",
+        "region_name",
+        "latitude",
+        "longitude",
+        "observation_date",
+        "NDVI",
+        "NDBI",
+        "NDWI",
+        "valid_fraction",
+        "quality_pass",
+        "source_image_ids",
+        "granule_count",
+        "earliest_acquisition_ms",
+        "latest_acquisition_ms",
+        "earliest_generation_ms",
+        "latest_generation_ms",
+        "inside_fraction",
+        "data_mode"
+      ],
+      "source": "data/processed/sentinel2/historical_by_year/",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2025-01-13T00:00:00+00:00",
+        "end_utc": "2025-12-29T00:00:00+00:00"
+      },
+      "region_coverage": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rajpur",
+        "Rispana"
+      ],
+      "data_classification": "historical observation",
+      "contains_actual_validation_outcomes": false,
+      "test_isolation_status": "No test data included.",
+      "generated_at_utc": "2026-12-10T13:38:52.725369+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "vegetation/grid_observations/sentinel2_observations_2026.parquet",
+      "format": "parquet",
+      "file_size_bytes": 1605045,
+      "sha256": "ed42c557d258ba63cf336373f86518c68a3d75f791e866545ab85936eeff66e4",
+      "record_or_feature_count": 51530,
+      "schema": [
+        "grid_id",
+        "region_id",
+        "region_name",
+        "latitude",
+        "longitude",
+        "observation_date",
+        "NDVI",
+        "NDBI",
+        "NDWI",
+        "valid_fraction",
+        "quality_pass",
+        "source_image_ids",
+        "granule_count",
+        "earliest_acquisition_ms",
+        "latest_acquisition_ms",
+        "earliest_generation_ms",
+        "latest_generation_ms",
+        "inside_fraction",
+        "data_mode"
+      ],
+      "source": "data/processed/sentinel2/historical_by_year/",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "start_utc": "2026-01-03T00:00:00+00:00",
+        "end_utc": "2026-05-23T00:00:00+00:00"
+      },
+      "region_coverage": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rajpur",
+        "Rispana"
+      ],
+      "data_classification": "historical observation",
+      "contains_actual_validation_outcomes": false,
+      "test_isolation_status": "No test data included.",
+      "generated_at_utc": "2026-12-10T13:38:52.753895+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "vegetation/regional_summary.csv",
+      "format": "csv",
+      "file_size_bytes": 1036,
+      "sha256": "164e8a3b4d04a5f7426896389e7ceb0c071b8dad6dcce67f2fb81418affdbb78",
+      "record_or_feature_count": 6,
+      "schema": [
+        "region_name",
+        "acquisitions",
+        "average_observed_cells",
+        "mean_NDVI",
+        "median_NDVI",
+        "mean_NDBI",
+        "median_NDBI",
+        "mean_NDWI",
+        "median_NDWI"
+      ],
+      "source": "data/processed/sentinel2/historical_by_year/",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "status": "not time-indexed (static metadata or no single date range)"
+      },
+      "region_coverage": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rajpur",
+        "Rispana"
+      ],
+      "data_classification": "historical observation",
+      "contains_actual_validation_outcomes": false,
+      "test_isolation_status": "No test data included.",
+      "generated_at_utc": "2026-12-10T13:38:52.766064+00:00",
+      "app_data_version": "1.0.0"
+    },
+    {
+      "relative_path": "vegetation/regional_summary.parquet",
+      "format": "parquet",
+      "file_size_bytes": 6476,
+      "sha256": "3217d7d09aa29c8993db2adcdd6a993430eb1ce25361a68f69a1963d62f97969",
+      "record_or_feature_count": 6,
+      "schema": [
+        "region_name",
+        "acquisitions",
+        "average_observed_cells",
+        "mean_NDVI",
+        "median_NDVI",
+        "mean_NDBI",
+        "median_NDBI",
+        "mean_NDWI",
+        "median_NDWI"
+      ],
+      "source": "data/processed/sentinel2/historical_by_year/",
+      "transformation": "Application Phase 1A. Forecasts and joins use record_id/grid_id; historical observations use accepted annual sources with a cutoff at the start of the first locked-test target date. See reports/app_phase1a/.",
+      "date_range_utc": {
+        "status": "not time-indexed (static metadata or no single date range)"
+      },
+      "region_coverage": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rajpur",
+        "Rispana"
+      ],
+      "data_classification": "historical observation",
+      "contains_actual_validation_outcomes": false,
+      "test_isolation_status": "No test data included.",
+      "generated_at_utc": "2026-12-10T13:38:52.775867+00:00",
+      "app_data_version": "1.0.0"
+    }
+  ]
+}

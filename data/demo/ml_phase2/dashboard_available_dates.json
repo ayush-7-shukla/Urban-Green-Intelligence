@@ -1,0 +1,125 @@
+{
+  "forecast_type": "archived validation forecasts; not live future forecasts",
+  "dates": [
+    {
+      "target_acquisition_time": "2026-01-25T05:18:33.033000+00:00",
+      "available_grid_cells": 69,
+      "prediction_rows": 207,
+      "predicted_grid_cells": 69,
+      "regions": [
+        "Clement Town"
+      ],
+      "forecast_horizons": [
+        24,
+        48,
+        72
+      ]
+    },
+    {
+      "target_acquisition_time": "2026-02-26T05:18:27.071000+00:00",
+      "available_grid_cells": 140,
+      "prediction_rows": 420,
+      "predicted_grid_cells": 140,
+      "regions": [
+        "Clock Tower",
+        "FRI",
+        "Rispana"
+      ],
+      "forecast_horizons": [
+        24,
+        48,
+        72
+      ]
+    },
+    {
+      "target_acquisition_time": "2026-03-06T05:18:33.697000+00:00",
+      "available_grid_cells": 1225,
+      "prediction_rows": 3675,
+      "predicted_grid_cells": 1225,
+      "regions": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rispana"
+      ],
+      "forecast_horizons": [
+        24,
+        48,
+        72
+      ]
+    },
+    {
+      "target_acquisition_time": "2026-03-22T05:18:22.777000+00:00",
+      "available_grid_cells": 36,
+      "prediction_rows": 108,
+      "predicted_grid_cells": 36,
+      "regions": [
+        "Clock Tower",
+        "FRI",
+        "Rispana"
+      ],
+      "forecast_horizons": [
+        24,
+        48,
+        72
+      ]
+    },
+    {
+      "target_acquisition_time": "2026-04-15T05:18:01.268000+00:00",
+      "available_grid_cells": 1469,
+      "prediction_rows": 4407,
+      "predicted_grid_cells": 1469,
+      "regions": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rispana"
+      ],
+      "forecast_horizons": [
+        24,
+        48,
+        72
+      ]
+    },
+    {
+      "target_acquisition_time": "2026-04-23T05:18:12.588000+00:00",
+      "available_grid_cells": 1691,
+      "prediction_rows": 5073,
+      "predicted_grid_cells": 1691,
+      "regions": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rajpur",
+        "Rispana"
+      ],
+      "forecast_horizons": [
+        24,
+        48,
+        72
+      ]
+    },
+    {
+      "target_acquisition_time": "2026-05-17T05:17:34.218000+00:00",
+      "available_grid_cells": 2063,
+      "prediction_rows": 6188,
+      "predicted_grid_cells": 2063,
+      "regions": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rajpur",
+        "Rispana"
+      ],
+      "forecast_horizons": [
+        24,
+        48,
+        72
+      ]
+    }
+  ]
+}

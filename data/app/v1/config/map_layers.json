@@ -1,0 +1,185 @@
+{
+  "domain_method": "Combined full external validation actual/predicted LST 5th–95th percentiles; consistent actual/predicted/model scale, not heat-risk thresholds.",
+  "layers": [
+    {
+      "layer_id": "predicted_lst",
+      "display_name": "Predicted daytime Landsat LST",
+      "units": "°C",
+      "description": "Archived validation model prediction.",
+      "source_field": "predicted_LST_Celsius",
+      "palette": [
+        "#313695",
+        "#74add1",
+        "#ffffbf",
+        "#fdae61",
+        "#a50026"
+      ],
+      "legend_domain": [
+        25.7075602159853,
+        44.6710056675927
+      ],
+      "no_data_color": "#9ca3af",
+      "precision": 1,
+      "represents": "prediction"
+    },
+    {
+      "layer_id": "actual_lst",
+      "display_name": "Observed clear-sky Landsat LST",
+      "units": "°C",
+      "description": "Retrospective validation target; unavailable at forecast issue time.",
+      "source_field": "actual_LST_Celsius",
+      "palette": [
+        "#313695",
+        "#74add1",
+        "#ffffbf",
+        "#fdae61",
+        "#a50026"
+      ],
+      "legend_domain": [
+        25.7075602159853,
+        44.6710056675927
+      ],
+      "no_data_color": "#9ca3af",
+      "precision": 1,
+      "represents": "retrospective_observation"
+    },
+    {
+      "layer_id": "signed_error",
+      "display_name": "Prediction error (predicted − actual)",
+      "units": "°C",
+      "description": "Positive means model overprediction.",
+      "source_field": "signed_error_Celsius",
+      "palette": [
+        "#2166ac",
+        "#f7f7f7",
+        "#b2182b"
+      ],
+      "legend_domain": [
+        -12.060864951702168,
+        0,
+        12.060864951702168
+      ],
+      "no_data_color": "#9ca3af",
+      "precision": 1,
+      "represents": "validation_diagnostic"
+    },
+    {
+      "layer_id": "absolute_error",
+      "display_name": "Absolute prediction error",
+      "units": "°C",
+      "description": "Retrospective validation diagnostic.",
+      "source_field": "absolute_error_Celsius",
+      "palette": [
+        "#ffffcc",
+        "#fd8d3c",
+        "#800026"
+      ],
+      "legend_domain": [
+        0,
+        12.060864951702168
+      ],
+      "no_data_color": "#9ca3af",
+      "precision": 1,
+      "represents": "validation_diagnostic"
+    },
+    {
+      "layer_id": "ndvi",
+      "display_name": "NDVI",
+      "units": "unitless index",
+      "description": "Vegetation spectral index; not percent tree cover.",
+      "source_field": "NDVI",
+      "palette": [
+        "#a50026",
+        "#ffffbf",
+        "#1a9850"
+      ],
+      "legend_domain": [
+        -1,
+        0,
+        1
+      ],
+      "no_data_color": "#9ca3af",
+      "precision": 3,
+      "represents": "satellite_observation"
+    },
+    {
+      "layer_id": "ndbi",
+      "display_name": "NDBI",
+      "units": "unitless index",
+      "description": "Built-up spectral index; not exact built-up fraction.",
+      "source_field": "NDBI",
+      "palette": [
+        "#a50026",
+        "#ffffbf",
+        "#8c510a"
+      ],
+      "legend_domain": [
+        -1,
+        0,
+        1
+      ],
+      "no_data_color": "#9ca3af",
+      "precision": 3,
+      "represents": "satellite_observation"
+    },
+    {
+      "layer_id": "ndwi",
+      "display_name": "NDWI",
+      "units": "unitless index",
+      "description": "Water-related spectral index; not direct soil moisture.",
+      "source_field": "NDWI",
+      "palette": [
+        "#a50026",
+        "#ffffbf",
+        "#2c7bb6"
+      ],
+      "legend_domain": [
+        -1,
+        0,
+        1
+      ],
+      "no_data_color": "#9ca3af",
+      "precision": 3,
+      "represents": "satellite_observation"
+    },
+    {
+      "layer_id": "elevation",
+      "display_name": "Elevation",
+      "units": "m",
+      "description": "Static elevation field already present in development forecasting data.",
+      "source_field": "elevation_m",
+      "palette": [
+        "#f7f7f7",
+        "#969696",
+        "#252525"
+      ],
+      "legend_domain": [
+        587.6767895878526,
+        883.201665459812
+      ],
+      "no_data_color": "#9ca3af",
+      "precision": 0,
+      "represents": "static_context"
+    },
+    {
+      "layer_id": "data_availability",
+      "display_name": "Data availability",
+      "units": "category",
+      "description": "Coverage count over expected grid cells.",
+      "source_field": "available_grid_cells / expected_grid_cells",
+      "palette": [
+        "#238b45",
+        "#a1d99b",
+        "#9ca3af"
+      ],
+      "legend_domain": [
+        "available",
+        "partial",
+        "unavailable"
+      ],
+      "no_data_color": "#9ca3af",
+      "precision": 0,
+      "represents": "coverage"
+    }
+  ]
+}

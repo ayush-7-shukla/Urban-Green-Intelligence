@@ -1,0 +1,7 @@
+model_name,RMSE_Celsius
+historical_climatology,1.913285688428852
+linear_regression,2.879117318423334
+persistence,9.592357533240959
+random_forest,3.677606083051818
+ridge_regression,2.93472262809857
+xgboost,3.100322514833532

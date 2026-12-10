@@ -1,0 +1,50 @@
+phase: ml_phase1_initial_baselines
+dataset_version: 1.0.0
+feature_configuration: effective_13_features
+target: target_LST_Celsius
+split_policy: chronological_60_20_20_grouped_by_target_acquisition
+permitted_partitions: [train, validation]
+test_predictions_or_metrics: false
+random_state: 42
+worker_limit: 1
+features:
+  - previous_LST_Celsius
+  - lagged_7day_rainfall_mm
+  - elevation_m
+  - NDVI
+  - NDBI
+  - NDWI
+  - forecast_temperature_2m
+  - forecast_shortwave_radiation
+  - forecast_cloud_cover
+  - forecast_horizon_hours
+  - LST_age_days
+  - satellite_index_age_days
+  - month
+excluded_after_audit:
+  forecast_precipitation: constant_zero_at_selected_development_valid_hours
+  weather_forecast_lead_hours: exactly_redundant_with_horizon_plus_11
+models:
+  linear_regression:
+    standard_scaler: true
+    scaler_fit_partition: train
+    random_state: null
+  random_forest:
+    n_estimators: 200
+    max_depth: 15
+    min_samples_split: 5
+    min_samples_leaf: 3
+    max_features: 1.0
+    random_state: 42
+    n_jobs: 1
+  xgboost:
+    objective: reg:squarederror
+    n_estimators: 300
+    max_depth: 5
+    learning_rate: 0.05
+    subsample: 0.8
+    colsample_bytree: 0.8
+    reg_lambda: 1.0
+    random_state: 42
+    tree_method: hist
+    n_jobs: 1

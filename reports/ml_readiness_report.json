@@ -1,0 +1,738 @@
+{
+  "unique_forecast_target_dates": 35,
+  "accepted_rows_by_year_horizon": [
+    {
+      "year": 2024,
+      "forecast_horizon_hours": 24,
+      "candidate_rows": 23115,
+      "accepted_rows": 9660,
+      "candidate_target_times": 14,
+      "regions": 6,
+      "independent_target_times": 7,
+      "accepted_regions": 6
+    },
+    {
+      "year": 2024,
+      "forecast_horizon_hours": 48,
+      "candidate_rows": 21025,
+      "accepted_rows": 9660,
+      "candidate_target_times": 13,
+      "regions": 6,
+      "independent_target_times": 7,
+      "accepted_regions": 6
+    },
+    {
+      "year": 2024,
+      "forecast_horizon_hours": 72,
+      "candidate_rows": 21025,
+      "accepted_rows": 9659,
+      "candidate_target_times": 13,
+      "regions": 6,
+      "independent_target_times": 7,
+      "accepted_regions": 6
+    },
+    {
+      "year": 2025,
+      "forecast_horizon_hours": 24,
+      "candidate_rows": 23944,
+      "accepted_rows": 19708,
+      "candidate_target_times": 14,
+      "regions": 6,
+      "independent_target_times": 12,
+      "accepted_regions": 6
+    },
+    {
+      "year": 2025,
+      "forecast_horizon_hours": 48,
+      "candidate_rows": 23944,
+      "accepted_rows": 19387,
+      "candidate_target_times": 14,
+      "regions": 6,
+      "independent_target_times": 11,
+      "accepted_regions": 6
+    },
+    {
+      "year": 2025,
+      "forecast_horizon_hours": 72,
+      "candidate_rows": 23944,
+      "accepted_rows": 19387,
+      "candidate_target_times": 14,
+      "regions": 6,
+      "independent_target_times": 11,
+      "accepted_regions": 6
+    },
+    {
+      "year": 2026,
+      "forecast_horizon_hours": 24,
+      "candidate_rows": 24997,
+      "accepted_rows": 21276,
+      "candidate_target_times": 17,
+      "regions": 6,
+      "independent_target_times": 16,
+      "accepted_regions": 6
+    },
+    {
+      "year": 2026,
+      "forecast_horizon_hours": 48,
+      "candidate_rows": 24997,
+      "accepted_rows": 19485,
+      "candidate_target_times": 17,
+      "regions": 6,
+      "independent_target_times": 15,
+      "accepted_regions": 6
+    },
+    {
+      "year": 2026,
+      "forecast_horizon_hours": 72,
+      "candidate_rows": 24997,
+      "accepted_rows": 19484,
+      "candidate_target_times": 17,
+      "regions": 6,
+      "independent_target_times": 15,
+      "accepted_regions": 6
+    }
+  ],
+  "accepted_rows_by_year_season_horizon": [
+    {
+      "year": 2024,
+      "target_season": "autumn",
+      "forecast_horizon_hours": 24,
+      "accepted_rows": 5761,
+      "independent_target_times": 4,
+      "regions": 6
+    },
+    {
+      "year": 2024,
+      "target_season": "autumn",
+      "forecast_horizon_hours": 48,
+      "accepted_rows": 5761,
+      "independent_target_times": 4,
+      "regions": 6
+    },
+    {
+      "year": 2024,
+      "target_season": "autumn",
+      "forecast_horizon_hours": 72,
+      "accepted_rows": 5760,
+      "independent_target_times": 4,
+      "regions": 6
+    },
+    {
+      "year": 2024,
+      "target_season": "winter",
+      "forecast_horizon_hours": 24,
+      "accepted_rows": 3899,
+      "independent_target_times": 3,
+      "regions": 6
+    },
+    {
+      "year": 2024,
+      "target_season": "winter",
+      "forecast_horizon_hours": 48,
+      "accepted_rows": 3899,
+      "independent_target_times": 3,
+      "regions": 6
+    },
+    {
+      "year": 2024,
+      "target_season": "winter",
+      "forecast_horizon_hours": 72,
+      "accepted_rows": 3899,
+      "independent_target_times": 3,
+      "regions": 6
+    },
+    {
+      "year": 2025,
+      "target_season": "autumn",
+      "forecast_horizon_hours": 24,
+      "accepted_rows": 1878,
+      "independent_target_times": 3,
+      "regions": 5
+    },
+    {
+      "year": 2025,
+      "target_season": "autumn",
+      "forecast_horizon_hours": 48,
+      "accepted_rows": 1557,
+      "independent_target_times": 2,
+      "regions": 5
+    },
+    {
+      "year": 2025,
+      "target_season": "autumn",
+      "forecast_horizon_hours": 72,
+      "accepted_rows": 1557,
+      "independent_target_times": 2,
+      "regions": 5
+    },
+    {
+      "year": 2025,
+      "target_season": "spring",
+      "forecast_horizon_hours": 24,
+      "accepted_rows": 7843,
+      "independent_target_times": 4,
+      "regions": 6
+    },
+    {
+      "year": 2025,
+      "target_season": "spring",
+      "forecast_horizon_hours": 48,
+      "accepted_rows": 7843,
+      "independent_target_times": 4,
+      "regions": 6
+    },
+    {
+      "year": 2025,
+      "target_season": "spring",
+      "forecast_horizon_hours": 72,
+      "accepted_rows": 7843,
+      "independent_target_times": 4,
+      "regions": 6
+    },
+    {
+      "year": 2025,
+      "target_season": "winter",
+      "forecast_horizon_hours": 24,
+      "accepted_rows": 9987,
+      "independent_target_times": 5,
+      "regions": 6
+    },
+    {
+      "year": 2025,
+      "target_season": "winter",
+      "forecast_horizon_hours": 48,
+      "accepted_rows": 9987,
+      "independent_target_times": 5,
+      "regions": 6
+    },
+    {
+      "year": 2025,
+      "target_season": "winter",
+      "forecast_horizon_hours": 72,
+      "accepted_rows": 9987,
+      "independent_target_times": 5,
+      "regions": 6
+    },
+    {
+      "year": 2026,
+      "target_season": "autumn",
+      "forecast_horizon_hours": 24,
+      "accepted_rows": 7327,
+      "independent_target_times": 5,
+      "regions": 6
+    },
+    {
+      "year": 2026,
+      "target_season": "autumn",
+      "forecast_horizon_hours": 48,
+      "accepted_rows": 5536,
+      "independent_target_times": 4,
+      "regions": 6
+    },
+    {
+      "year": 2026,
+      "target_season": "autumn",
+      "forecast_horizon_hours": 72,
+      "accepted_rows": 5536,
+      "independent_target_times": 4,
+      "regions": 6
+    },
+    {
+      "year": 2026,
+      "target_season": "spring",
+      "forecast_horizon_hours": 24,
+      "accepted_rows": 8884,
+      "independent_target_times": 6,
+      "regions": 6
+    },
+    {
+      "year": 2026,
+      "target_season": "spring",
+      "forecast_horizon_hours": 48,
+      "accepted_rows": 8884,
+      "independent_target_times": 6,
+      "regions": 6
+    },
+    {
+      "year": 2026,
+      "target_season": "spring",
+      "forecast_horizon_hours": 72,
+      "accepted_rows": 8883,
+      "independent_target_times": 6,
+      "regions": 6
+    },
+    {
+      "year": 2026,
+      "target_season": "summer",
+      "forecast_horizon_hours": 24,
+      "accepted_rows": 2400,
+      "independent_target_times": 1,
+      "regions": 6
+    },
+    {
+      "year": 2026,
+      "target_season": "summer",
+      "forecast_horizon_hours": 48,
+      "accepted_rows": 2400,
+      "independent_target_times": 1,
+      "regions": 6
+    },
+    {
+      "year": 2026,
+      "target_season": "summer",
+      "forecast_horizon_hours": 72,
+      "accepted_rows": 2400,
+      "independent_target_times": 1,
+      "regions": 6
+    },
+    {
+      "year": 2026,
+      "target_season": "winter",
+      "forecast_horizon_hours": 24,
+      "accepted_rows": 2665,
+      "independent_target_times": 4,
+      "regions": 5
+    },
+    {
+      "year": 2026,
+      "target_season": "winter",
+      "forecast_horizon_hours": 48,
+      "accepted_rows": 2665,
+      "independent_target_times": 4,
+      "regions": 5
+    },
+    {
+      "year": 2026,
+      "target_season": "winter",
+      "forecast_horizon_hours": 72,
+      "accepted_rows": 2665,
+      "independent_target_times": 4,
+      "regions": 5
+    }
+  ],
+  "region_coverage_by_horizon": [
+    {
+      "horizon": 24,
+      "region": "Clement Town",
+      "candidate_rows": 14704,
+      "accepted_rows": 11102,
+      "independent_target_times": 29,
+      "distinct_grid_ids": 400
+    },
+    {
+      "horizon": 24,
+      "region": "Clock Tower",
+      "candidate_rows": 13021,
+      "accepted_rows": 9005,
+      "independent_target_times": 28,
+      "distinct_grid_ids": 400
+    },
+    {
+      "horizon": 24,
+      "region": "FRI",
+      "candidate_rows": 13258,
+      "accepted_rows": 9255,
+      "independent_target_times": 31,
+      "distinct_grid_ids": 400
+    },
+    {
+      "horizon": 24,
+      "region": "ISBT",
+      "candidate_rows": 14355,
+      "accepted_rows": 10630,
+      "independent_target_times": 28,
+      "distinct_grid_ids": 400
+    },
+    {
+      "horizon": 24,
+      "region": "Rajpur",
+      "candidate_rows": 3369,
+      "accepted_rows": 1431,
+      "independent_target_times": 16,
+      "distinct_grid_ids": 400
+    },
+    {
+      "horizon": 24,
+      "region": "Rispana",
+      "candidate_rows": 13349,
+      "accepted_rows": 9221,
+      "independent_target_times": 28,
+      "distinct_grid_ids": 400
+    },
+    {
+      "horizon": 48,
+      "region": "Clement Town",
+      "candidate_rows": 14304,
+      "accepted_rows": 10702,
+      "independent_target_times": 28,
+      "distinct_grid_ids": 400
+    },
+    {
+      "horizon": 48,
+      "region": "Clock Tower",
+      "candidate_rows": 12621,
+      "accepted_rows": 8630,
+      "independent_target_times": 27,
+      "distinct_grid_ids": 400
+    },
+    {
+      "horizon": 48,
+      "region": "FRI",
+      "candidate_rows": 12858,
+      "accepted_rows": 8735,
+      "independent_target_times": 29,
+      "distinct_grid_ids": 400
+    },
+    {
+      "horizon": 48,
+      "region": "ISBT",
+      "candidate_rows": 13955,
+      "accepted_rows": 10230,
+      "independent_target_times": 27,
+      "distinct_grid_ids": 400
+    },
+    {
+      "horizon": 48,
+      "region": "Rajpur",
+      "candidate_rows": 3279,
+      "accepted_rows": 1414,
+      "independent_target_times": 15,
+      "distinct_grid_ids": 400
+    },
+    {
+      "horizon": 48,
+      "region": "Rispana",
+      "candidate_rows": 12949,
+      "accepted_rows": 8821,
+      "independent_target_times": 27,
+      "distinct_grid_ids": 400
+    },
+    {
+      "horizon": 72,
+      "region": "Clement Town",
+      "candidate_rows": 14304,
+      "accepted_rows": 10700,
+      "independent_target_times": 28,
+      "distinct_grid_ids": 400
+    },
+    {
+      "horizon": 72,
+      "region": "Clock Tower",
+      "candidate_rows": 12621,
+      "accepted_rows": 8630,
+      "independent_target_times": 27,
+      "distinct_grid_ids": 400
+    },
+    {
+      "horizon": 72,
+      "region": "FRI",
+      "candidate_rows": 12858,
+      "accepted_rows": 8735,
+      "independent_target_times": 29,
+      "distinct_grid_ids": 400
+    },
+    {
+      "horizon": 72,
+      "region": "ISBT",
+      "candidate_rows": 13955,
+      "accepted_rows": 10230,
+      "independent_target_times": 27,
+      "distinct_grid_ids": 400
+    },
+    {
+      "horizon": 72,
+      "region": "Rajpur",
+      "candidate_rows": 3279,
+      "accepted_rows": 1414,
+      "independent_target_times": 15,
+      "distinct_grid_ids": 400
+    },
+    {
+      "horizon": 72,
+      "region": "Rispana",
+      "candidate_rows": 12949,
+      "accepted_rows": 8821,
+      "independent_target_times": 27,
+      "distinct_grid_ids": 400
+    }
+  ],
+  "Rajpur_by_horizon": [
+    {
+      "horizon": 24,
+      "region": "Rajpur",
+      "candidate_rows": 3369,
+      "accepted_rows": 1431,
+      "independent_target_times": 16,
+      "distinct_grid_ids": 400
+    },
+    {
+      "horizon": 48,
+      "region": "Rajpur",
+      "candidate_rows": 3279,
+      "accepted_rows": 1414,
+      "independent_target_times": 15,
+      "distinct_grid_ids": 400
+    },
+    {
+      "horizon": 72,
+      "region": "Rajpur",
+      "candidate_rows": 3279,
+      "accepted_rows": 1414,
+      "independent_target_times": 15,
+      "distinct_grid_ids": 400
+    }
+  ],
+  "missing_required_feature_values_in_clean_dataset": {
+    "previous_LST_Celsius": 0,
+    "LST_age_days": 0,
+    "NDVI": 0,
+    "NDBI": 0,
+    "NDWI": 0,
+    "previous_7day_rainfall": 0,
+    "elevation_m": 0,
+    "forecast_air_temperature": 0,
+    "forecast_solar_radiation": 0,
+    "forecast_precipitation": 0,
+    "forecast_cloud_cover": 0
+  },
+  "forecast_cohorts": {
+    "clean_60day_rows": 147706,
+    "clean_32day_rows": 130509,
+    "fallback_candidates_without_previous_LST": 35178
+  },
+  "forecast_weather_summary": [
+    {
+      "year": 2024,
+      "rows": 13320,
+      "unique_runs": 24,
+      "regions": 6,
+      "open_meteo_cache_misses": 198
+    },
+    {
+      "year": 2025,
+      "rows": 25200,
+      "unique_runs": 42,
+      "regions": 6,
+      "open_meteo_cache_misses": 177
+    },
+    {
+      "year": 2026,
+      "rows": 28080,
+      "unique_runs": 51,
+      "regions": 6,
+      "open_meteo_cache_misses": 234
+    }
+  ],
+  "forecast_weather_rows": 66600,
+  "forecast_weather_cache_misses": 609,
+  "calendar_year_splits_supported": true,
+  "annual_split_coverage": [
+    {
+      "year": 2024,
+      "accepted_target_dates_min_across_horizons": 7,
+      "horizons_present": [
+        24,
+        48,
+        72
+      ],
+      "regions_min_across_horizons": 6,
+      "seasons_present": [
+        "autumn",
+        "winter"
+      ]
+    },
+    {
+      "year": 2025,
+      "accepted_target_dates_min_across_horizons": 11,
+      "horizons_present": [
+        24,
+        48,
+        72
+      ],
+      "regions_min_across_horizons": 6,
+      "seasons_present": [
+        "autumn",
+        "spring",
+        "winter"
+      ]
+    },
+    {
+      "year": 2026,
+      "accepted_target_dates_min_across_horizons": 15,
+      "horizons_present": [
+        24,
+        48,
+        72
+      ],
+      "regions_min_across_horizons": 6,
+      "seasons_present": [
+        "autumn",
+        "spring",
+        "summer",
+        "winter"
+      ]
+    }
+  ],
+  "chronological_60_20_20_coverage": [
+    {
+      "split": "train",
+      "accepted_rows": 94829,
+      "independent_target_dates": 21,
+      "regions": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rajpur",
+        "Rispana"
+      ],
+      "horizons": [
+        24,
+        48,
+        72
+      ],
+      "seasons": [
+        "autumn",
+        "spring",
+        "winter"
+      ]
+    },
+    {
+      "split": "validation",
+      "accepted_rows": 20078,
+      "independent_target_dates": 7,
+      "regions": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rajpur",
+        "Rispana"
+      ],
+      "horizons": [
+        24,
+        48,
+        72
+      ],
+      "seasons": [
+        "spring",
+        "winter"
+      ]
+    },
+    {
+      "split": "test",
+      "accepted_rows": 32799,
+      "independent_target_dates": 7,
+      "regions": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rajpur",
+        "Rispana"
+      ],
+      "horizons": [
+        24,
+        48,
+        72
+      ],
+      "seasons": [
+        "autumn",
+        "spring",
+        "summer"
+      ]
+    }
+  ],
+  "spatial_holdout_coverage": [
+    {
+      "held_out_region": "Clement Town",
+      "accepted_rows": 32504,
+      "independent_target_dates": 29,
+      "horizons": [
+        24,
+        48,
+        72
+      ]
+    },
+    {
+      "held_out_region": "Clock Tower",
+      "accepted_rows": 26265,
+      "independent_target_dates": 28,
+      "horizons": [
+        24,
+        48,
+        72
+      ]
+    },
+    {
+      "held_out_region": "FRI",
+      "accepted_rows": 26725,
+      "independent_target_dates": 31,
+      "horizons": [
+        24,
+        48,
+        72
+      ]
+    },
+    {
+      "held_out_region": "ISBT",
+      "accepted_rows": 31090,
+      "independent_target_dates": 28,
+      "horizons": [
+        24,
+        48,
+        72
+      ]
+    },
+    {
+      "held_out_region": "Rajpur",
+      "accepted_rows": 4259,
+      "independent_target_dates": 16,
+      "horizons": [
+        24,
+        48,
+        72
+      ]
+    },
+    {
+      "held_out_region": "Rispana",
+      "accepted_rows": 26863,
+      "independent_target_dates": 28,
+      "horizons": [
+        24,
+        48,
+        72
+      ]
+    }
+  ],
+  "split_recommendation": "A chronological calendar-year split is structurally supported by the observed accepted data: each available forecast year has accepted dates for all three horizons and all six regions. Use 2024 for training, 2025 for validation, and the latest 2026 observations for test only with a rolling-origin check; 2024 starts after archive eligibility and 2026 is year-to-date. Keep every region cell and horizon for a Landsat acquisition in the same split. Add a separate leave-one-region-out evaluation.",
+  "target_dates_per_year": {
+    "2024": 7,
+    "2025": 12,
+    "2026": 16
+  },
+  "target_dates_per_season": {
+    "autumn": 12,
+    "spring": 10,
+    "summer": 1,
+    "winter": 12
+  },
+  "split_assessment": "A chronological calendar-year split is structurally supported by the observed accepted data: each available forecast year has accepted dates for all three horizons and all six regions. Use 2024 for training, 2025 for validation, and the latest 2026 observations for test only with a rolling-origin check; 2024 starts after archive eligibility and 2026 is year-to-date. Keep every region cell and horizon for a Landsat acquisition in the same split. Add a separate leave-one-region-out evaluation.",
+  "proposed_predictor_columns": [
+    "LST_age_days",
+    "previous_LST_Celsius",
+    "NDVI",
+    "NDBI",
+    "NDWI",
+    "previous_7day_rainfall",
+    "elevation_m",
+    "forecast_air_temperature",
+    "forecast_solar_radiation",
+    "forecast_precipitation",
+    "forecast_cloud_cover",
+    "forecast_horizon_hours",
+    "weather_forecast_lead_hours"
+  ],
+  "target_column": "target_LST_Celsius",
+  "training_started": false
+}

@@ -1,0 +1,63 @@
+{
+  "status": "success",
+  "data": {
+    "grid_id": "G100_2105_33510",
+    "region_name": "Clement Town",
+    "region_id": 5,
+    "latitude": 30.256598583926216,
+    "longitude": 77.99180557655117,
+    "inside_fraction": 0.4350774893911602,
+    "model_id": "ridge_regression",
+    "forecast_horizon_hours": 24,
+    "forecast_issue_time_utc": "2026-05-16T05:17:34.218000+00:00",
+    "target_acquisition_time_utc": "2026-05-17T05:17:34.218000+00:00",
+    "predicted_LST_Celsius": 36.7784792941494,
+    "actual_LST_Celsius_retrospective": 34.061475236213,
+    "prediction_error_predicted_minus_actual_Celsius": 2.71700405793639,
+    "absolute_error_Celsius": 2.71700405793639,
+    "forecast_time_input_features": {
+      "NDVI": 0.5724386020950931,
+      "NDBI": -0.2999313745532468,
+      "NDWI": -0.48690540012783956,
+      "elevation_m": 655.2314653672119,
+      "previous_LST_Celsius": 32.195061429704154,
+      "LST_age_days": 22.9995559027778,
+      "satellite_index_age_days": 2.98402548611111,
+      "forecast_air_temperature": 32.6,
+      "forecast_solar_radiation": 738.0,
+      "forecast_cloud_cover": 0.0,
+      "lagged_7day_rainfall_mm": 5.800000000000001,
+      "month": 5,
+      "forecast_horizon_hours": 24
+    },
+    "feature_units": {
+      "NDVI": "unitless index",
+      "NDBI": "unitless index",
+      "NDWI": "unitless index",
+      "elevation_m": "m",
+      "previous_LST_Celsius": "\u00b0C",
+      "LST_age_days": "days",
+      "satellite_index_age_days": "days",
+      "forecast_air_temperature": "\u00b0C",
+      "forecast_solar_radiation": "W/m\u00b2",
+      "forecast_cloud_cover": "%",
+      "lagged_7day_rainfall_mm": "mm",
+      "month": "calendar month",
+      "forecast_horizon_hours": "hours"
+    },
+    "actual_is_retrospective_outcome": true,
+    "observation_availability": {
+      "previous_LST_observation_time": "2026-04-23T05:18:12.588000+00:00",
+      "previous_LST_available_at": "2026-04-25T12:22:14+00:00",
+      "sentinel_observation_time": "2026-05-13T05:40:34.416000+00:00",
+      "sentinel_available_at": "2026-05-14T10:28:12+00:00",
+      "weather_model": "ecmwf_ifs",
+      "weather_forecast_initialization_time": "2026-05-15T18:00:00Z",
+      "weather_forecast_available_at": "2026-05-16T00:00:00+00:00"
+    }
+  },
+  "metadata": {
+    "prediction_error_convention": "predicted minus actual",
+    "actual_is_retrospective": true
+  }
+}

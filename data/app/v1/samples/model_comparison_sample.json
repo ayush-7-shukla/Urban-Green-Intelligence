@@ -1,0 +1,35 @@
+{
+  "cohort": {
+    "rows_per_model": 20078,
+    "acquisitions": 7,
+    "partition": "validation",
+    "test_used": false
+  },
+  "metrics": [
+    {
+      "model_name": "historical_climatology",
+      "MAE_Celsius": 1.675688637889175,
+      "RMSE_Celsius": 1.913285688428852,
+      "R2": 0.9076265758373366,
+      "bias_pred_minus_actual_Celsius": -0.6115647849142309,
+      "climatology_skill": 0.0
+    },
+    {
+      "model_name": "ridge_regression",
+      "MAE_Celsius": 2.592086548889786,
+      "RMSE_Celsius": 2.93472262809857,
+      "R2": 0.782669080166811,
+      "bias_pred_minus_actual_Celsius": -2.4598766953099505,
+      "climatology_skill": -0.5468783939210662
+    },
+    {
+      "model_name": "xgboost",
+      "MAE_Celsius": 2.4552355222597884,
+      "RMSE_Celsius": 3.100322514833532,
+      "R2": 0.7574500747358919,
+      "bias_pred_minus_actual_Celsius": -1.9328448790086223,
+      "climatology_skill": -0.4652098646157736
+    }
+  ],
+  "note": "Climatology is best overall; Ridge is selected experimental ML; XGBoost has lowest row-level ML MAE."
+}

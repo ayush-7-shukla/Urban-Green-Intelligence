@@ -1,0 +1,90 @@
+{
+  "scenarios": [
+    {
+      "scenario": "Six study regions and grid",
+      "status": "validated_local_authoritative_geojson",
+      "filters": {},
+      "note": "All six region and 2,400 grid polygons passed local geometry, overlap, catalog, and prediction-join checks."
+    },
+    {
+      "scenario": "Recommended Ridge 24 h map",
+      "region": "Clement Town",
+      "target_acquisition_time_utc": "2026-05-17T05:17:34.218000+00:00",
+      "horizon_hours": 24,
+      "model": "ridge_regression",
+      "coverage_cells": 400,
+      "coverage_pct": 100.0,
+      "example_grid_id": "G100_2105_33510"
+    },
+    {
+      "scenario": "Horizon comparison",
+      "region": "Clement Town",
+      "target_acquisition_time_utc": "2026-05-17T05:17:34.218000+00:00",
+      "model": "ridge_regression",
+      "horizons_hours": [
+        24,
+        48,
+        72
+      ],
+      "available_combinations": {
+        "24": 5,
+        "48": 5,
+        "72": 5
+      }
+    },
+    {
+      "scenario": "Model comparison",
+      "region": "Clement Town",
+      "target_acquisition_time_utc": "2026-05-17T05:17:34.218000+00:00",
+      "horizon_hours": 24,
+      "models": [
+        "ridge_regression",
+        "xgboost",
+        "historical_climatology"
+      ],
+      "coverage_cells_by_model": []
+    },
+    {
+      "scenario": "Retrospective actual vs predicted",
+      "region": "Clement Town",
+      "target_acquisition_time_utc": "2026-05-17T05:17:34.218000+00:00",
+      "grid_id": "G100_2105_33510",
+      "model": "ridge_regression",
+      "horizon_hours": 24,
+      "actual_LST_Celsius": 34.061475236213,
+      "predicted_LST_Celsius": 36.7784792941494,
+      "note": "Actual is available only for retrospective validation analysis."
+    },
+    {
+      "scenario": "Grid inspection",
+      "grid_id": "G100_2105_33510",
+      "region": "Clement Town",
+      "source": "samples/grid_inspection_sample.json"
+    },
+    {
+      "scenario": "Quality-controlled vegetation",
+      "source": "samples/vegetation_sample.csv",
+      "cutoff_exclusive_utc": "2026-05-25T00:00:00+00:00"
+    },
+    {
+      "scenario": "Random Forest regularization",
+      "source": "reports/ml_phase2/phase1_vs_phase2_comparison.csv",
+      "phase1_mae_Celsius": 3.7252248694514334,
+      "phase2_mae_Celsius": 2.9659203342209928,
+      "improvement_pct": 20.383,
+      "note": "Seven validation acquisitions; preliminary."
+    },
+    {
+      "scenario": "Explain missing-cell coverage",
+      "source": "forecasting/coverage_summary.csv",
+      "rule": "Show available count/expected count; leave unavailable cells no-data."
+    },
+    {
+      "scenario": "Archived Ridge inference smoke demonstration",
+      "record_id": null,
+      "model": "ridge_regression",
+      "source": "src/ml/inference.py",
+      "note": "Accept an approved validation record ID; actual target is not passed as a model feature."
+    }
+  ]
+}

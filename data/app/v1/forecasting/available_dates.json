@@ -1,0 +1,183 @@
+{
+  "mode": "Archived validation forecast demonstration",
+  "test_included": false,
+  "timezone": "UTC",
+  "dates": [
+    {
+      "target_acquisition_time_utc": "2026-01-25T05:18:33.033000+00:00",
+      "display_date_asia_kolkata": "2026-01-25",
+      "available_regions": [
+        "Clement Town"
+      ],
+      "horizons_hours": [
+        24,
+        48,
+        72
+      ],
+      "models": [
+        "historical_climatology",
+        "linear_regression",
+        "persistence",
+        "random_forest",
+        "ridge_regression",
+        "xgboost"
+      ],
+      "rows": 1242,
+      "unique_grid_cells": 69
+    },
+    {
+      "target_acquisition_time_utc": "2026-02-26T05:18:27.071000+00:00",
+      "display_date_asia_kolkata": "2026-02-26",
+      "available_regions": [
+        "Clock Tower",
+        "FRI",
+        "Rispana"
+      ],
+      "horizons_hours": [
+        24,
+        48,
+        72
+      ],
+      "models": [
+        "historical_climatology",
+        "linear_regression",
+        "persistence",
+        "random_forest",
+        "ridge_regression",
+        "xgboost"
+      ],
+      "rows": 2520,
+      "unique_grid_cells": 140
+    },
+    {
+      "target_acquisition_time_utc": "2026-03-06T05:18:33.697000+00:00",
+      "display_date_asia_kolkata": "2026-03-06",
+      "available_regions": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rispana"
+      ],
+      "horizons_hours": [
+        24,
+        48,
+        72
+      ],
+      "models": [
+        "historical_climatology",
+        "linear_regression",
+        "persistence",
+        "random_forest",
+        "ridge_regression",
+        "xgboost"
+      ],
+      "rows": 22050,
+      "unique_grid_cells": 1225
+    },
+    {
+      "target_acquisition_time_utc": "2026-03-22T05:18:22.777000+00:00",
+      "display_date_asia_kolkata": "2026-03-22",
+      "available_regions": [
+        "Clock Tower",
+        "FRI",
+        "Rispana"
+      ],
+      "horizons_hours": [
+        24,
+        48,
+        72
+      ],
+      "models": [
+        "historical_climatology",
+        "linear_regression",
+        "persistence",
+        "random_forest",
+        "ridge_regression",
+        "xgboost"
+      ],
+      "rows": 648,
+      "unique_grid_cells": 36
+    },
+    {
+      "target_acquisition_time_utc": "2026-04-15T05:18:01.268000+00:00",
+      "display_date_asia_kolkata": "2026-04-15",
+      "available_regions": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rispana"
+      ],
+      "horizons_hours": [
+        24,
+        48,
+        72
+      ],
+      "models": [
+        "historical_climatology",
+        "linear_regression",
+        "persistence",
+        "random_forest",
+        "ridge_regression",
+        "xgboost"
+      ],
+      "rows": 26442,
+      "unique_grid_cells": 1469
+    },
+    {
+      "target_acquisition_time_utc": "2026-04-23T05:18:12.588000+00:00",
+      "display_date_asia_kolkata": "2026-04-23",
+      "available_regions": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rajpur",
+        "Rispana"
+      ],
+      "horizons_hours": [
+        24,
+        48,
+        72
+      ],
+      "models": [
+        "historical_climatology",
+        "linear_regression",
+        "persistence",
+        "random_forest",
+        "ridge_regression",
+        "xgboost"
+      ],
+      "rows": 30438,
+      "unique_grid_cells": 1691
+    },
+    {
+      "target_acquisition_time_utc": "2026-05-17T05:17:34.218000+00:00",
+      "display_date_asia_kolkata": "2026-05-17",
+      "available_regions": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rajpur",
+        "Rispana"
+      ],
+      "horizons_hours": [
+        24,
+        48,
+        72
+      ],
+      "models": [
+        "historical_climatology",
+        "linear_regression",
+        "persistence",
+        "random_forest",
+        "ridge_regression",
+        "xgboost"
+      ],
+      "rows": 37128,
+      "unique_grid_cells": 2063
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "primary_metric": "acquisition_balanced_MAE_across_OOF_predictions_Celsius",
+  "tie_tolerance_Celsius": 0.02,
+  "tie_break": "F13_then_W0_then_lower_model_complexity_then_lower_MAE"
+}

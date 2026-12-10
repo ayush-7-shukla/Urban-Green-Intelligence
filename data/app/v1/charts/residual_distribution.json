@@ -1,0 +1,2597 @@
+{
+  "bin_width_Celsius": 0.5,
+  "histogram_counts": [
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": -18.0,
+      "bin_right_Celsius": -17.5,
+      "count": 0
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": -17.5,
+      "bin_right_Celsius": -17.0,
+      "count": 0
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": -17.0,
+      "bin_right_Celsius": -16.5,
+      "count": 0
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": -16.5,
+      "bin_right_Celsius": -16.0,
+      "count": 0
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": -16.0,
+      "bin_right_Celsius": -15.5,
+      "count": 0
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": -15.5,
+      "bin_right_Celsius": -15.0,
+      "count": 0
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": -15.0,
+      "bin_right_Celsius": -14.5,
+      "count": 0
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": -14.5,
+      "bin_right_Celsius": -14.0,
+      "count": 0
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": -14.0,
+      "bin_right_Celsius": -13.5,
+      "count": 0
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": -13.5,
+      "bin_right_Celsius": -13.0,
+      "count": 0
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": -13.0,
+      "bin_right_Celsius": -12.5,
+      "count": 0
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": -12.5,
+      "bin_right_Celsius": -12.0,
+      "count": 0
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": -12.0,
+      "bin_right_Celsius": -11.5,
+      "count": 0
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": -11.5,
+      "bin_right_Celsius": -11.0,
+      "count": 0
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": -11.0,
+      "bin_right_Celsius": -10.5,
+      "count": 0
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": -10.5,
+      "bin_right_Celsius": -10.0,
+      "count": 0
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": -10.0,
+      "bin_right_Celsius": -9.5,
+      "count": 0
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": -9.5,
+      "bin_right_Celsius": -9.0,
+      "count": 0
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": -9.0,
+      "bin_right_Celsius": -8.5,
+      "count": 3
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": -8.5,
+      "bin_right_Celsius": -8.0,
+      "count": 0
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": -8.0,
+      "bin_right_Celsius": -7.5,
+      "count": 0
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": -7.5,
+      "bin_right_Celsius": -7.0,
+      "count": 3
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": -7.0,
+      "bin_right_Celsius": -6.5,
+      "count": 3
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": -6.5,
+      "bin_right_Celsius": -6.0,
+      "count": 6
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": -6.0,
+      "bin_right_Celsius": -5.5,
+      "count": 15
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": -5.5,
+      "bin_right_Celsius": -5.0,
+      "count": 9
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": -5.0,
+      "bin_right_Celsius": -4.5,
+      "count": 45
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": -4.5,
+      "bin_right_Celsius": -4.0,
+      "count": 87
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": -4.0,
+      "bin_right_Celsius": -3.5,
+      "count": 270
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": -3.5,
+      "bin_right_Celsius": -3.0,
+      "count": 1020
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": -3.0,
+      "bin_right_Celsius": -2.5,
+      "count": 1956
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": -2.5,
+      "bin_right_Celsius": -2.0,
+      "count": 2225
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": -2.0,
+      "bin_right_Celsius": -1.5,
+      "count": 2415
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": -1.5,
+      "bin_right_Celsius": -1.0,
+      "count": 1896
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": -1.0,
+      "bin_right_Celsius": -0.5,
+      "count": 942
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": -0.5,
+      "bin_right_Celsius": 0.0,
+      "count": 732
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": 0.0,
+      "bin_right_Celsius": 0.5,
+      "count": 1539
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": 0.5,
+      "bin_right_Celsius": 1.0,
+      "count": 1983
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": 1.0,
+      "bin_right_Celsius": 1.5,
+      "count": 1698
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": 1.5,
+      "bin_right_Celsius": 2.0,
+      "count": 1563
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": 2.0,
+      "bin_right_Celsius": 2.5,
+      "count": 1221
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": 2.5,
+      "bin_right_Celsius": 3.0,
+      "count": 420
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": 3.0,
+      "bin_right_Celsius": 3.5,
+      "count": 27
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": 3.5,
+      "bin_right_Celsius": 4.0,
+      "count": 0
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": 4.0,
+      "bin_right_Celsius": 4.5,
+      "count": 0
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": 4.5,
+      "bin_right_Celsius": 5.0,
+      "count": 0
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": 5.0,
+      "bin_right_Celsius": 5.5,
+      "count": 0
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": 5.5,
+      "bin_right_Celsius": 6.0,
+      "count": 0
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": 6.0,
+      "bin_right_Celsius": 6.5,
+      "count": 0
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": 6.5,
+      "bin_right_Celsius": 7.0,
+      "count": 0
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": 7.0,
+      "bin_right_Celsius": 7.5,
+      "count": 0
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": 7.5,
+      "bin_right_Celsius": 8.0,
+      "count": 0
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": 8.0,
+      "bin_right_Celsius": 8.5,
+      "count": 0
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": 8.5,
+      "bin_right_Celsius": 9.0,
+      "count": 0
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": 9.0,
+      "bin_right_Celsius": 9.5,
+      "count": 0
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": 9.5,
+      "bin_right_Celsius": 10.0,
+      "count": 0
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": 10.0,
+      "bin_right_Celsius": 10.5,
+      "count": 0
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": 10.5,
+      "bin_right_Celsius": 11.0,
+      "count": 0
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": 11.0,
+      "bin_right_Celsius": 11.5,
+      "count": 0
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": 11.5,
+      "bin_right_Celsius": 12.0,
+      "count": 0
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": 12.0,
+      "bin_right_Celsius": 12.5,
+      "count": 0
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": 12.5,
+      "bin_right_Celsius": 13.0,
+      "count": 0
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": 13.0,
+      "bin_right_Celsius": 13.5,
+      "count": 0
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": 13.5,
+      "bin_right_Celsius": 14.0,
+      "count": 0
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": 14.0,
+      "bin_right_Celsius": 14.5,
+      "count": 0
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": 14.5,
+      "bin_right_Celsius": 15.0,
+      "count": 0
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": 15.0,
+      "bin_right_Celsius": 15.5,
+      "count": 0
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": 15.5,
+      "bin_right_Celsius": 16.0,
+      "count": 0
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": 16.0,
+      "bin_right_Celsius": 16.5,
+      "count": 0
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": 16.5,
+      "bin_right_Celsius": 17.0,
+      "count": 0
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": 17.0,
+      "bin_right_Celsius": 17.5,
+      "count": 0
+    },
+    {
+      "model_name": "historical_climatology",
+      "bin_left_Celsius": 17.5,
+      "bin_right_Celsius": 18.0,
+      "count": 0
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": -18.0,
+      "bin_right_Celsius": -17.5,
+      "count": 0
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": -17.5,
+      "bin_right_Celsius": -17.0,
+      "count": 0
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": -17.0,
+      "bin_right_Celsius": -16.5,
+      "count": 0
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": -16.5,
+      "bin_right_Celsius": -16.0,
+      "count": 0
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": -16.0,
+      "bin_right_Celsius": -15.5,
+      "count": 0
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": -15.5,
+      "bin_right_Celsius": -15.0,
+      "count": 0
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": -15.0,
+      "bin_right_Celsius": -14.5,
+      "count": 0
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": -14.5,
+      "bin_right_Celsius": -14.0,
+      "count": 0
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": -14.0,
+      "bin_right_Celsius": -13.5,
+      "count": 0
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": -13.5,
+      "bin_right_Celsius": -13.0,
+      "count": 0
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": -13.0,
+      "bin_right_Celsius": -12.5,
+      "count": 0
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": -12.5,
+      "bin_right_Celsius": -12.0,
+      "count": 0
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": -12.0,
+      "bin_right_Celsius": -11.5,
+      "count": 0
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": -11.5,
+      "bin_right_Celsius": -11.0,
+      "count": 0
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": -11.0,
+      "bin_right_Celsius": -10.5,
+      "count": 0
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": -10.5,
+      "bin_right_Celsius": -10.0,
+      "count": 0
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": -10.0,
+      "bin_right_Celsius": -9.5,
+      "count": 0
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": -9.5,
+      "bin_right_Celsius": -9.0,
+      "count": 0
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": -9.0,
+      "bin_right_Celsius": -8.5,
+      "count": 1
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": -8.5,
+      "bin_right_Celsius": -8.0,
+      "count": 3
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": -8.0,
+      "bin_right_Celsius": -7.5,
+      "count": 2
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": -7.5,
+      "bin_right_Celsius": -7.0,
+      "count": 4
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": -7.0,
+      "bin_right_Celsius": -6.5,
+      "count": 27
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": -6.5,
+      "bin_right_Celsius": -6.0,
+      "count": 79
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": -6.0,
+      "bin_right_Celsius": -5.5,
+      "count": 260
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": -5.5,
+      "bin_right_Celsius": -5.0,
+      "count": 558
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": -5.0,
+      "bin_right_Celsius": -4.5,
+      "count": 961
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": -4.5,
+      "bin_right_Celsius": -4.0,
+      "count": 1340
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": -4.0,
+      "bin_right_Celsius": -3.5,
+      "count": 1714
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": -3.5,
+      "bin_right_Celsius": -3.0,
+      "count": 1903
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": -3.0,
+      "bin_right_Celsius": -2.5,
+      "count": 2468
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": -2.5,
+      "bin_right_Celsius": -2.0,
+      "count": 3054
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": -2.0,
+      "bin_right_Celsius": -1.5,
+      "count": 2643
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": -1.5,
+      "bin_right_Celsius": -1.0,
+      "count": 1814
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": -1.0,
+      "bin_right_Celsius": -0.5,
+      "count": 1070
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": -0.5,
+      "bin_right_Celsius": 0.0,
+      "count": 725
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": 0.0,
+      "bin_right_Celsius": 0.5,
+      "count": 575
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": 0.5,
+      "bin_right_Celsius": 1.0,
+      "count": 343
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": 1.0,
+      "bin_right_Celsius": 1.5,
+      "count": 222
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": 1.5,
+      "bin_right_Celsius": 2.0,
+      "count": 152
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": 2.0,
+      "bin_right_Celsius": 2.5,
+      "count": 127
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": 2.5,
+      "bin_right_Celsius": 3.0,
+      "count": 26
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": 3.0,
+      "bin_right_Celsius": 3.5,
+      "count": 3
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": 3.5,
+      "bin_right_Celsius": 4.0,
+      "count": 2
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": 4.0,
+      "bin_right_Celsius": 4.5,
+      "count": 2
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": 4.5,
+      "bin_right_Celsius": 5.0,
+      "count": 0
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": 5.0,
+      "bin_right_Celsius": 5.5,
+      "count": 0
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": 5.5,
+      "bin_right_Celsius": 6.0,
+      "count": 0
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": 6.0,
+      "bin_right_Celsius": 6.5,
+      "count": 0
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": 6.5,
+      "bin_right_Celsius": 7.0,
+      "count": 0
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": 7.0,
+      "bin_right_Celsius": 7.5,
+      "count": 0
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": 7.5,
+      "bin_right_Celsius": 8.0,
+      "count": 0
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": 8.0,
+      "bin_right_Celsius": 8.5,
+      "count": 0
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": 8.5,
+      "bin_right_Celsius": 9.0,
+      "count": 0
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": 9.0,
+      "bin_right_Celsius": 9.5,
+      "count": 0
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": 9.5,
+      "bin_right_Celsius": 10.0,
+      "count": 0
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": 10.0,
+      "bin_right_Celsius": 10.5,
+      "count": 0
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": 10.5,
+      "bin_right_Celsius": 11.0,
+      "count": 0
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": 11.0,
+      "bin_right_Celsius": 11.5,
+      "count": 0
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": 11.5,
+      "bin_right_Celsius": 12.0,
+      "count": 0
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": 12.0,
+      "bin_right_Celsius": 12.5,
+      "count": 0
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": 12.5,
+      "bin_right_Celsius": 13.0,
+      "count": 0
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": 13.0,
+      "bin_right_Celsius": 13.5,
+      "count": 0
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": 13.5,
+      "bin_right_Celsius": 14.0,
+      "count": 0
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": 14.0,
+      "bin_right_Celsius": 14.5,
+      "count": 0
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": 14.5,
+      "bin_right_Celsius": 15.0,
+      "count": 0
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": 15.0,
+      "bin_right_Celsius": 15.5,
+      "count": 0
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": 15.5,
+      "bin_right_Celsius": 16.0,
+      "count": 0
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": 16.0,
+      "bin_right_Celsius": 16.5,
+      "count": 0
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": 16.5,
+      "bin_right_Celsius": 17.0,
+      "count": 0
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": 17.0,
+      "bin_right_Celsius": 17.5,
+      "count": 0
+    },
+    {
+      "model_name": "linear_regression",
+      "bin_left_Celsius": 17.5,
+      "bin_right_Celsius": 18.0,
+      "count": 0
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": -18.0,
+      "bin_right_Celsius": -17.5,
+      "count": 0
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": -17.5,
+      "bin_right_Celsius": -17.0,
+      "count": 0
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": -17.0,
+      "bin_right_Celsius": -16.5,
+      "count": 3
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": -16.5,
+      "bin_right_Celsius": -16.0,
+      "count": 3
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": -16.0,
+      "bin_right_Celsius": -15.5,
+      "count": 3
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": -15.5,
+      "bin_right_Celsius": -15.0,
+      "count": 3
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": -15.0,
+      "bin_right_Celsius": -14.5,
+      "count": 36
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": -14.5,
+      "bin_right_Celsius": -14.0,
+      "count": 177
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": -14.0,
+      "bin_right_Celsius": -13.5,
+      "count": 336
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": -13.5,
+      "bin_right_Celsius": -13.0,
+      "count": 1848
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": -13.0,
+      "bin_right_Celsius": -12.5,
+      "count": 2232
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": -12.5,
+      "bin_right_Celsius": -12.0,
+      "count": 1497
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": -12.0,
+      "bin_right_Celsius": -11.5,
+      "count": 1137
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": -11.5,
+      "bin_right_Celsius": -11.0,
+      "count": 972
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": -11.0,
+      "bin_right_Celsius": -10.5,
+      "count": 1173
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": -10.5,
+      "bin_right_Celsius": -10.0,
+      "count": 1011
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": -10.0,
+      "bin_right_Celsius": -9.5,
+      "count": 963
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": -9.5,
+      "bin_right_Celsius": -9.0,
+      "count": 831
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": -9.0,
+      "bin_right_Celsius": -8.5,
+      "count": 477
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": -8.5,
+      "bin_right_Celsius": -8.0,
+      "count": 360
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": -8.0,
+      "bin_right_Celsius": -7.5,
+      "count": 228
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": -7.5,
+      "bin_right_Celsius": -7.0,
+      "count": 162
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": -7.0,
+      "bin_right_Celsius": -6.5,
+      "count": 117
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": -6.5,
+      "bin_right_Celsius": -6.0,
+      "count": 27
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": -6.0,
+      "bin_right_Celsius": -5.5,
+      "count": 15
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": -5.5,
+      "bin_right_Celsius": -5.0,
+      "count": 21
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": -5.0,
+      "bin_right_Celsius": -4.5,
+      "count": 48
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": -4.5,
+      "bin_right_Celsius": -4.0,
+      "count": 177
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": -4.0,
+      "bin_right_Celsius": -3.5,
+      "count": 672
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": -3.5,
+      "bin_right_Celsius": -3.0,
+      "count": 1536
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": -3.0,
+      "bin_right_Celsius": -2.5,
+      "count": 1512
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": -2.5,
+      "bin_right_Celsius": -2.0,
+      "count": 983
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": -2.0,
+      "bin_right_Celsius": -1.5,
+      "count": 741
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": -1.5,
+      "bin_right_Celsius": -1.0,
+      "count": 408
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": -1.0,
+      "bin_right_Celsius": -0.5,
+      "count": 207
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": -0.5,
+      "bin_right_Celsius": 0.0,
+      "count": 117
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": 0.0,
+      "bin_right_Celsius": 0.5,
+      "count": 33
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": 0.5,
+      "bin_right_Celsius": 1.0,
+      "count": 6
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": 1.0,
+      "bin_right_Celsius": 1.5,
+      "count": 0
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": 1.5,
+      "bin_right_Celsius": 2.0,
+      "count": 6
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": 2.0,
+      "bin_right_Celsius": 2.5,
+      "count": 0
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": 2.5,
+      "bin_right_Celsius": 3.0,
+      "count": 0
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": 3.0,
+      "bin_right_Celsius": 3.5,
+      "count": 0
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": 3.5,
+      "bin_right_Celsius": 4.0,
+      "count": 0
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": 4.0,
+      "bin_right_Celsius": 4.5,
+      "count": 0
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": 4.5,
+      "bin_right_Celsius": 5.0,
+      "count": 0
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": 5.0,
+      "bin_right_Celsius": 5.5,
+      "count": 0
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": 5.5,
+      "bin_right_Celsius": 6.0,
+      "count": 0
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": 6.0,
+      "bin_right_Celsius": 6.5,
+      "count": 0
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": 6.5,
+      "bin_right_Celsius": 7.0,
+      "count": 0
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": 7.0,
+      "bin_right_Celsius": 7.5,
+      "count": 0
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": 7.5,
+      "bin_right_Celsius": 8.0,
+      "count": 0
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": 8.0,
+      "bin_right_Celsius": 8.5,
+      "count": 0
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": 8.5,
+      "bin_right_Celsius": 9.0,
+      "count": 0
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": 9.0,
+      "bin_right_Celsius": 9.5,
+      "count": 0
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": 9.5,
+      "bin_right_Celsius": 10.0,
+      "count": 0
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": 10.0,
+      "bin_right_Celsius": 10.5,
+      "count": 0
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": 10.5,
+      "bin_right_Celsius": 11.0,
+      "count": 0
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": 11.0,
+      "bin_right_Celsius": 11.5,
+      "count": 0
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": 11.5,
+      "bin_right_Celsius": 12.0,
+      "count": 0
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": 12.0,
+      "bin_right_Celsius": 12.5,
+      "count": 0
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": 12.5,
+      "bin_right_Celsius": 13.0,
+      "count": 0
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": 13.0,
+      "bin_right_Celsius": 13.5,
+      "count": 0
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": 13.5,
+      "bin_right_Celsius": 14.0,
+      "count": 0
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": 14.0,
+      "bin_right_Celsius": 14.5,
+      "count": 0
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": 14.5,
+      "bin_right_Celsius": 15.0,
+      "count": 0
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": 15.0,
+      "bin_right_Celsius": 15.5,
+      "count": 0
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": 15.5,
+      "bin_right_Celsius": 16.0,
+      "count": 0
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": 16.0,
+      "bin_right_Celsius": 16.5,
+      "count": 0
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": 16.5,
+      "bin_right_Celsius": 17.0,
+      "count": 0
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": 17.0,
+      "bin_right_Celsius": 17.5,
+      "count": 0
+    },
+    {
+      "model_name": "persistence",
+      "bin_left_Celsius": 17.5,
+      "bin_right_Celsius": 18.0,
+      "count": 0
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": -18.0,
+      "bin_right_Celsius": -17.5,
+      "count": 0
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": -17.5,
+      "bin_right_Celsius": -17.0,
+      "count": 0
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": -17.0,
+      "bin_right_Celsius": -16.5,
+      "count": 0
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": -16.5,
+      "bin_right_Celsius": -16.0,
+      "count": 0
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": -16.0,
+      "bin_right_Celsius": -15.5,
+      "count": 0
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": -15.5,
+      "bin_right_Celsius": -15.0,
+      "count": 0
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": -15.0,
+      "bin_right_Celsius": -14.5,
+      "count": 0
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": -14.5,
+      "bin_right_Celsius": -14.0,
+      "count": 0
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": -14.0,
+      "bin_right_Celsius": -13.5,
+      "count": 0
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": -13.5,
+      "bin_right_Celsius": -13.0,
+      "count": 0
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": -13.0,
+      "bin_right_Celsius": -12.5,
+      "count": 0
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": -12.5,
+      "bin_right_Celsius": -12.0,
+      "count": 0
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": -12.0,
+      "bin_right_Celsius": -11.5,
+      "count": 0
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": -11.5,
+      "bin_right_Celsius": -11.0,
+      "count": 0
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": -11.0,
+      "bin_right_Celsius": -10.5,
+      "count": 0
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": -10.5,
+      "bin_right_Celsius": -10.0,
+      "count": 2
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": -10.0,
+      "bin_right_Celsius": -9.5,
+      "count": 10
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": -9.5,
+      "bin_right_Celsius": -9.0,
+      "count": 59
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": -9.0,
+      "bin_right_Celsius": -8.5,
+      "count": 107
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": -8.5,
+      "bin_right_Celsius": -8.0,
+      "count": 173
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": -8.0,
+      "bin_right_Celsius": -7.5,
+      "count": 292
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": -7.5,
+      "bin_right_Celsius": -7.0,
+      "count": 460
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": -7.0,
+      "bin_right_Celsius": -6.5,
+      "count": 644
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": -6.5,
+      "bin_right_Celsius": -6.0,
+      "count": 675
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": -6.0,
+      "bin_right_Celsius": -5.5,
+      "count": 822
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": -5.5,
+      "bin_right_Celsius": -5.0,
+      "count": 815
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": -5.0,
+      "bin_right_Celsius": -4.5,
+      "count": 903
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": -4.5,
+      "bin_right_Celsius": -4.0,
+      "count": 1018
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": -4.0,
+      "bin_right_Celsius": -3.5,
+      "count": 1031
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": -3.5,
+      "bin_right_Celsius": -3.0,
+      "count": 1308
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": -3.0,
+      "bin_right_Celsius": -2.5,
+      "count": 1152
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": -2.5,
+      "bin_right_Celsius": -2.0,
+      "count": 1171
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": -2.0,
+      "bin_right_Celsius": -1.5,
+      "count": 1155
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": -1.5,
+      "bin_right_Celsius": -1.0,
+      "count": 1001
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": -1.0,
+      "bin_right_Celsius": -0.5,
+      "count": 1025
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": -0.5,
+      "bin_right_Celsius": 0.0,
+      "count": 973
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": 0.0,
+      "bin_right_Celsius": 0.5,
+      "count": 1010
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": 0.5,
+      "bin_right_Celsius": 1.0,
+      "count": 1156
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": 1.0,
+      "bin_right_Celsius": 1.5,
+      "count": 1167
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": 1.5,
+      "bin_right_Celsius": 2.0,
+      "count": 1035
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": 2.0,
+      "bin_right_Celsius": 2.5,
+      "count": 628
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": 2.5,
+      "bin_right_Celsius": 3.0,
+      "count": 222
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": 3.0,
+      "bin_right_Celsius": 3.5,
+      "count": 56
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": 3.5,
+      "bin_right_Celsius": 4.0,
+      "count": 8
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": 4.0,
+      "bin_right_Celsius": 4.5,
+      "count": 0
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": 4.5,
+      "bin_right_Celsius": 5.0,
+      "count": 0
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": 5.0,
+      "bin_right_Celsius": 5.5,
+      "count": 0
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": 5.5,
+      "bin_right_Celsius": 6.0,
+      "count": 0
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": 6.0,
+      "bin_right_Celsius": 6.5,
+      "count": 0
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": 6.5,
+      "bin_right_Celsius": 7.0,
+      "count": 0
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": 7.0,
+      "bin_right_Celsius": 7.5,
+      "count": 0
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": 7.5,
+      "bin_right_Celsius": 8.0,
+      "count": 0
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": 8.0,
+      "bin_right_Celsius": 8.5,
+      "count": 0
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": 8.5,
+      "bin_right_Celsius": 9.0,
+      "count": 0
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": 9.0,
+      "bin_right_Celsius": 9.5,
+      "count": 0
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": 9.5,
+      "bin_right_Celsius": 10.0,
+      "count": 0
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": 10.0,
+      "bin_right_Celsius": 10.5,
+      "count": 0
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": 10.5,
+      "bin_right_Celsius": 11.0,
+      "count": 0
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": 11.0,
+      "bin_right_Celsius": 11.5,
+      "count": 0
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": 11.5,
+      "bin_right_Celsius": 12.0,
+      "count": 0
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": 12.0,
+      "bin_right_Celsius": 12.5,
+      "count": 0
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": 12.5,
+      "bin_right_Celsius": 13.0,
+      "count": 0
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": 13.0,
+      "bin_right_Celsius": 13.5,
+      "count": 0
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": 13.5,
+      "bin_right_Celsius": 14.0,
+      "count": 0
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": 14.0,
+      "bin_right_Celsius": 14.5,
+      "count": 0
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": 14.5,
+      "bin_right_Celsius": 15.0,
+      "count": 0
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": 15.0,
+      "bin_right_Celsius": 15.5,
+      "count": 0
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": 15.5,
+      "bin_right_Celsius": 16.0,
+      "count": 0
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": 16.0,
+      "bin_right_Celsius": 16.5,
+      "count": 0
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": 16.5,
+      "bin_right_Celsius": 17.0,
+      "count": 0
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": 17.0,
+      "bin_right_Celsius": 17.5,
+      "count": 0
+    },
+    {
+      "model_name": "random_forest",
+      "bin_left_Celsius": 17.5,
+      "bin_right_Celsius": 18.0,
+      "count": 0
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": -18.0,
+      "bin_right_Celsius": -17.5,
+      "count": 0
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": -17.5,
+      "bin_right_Celsius": -17.0,
+      "count": 0
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": -17.0,
+      "bin_right_Celsius": -16.5,
+      "count": 0
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": -16.5,
+      "bin_right_Celsius": -16.0,
+      "count": 0
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": -16.0,
+      "bin_right_Celsius": -15.5,
+      "count": 0
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": -15.5,
+      "bin_right_Celsius": -15.0,
+      "count": 0
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": -15.0,
+      "bin_right_Celsius": -14.5,
+      "count": 0
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": -14.5,
+      "bin_right_Celsius": -14.0,
+      "count": 0
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": -14.0,
+      "bin_right_Celsius": -13.5,
+      "count": 0
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": -13.5,
+      "bin_right_Celsius": -13.0,
+      "count": 0
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": -13.0,
+      "bin_right_Celsius": -12.5,
+      "count": 0
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": -12.5,
+      "bin_right_Celsius": -12.0,
+      "count": 0
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": -12.0,
+      "bin_right_Celsius": -11.5,
+      "count": 0
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": -11.5,
+      "bin_right_Celsius": -11.0,
+      "count": 0
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": -11.0,
+      "bin_right_Celsius": -10.5,
+      "count": 0
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": -10.5,
+      "bin_right_Celsius": -10.0,
+      "count": 0
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": -10.0,
+      "bin_right_Celsius": -9.5,
+      "count": 0
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": -9.5,
+      "bin_right_Celsius": -9.0,
+      "count": 0
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": -9.0,
+      "bin_right_Celsius": -8.5,
+      "count": 1
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": -8.5,
+      "bin_right_Celsius": -8.0,
+      "count": 3
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": -8.0,
+      "bin_right_Celsius": -7.5,
+      "count": 2
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": -7.5,
+      "bin_right_Celsius": -7.0,
+      "count": 5
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": -7.0,
+      "bin_right_Celsius": -6.5,
+      "count": 41
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": -6.5,
+      "bin_right_Celsius": -6.0,
+      "count": 113
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": -6.0,
+      "bin_right_Celsius": -5.5,
+      "count": 277
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": -5.5,
+      "bin_right_Celsius": -5.0,
+      "count": 635
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": -5.0,
+      "bin_right_Celsius": -4.5,
+      "count": 1015
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": -4.5,
+      "bin_right_Celsius": -4.0,
+      "count": 1315
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": -4.0,
+      "bin_right_Celsius": -3.5,
+      "count": 1662
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": -3.5,
+      "bin_right_Celsius": -3.0,
+      "count": 2027
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": -3.0,
+      "bin_right_Celsius": -2.5,
+      "count": 2600
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": -2.5,
+      "bin_right_Celsius": -2.0,
+      "count": 3174
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": -2.0,
+      "bin_right_Celsius": -1.5,
+      "count": 2461
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": -1.5,
+      "bin_right_Celsius": -1.0,
+      "count": 1622
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": -1.0,
+      "bin_right_Celsius": -0.5,
+      "count": 986
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": -0.5,
+      "bin_right_Celsius": 0.0,
+      "count": 672
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": 0.0,
+      "bin_right_Celsius": 0.5,
+      "count": 568
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": 0.5,
+      "bin_right_Celsius": 1.0,
+      "count": 356
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": 1.0,
+      "bin_right_Celsius": 1.5,
+      "count": 229
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": 1.5,
+      "bin_right_Celsius": 2.0,
+      "count": 150
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": 2.0,
+      "bin_right_Celsius": 2.5,
+      "count": 130
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": 2.5,
+      "bin_right_Celsius": 3.0,
+      "count": 27
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": 3.0,
+      "bin_right_Celsius": 3.5,
+      "count": 3
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": 3.5,
+      "bin_right_Celsius": 4.0,
+      "count": 2
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": 4.0,
+      "bin_right_Celsius": 4.5,
+      "count": 2
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": 4.5,
+      "bin_right_Celsius": 5.0,
+      "count": 0
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": 5.0,
+      "bin_right_Celsius": 5.5,
+      "count": 0
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": 5.5,
+      "bin_right_Celsius": 6.0,
+      "count": 0
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": 6.0,
+      "bin_right_Celsius": 6.5,
+      "count": 0
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": 6.5,
+      "bin_right_Celsius": 7.0,
+      "count": 0
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": 7.0,
+      "bin_right_Celsius": 7.5,
+      "count": 0
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": 7.5,
+      "bin_right_Celsius": 8.0,
+      "count": 0
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": 8.0,
+      "bin_right_Celsius": 8.5,
+      "count": 0
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": 8.5,
+      "bin_right_Celsius": 9.0,
+      "count": 0
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": 9.0,
+      "bin_right_Celsius": 9.5,
+      "count": 0
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": 9.5,
+      "bin_right_Celsius": 10.0,
+      "count": 0
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": 10.0,
+      "bin_right_Celsius": 10.5,
+      "count": 0
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": 10.5,
+      "bin_right_Celsius": 11.0,
+      "count": 0
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": 11.0,
+      "bin_right_Celsius": 11.5,
+      "count": 0
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": 11.5,
+      "bin_right_Celsius": 12.0,
+      "count": 0
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": 12.0,
+      "bin_right_Celsius": 12.5,
+      "count": 0
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": 12.5,
+      "bin_right_Celsius": 13.0,
+      "count": 0
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": 13.0,
+      "bin_right_Celsius": 13.5,
+      "count": 0
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": 13.5,
+      "bin_right_Celsius": 14.0,
+      "count": 0
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": 14.0,
+      "bin_right_Celsius": 14.5,
+      "count": 0
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": 14.5,
+      "bin_right_Celsius": 15.0,
+      "count": 0
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": 15.0,
+      "bin_right_Celsius": 15.5,
+      "count": 0
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": 15.5,
+      "bin_right_Celsius": 16.0,
+      "count": 0
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": 16.0,
+      "bin_right_Celsius": 16.5,
+      "count": 0
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": 16.5,
+      "bin_right_Celsius": 17.0,
+      "count": 0
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": 17.0,
+      "bin_right_Celsius": 17.5,
+      "count": 0
+    },
+    {
+      "model_name": "ridge_regression",
+      "bin_left_Celsius": 17.5,
+      "bin_right_Celsius": 18.0,
+      "count": 0
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": -18.0,
+      "bin_right_Celsius": -17.5,
+      "count": 0
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": -17.5,
+      "bin_right_Celsius": -17.0,
+      "count": 0
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": -17.0,
+      "bin_right_Celsius": -16.5,
+      "count": 0
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": -16.5,
+      "bin_right_Celsius": -16.0,
+      "count": 0
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": -16.0,
+      "bin_right_Celsius": -15.5,
+      "count": 0
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": -15.5,
+      "bin_right_Celsius": -15.0,
+      "count": 0
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": -15.0,
+      "bin_right_Celsius": -14.5,
+      "count": 0
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": -14.5,
+      "bin_right_Celsius": -14.0,
+      "count": 0
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": -14.0,
+      "bin_right_Celsius": -13.5,
+      "count": 0
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": -13.5,
+      "bin_right_Celsius": -13.0,
+      "count": 0
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": -13.0,
+      "bin_right_Celsius": -12.5,
+      "count": 0
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": -12.5,
+      "bin_right_Celsius": -12.0,
+      "count": 0
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": -12.0,
+      "bin_right_Celsius": -11.5,
+      "count": 0
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": -11.5,
+      "bin_right_Celsius": -11.0,
+      "count": 0
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": -11.0,
+      "bin_right_Celsius": -10.5,
+      "count": 0
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": -10.5,
+      "bin_right_Celsius": -10.0,
+      "count": 0
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": -10.0,
+      "bin_right_Celsius": -9.5,
+      "count": 0
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": -9.5,
+      "bin_right_Celsius": -9.0,
+      "count": 0
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": -9.0,
+      "bin_right_Celsius": -8.5,
+      "count": 2
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": -8.5,
+      "bin_right_Celsius": -8.0,
+      "count": 3
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": -8.0,
+      "bin_right_Celsius": -7.5,
+      "count": 6
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": -7.5,
+      "bin_right_Celsius": -7.0,
+      "count": 26
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": -7.0,
+      "bin_right_Celsius": -6.5,
+      "count": 225
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": -6.5,
+      "bin_right_Celsius": -6.0,
+      "count": 503
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": -6.0,
+      "bin_right_Celsius": -5.5,
+      "count": 873
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": -5.5,
+      "bin_right_Celsius": -5.0,
+      "count": 1079
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": -5.0,
+      "bin_right_Celsius": -4.5,
+      "count": 1088
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": -4.5,
+      "bin_right_Celsius": -4.0,
+      "count": 1055
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": -4.0,
+      "bin_right_Celsius": -3.5,
+      "count": 1233
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": -3.5,
+      "bin_right_Celsius": -3.0,
+      "count": 1348
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": -3.0,
+      "bin_right_Celsius": -2.5,
+      "count": 1254
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": -2.5,
+      "bin_right_Celsius": -2.0,
+      "count": 987
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": -2.0,
+      "bin_right_Celsius": -1.5,
+      "count": 838
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": -1.5,
+      "bin_right_Celsius": -1.0,
+      "count": 1031
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": -1.0,
+      "bin_right_Celsius": -0.5,
+      "count": 1347
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": -0.5,
+      "bin_right_Celsius": 0.0,
+      "count": 1742
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": 0.0,
+      "bin_right_Celsius": 0.5,
+      "count": 1868
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": 0.5,
+      "bin_right_Celsius": 1.0,
+      "count": 1445
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": 1.0,
+      "bin_right_Celsius": 1.5,
+      "count": 842
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": 1.5,
+      "bin_right_Celsius": 2.0,
+      "count": 633
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": 2.0,
+      "bin_right_Celsius": 2.5,
+      "count": 451
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": 2.5,
+      "bin_right_Celsius": 3.0,
+      "count": 132
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": 3.0,
+      "bin_right_Celsius": 3.5,
+      "count": 48
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": 3.5,
+      "bin_right_Celsius": 4.0,
+      "count": 19
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": 4.0,
+      "bin_right_Celsius": 4.5,
+      "count": 0
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": 4.5,
+      "bin_right_Celsius": 5.0,
+      "count": 0
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": 5.0,
+      "bin_right_Celsius": 5.5,
+      "count": 0
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": 5.5,
+      "bin_right_Celsius": 6.0,
+      "count": 0
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": 6.0,
+      "bin_right_Celsius": 6.5,
+      "count": 0
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": 6.5,
+      "bin_right_Celsius": 7.0,
+      "count": 0
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": 7.0,
+      "bin_right_Celsius": 7.5,
+      "count": 0
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": 7.5,
+      "bin_right_Celsius": 8.0,
+      "count": 0
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": 8.0,
+      "bin_right_Celsius": 8.5,
+      "count": 0
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": 8.5,
+      "bin_right_Celsius": 9.0,
+      "count": 0
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": 9.0,
+      "bin_right_Celsius": 9.5,
+      "count": 0
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": 9.5,
+      "bin_right_Celsius": 10.0,
+      "count": 0
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": 10.0,
+      "bin_right_Celsius": 10.5,
+      "count": 0
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": 10.5,
+      "bin_right_Celsius": 11.0,
+      "count": 0
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": 11.0,
+      "bin_right_Celsius": 11.5,
+      "count": 0
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": 11.5,
+      "bin_right_Celsius": 12.0,
+      "count": 0
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": 12.0,
+      "bin_right_Celsius": 12.5,
+      "count": 0
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": 12.5,
+      "bin_right_Celsius": 13.0,
+      "count": 0
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": 13.0,
+      "bin_right_Celsius": 13.5,
+      "count": 0
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": 13.5,
+      "bin_right_Celsius": 14.0,
+      "count": 0
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": 14.0,
+      "bin_right_Celsius": 14.5,
+      "count": 0
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": 14.5,
+      "bin_right_Celsius": 15.0,
+      "count": 0
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": 15.0,
+      "bin_right_Celsius": 15.5,
+      "count": 0
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": 15.5,
+      "bin_right_Celsius": 16.0,
+      "count": 0
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": 16.0,
+      "bin_right_Celsius": 16.5,
+      "count": 0
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": 16.5,
+      "bin_right_Celsius": 17.0,
+      "count": 0
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": 17.0,
+      "bin_right_Celsius": 17.5,
+      "count": 0
+    },
+    {
+      "model_name": "xgboost",
+      "bin_left_Celsius": 17.5,
+      "bin_right_Celsius": 18.0,
+      "count": 0
+    }
+  ]
+}

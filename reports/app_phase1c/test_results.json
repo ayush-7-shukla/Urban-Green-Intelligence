@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-10",
+  "commands": {
+    "frontend_lint": {"command": "npm run lint", "status": "passed", "files": 28, "configured_rules": ["unused imports", "unreachable code"]},
+    "frontend_tests": {"command": "npm test", "status": "passed", "files": 3, "tests_passed": 11, "tests_failed": 0},
+    "frontend_build": {"command": "npm run build", "status": "passed", "typescript": "passed", "vite": "passed"},
+    "full_project_tests": {"command": ".venv\\Scripts\\python.exe -m pytest -q", "status": "passed", "tests_passed": 90, "tests_failed": 0, "warnings": ["Starlette testclient deprecation: httpx compatibility adapter"]},
+    "source_integrity": {"command": ".venv\\Scripts\\python.exe -m backend.audit_integrity", "status": "passed", "checks": 128, "passed": 128, "test_data_read": false}
+  },
+  "browser": {"all_six_routes": "passed", "forecast_map_cell_click": "passed", "forecast_layer_switching": "passed", "exact_prediction_lab_handoff": "passed", "saved_model_replay": "passed", "vegetation_selector": "passed", "historical_selector": "passed", "model_metric_selector": "passed", "nested_route_reload": "passed", "responsive_390x844": "passed", "console_errors": 0},
+  "scientific_test_partition_accessed": false
+}

@@ -1,0 +1,10 @@
+{
+  "suite": "full project pytest",
+  "command": ".venv\\Scripts\\python.exe -m pytest -q",
+  "passed": 89,
+  "failed": 0,
+  "skipped": 0,
+  "baseline_phase1a_passed": 82,
+  "backend_integration_tests_added": 7,
+  "test_split_parsed": false
+}

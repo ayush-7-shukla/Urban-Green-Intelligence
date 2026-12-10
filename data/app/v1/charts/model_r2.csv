@@ -1,0 +1,7 @@
+model_name,R2
+historical_climatology,0.9076265758373366
+linear_regression,0.7908267614210132
+persistence,-1.3218711333625528
+random_forest,0.6587145173685338
+ridge_regression,0.782669080166811
+xgboost,0.7574500747358919

@@ -1,0 +1,128 @@
+{
+  "status": "success",
+  "data": [
+    {
+      "region_name": "FRI",
+      "year": 2018,
+      "contributing_acquisitions": 32,
+      "mean_acquisition_grid_count": 390.09375,
+      "mean_spatial_coverage_pct": 97.5234375,
+      "NDVI_mean_equal_acquisition": 0.5561514181328564,
+      "NDVI_median_acquisition_mean": 0.5696318753617302,
+      "NDBI_mean_equal_acquisition": -0.14811812804601815,
+      "NDBI_median_acquisition_mean": -0.1565193361588571,
+      "NDWI_mean_equal_acquisition": -0.5312966926995244,
+      "NDWI_median_acquisition_mean": -0.5475715693480403
+    },
+    {
+      "region_name": "FRI",
+      "year": 2019,
+      "contributing_acquisitions": 50,
+      "mean_acquisition_grid_count": 349.4,
+      "mean_spatial_coverage_pct": 87.35,
+      "NDVI_mean_equal_acquisition": 0.569941667311416,
+      "NDVI_median_acquisition_mean": 0.5846841422761422,
+      "NDBI_mean_equal_acquisition": -0.16674706846104154,
+      "NDBI_median_acquisition_mean": -0.16705757490362888,
+      "NDWI_mean_equal_acquisition": -0.5293910349434221,
+      "NDWI_median_acquisition_mean": -0.5422398021310905
+    },
+    {
+      "region_name": "FRI",
+      "year": 2020,
+      "contributing_acquisitions": 54,
+      "mean_acquisition_grid_count": 322.24074074074076,
+      "mean_spatial_coverage_pct": 80.56018518518519,
+      "NDVI_mean_equal_acquisition": 0.5527612110215683,
+      "NDVI_median_acquisition_mean": 0.5881410779278358,
+      "NDBI_mean_equal_acquisition": -0.1822146047234177,
+      "NDBI_median_acquisition_mean": -0.18644037600668065,
+      "NDWI_mean_equal_acquisition": -0.5025183296246537,
+      "NDWI_median_acquisition_mean": -0.5418538076169344
+    },
+    {
+      "region_name": "FRI",
+      "year": 2021,
+      "contributing_acquisitions": 56,
+      "mean_acquisition_grid_count": 318.60714285714283,
+      "mean_spatial_coverage_pct": 79.65178571428571,
+      "NDVI_mean_equal_acquisition": 0.5038739956018901,
+      "NDVI_median_acquisition_mean": 0.5455732835816368,
+      "NDBI_mean_equal_acquisition": -0.1565615811403606,
+      "NDBI_median_acquisition_mean": -0.16369875386490837,
+      "NDWI_mean_equal_acquisition": -0.46943027058271747,
+      "NDWI_median_acquisition_mean": -0.5176138119332634
+    },
+    {
+      "region_name": "FRI",
+      "year": 2022,
+      "contributing_acquisitions": 57,
+      "mean_acquisition_grid_count": 325.64912280701753,
+      "mean_spatial_coverage_pct": 81.41228070175438,
+      "NDVI_mean_equal_acquisition": 0.5359248799083755,
+      "NDVI_median_acquisition_mean": 0.5567999723368249,
+      "NDBI_mean_equal_acquisition": -0.16676579966302552,
+      "NDBI_median_acquisition_mean": -0.17091067508710767,
+      "NDWI_mean_equal_acquisition": -0.49591112744285326,
+      "NDWI_median_acquisition_mean": -0.525784708127883
+    },
+    {
+      "region_name": "FRI",
+      "year": 2023,
+      "contributing_acquisitions": 48,
+      "mean_acquisition_grid_count": 348.2291666666667,
+      "mean_spatial_coverage_pct": 87.05729166666667,
+      "NDVI_mean_equal_acquisition": 0.5452086277656392,
+      "NDVI_median_acquisition_mean": 0.5702352530652189,
+      "NDBI_mean_equal_acquisition": -0.15732689853758153,
+      "NDBI_median_acquisition_mean": -0.16046197932991352,
+      "NDWI_mean_equal_acquisition": -0.5056120450089886,
+      "NDWI_median_acquisition_mean": -0.5345662953645273
+    },
+    {
+      "region_name": "FRI",
+      "year": 2024,
+      "contributing_acquisitions": 53,
+      "mean_acquisition_grid_count": 367.0188679245283,
+      "mean_spatial_coverage_pct": 91.75471698113208,
+      "NDVI_mean_equal_acquisition": 0.5401667167911357,
+      "NDVI_median_acquisition_mean": 0.5574553508234567,
+      "NDBI_mean_equal_acquisition": -0.15658494061275666,
+      "NDBI_median_acquisition_mean": -0.16933471349268658,
+      "NDWI_mean_equal_acquisition": -0.513762384943693,
+      "NDWI_median_acquisition_mean": -0.5423322058979804
+    },
+    {
+      "region_name": "FRI",
+      "year": 2025,
+      "contributing_acquisitions": 58,
+      "mean_acquisition_grid_count": 361.3103448275862,
+      "mean_spatial_coverage_pct": 90.32758620689656,
+      "NDVI_mean_equal_acquisition": 0.5557789423389703,
+      "NDVI_median_acquisition_mean": 0.5697149680329885,
+      "NDBI_mean_equal_acquisition": -0.1548126738420551,
+      "NDBI_median_acquisition_mean": -0.1575754095660324,
+      "NDWI_mean_equal_acquisition": -0.518015251956205,
+      "NDWI_median_acquisition_mean": -0.5405232061773542
+    },
+    {
+      "region_name": "FRI",
+      "year": 2026,
+      "contributing_acquisitions": 25,
+      "mean_acquisition_grid_count": 345.64,
+      "mean_spatial_coverage_pct": 86.41,
+      "NDVI_mean_equal_acquisition": 0.5210889782116,
+      "NDVI_median_acquisition_mean": 0.5181694953355238,
+      "NDBI_mean_equal_acquisition": -0.13603089461909806,
+      "NDBI_median_acquisition_mean": -0.13788514631626425,
+      "NDWI_mean_equal_acquisition": -0.49441024138133244,
+      "NDWI_median_acquisition_mean": -0.4973373367824973
+    }
+  ],
+  "metadata": {
+    "count": 9,
+    "dataset": "accepted Sentinel-2 vegetation indices",
+    "frequency": "yearly",
+    "cutoff_exclusive_utc": "2026-05-25T00:00:00Z"
+  }
+}

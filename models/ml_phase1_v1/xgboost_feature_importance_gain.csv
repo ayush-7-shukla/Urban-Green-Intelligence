@@ -1,0 +1,14 @@
+feature,importance
+NDVI,0.0
+NDBI,0.0
+NDWI,0.0
+elevation_m,0.0
+previous_LST_Celsius,0.0
+LST_age_days,0.0
+satellite_index_age_days,0.0
+forecast_air_temperature,0.0
+forecast_solar_radiation,0.0
+forecast_cloud_cover,0.0
+lagged_7day_rainfall_mm,0.0
+month,0.0
+forecast_horizon_hours,0.0

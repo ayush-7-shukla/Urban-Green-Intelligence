@@ -1,0 +1,3351 @@
+{
+  "status": "success",
+  "data": {
+    "region_name": "FRI",
+    "index": "NDVI",
+    "index_interpretation": "vegetation greenness indicator",
+    "observation_date": "2026-05-23",
+    "coverage": {
+      "expected_grid_cells": 400,
+      "available_grid_cells": 370,
+      "missing_grid_cells": 30,
+      "coverage_pct": 92.5
+    },
+    "cells": [
+      {
+        "grid_id": "G100_2130_33615",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.17023772004554524,
+        "quality_pass": true,
+        "valid_fraction": 0.8366160357306984
+      },
+      {
+        "grid_id": "G100_2123_33615",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.2455983463701931,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2124_33615",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.22457848677266526,
+        "quality_pass": true,
+        "valid_fraction": 0.9964107165168314
+      },
+      {
+        "grid_id": "G100_2122_33615",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.17585727825126574,
+        "quality_pass": true,
+        "valid_fraction": 0.9964078850241269
+      },
+      {
+        "grid_id": "G100_2125_33615",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.18304459691231378,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2121_33615",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.08996874208313128,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2126_33615",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.15103520918119173,
+        "quality_pass": true,
+        "valid_fraction": 0.9964135487874349
+      },
+      {
+        "grid_id": "G100_2120_33615",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.11460705301874831,
+        "quality_pass": true,
+        "valid_fraction": 0.9964050678926356
+      },
+      {
+        "grid_id": "G100_2127_33615",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.2027573657405227,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2128_33615",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.2628646820561691,
+        "quality_pass": true,
+        "valid_fraction": 0.9171417575133082
+      },
+      {
+        "grid_id": "G100_2129_33615",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.20390928682898604,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2117_33615",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.2624425907589344,
+        "quality_pass": true,
+        "valid_fraction": 0.876550643382353
+      },
+      {
+        "grid_id": "G100_2116_33615",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.4958792261932811,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2115_33615",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.46677562957742047,
+        "quality_pass": true,
+        "valid_fraction": 0.9963979757869945
+      },
+      {
+        "grid_id": "G100_2114_33615",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.4621403580460073,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2113_33615",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.4392092576766672,
+        "quality_pass": true,
+        "valid_fraction": 0.9971784733790977
+      },
+      {
+        "grid_id": "G100_2112_33615",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.4338364831264307,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2111_33615",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.37576805722792944,
+        "quality_pass": true,
+        "valid_fraction": 0.9963922968247357
+      },
+      {
+        "grid_id": "G100_2130_33605",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6989196432169176,
+        "quality_pass": true,
+        "valid_fraction": 0.9964191973517924
+      },
+      {
+        "grid_id": "G100_2130_33606",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.4913012365146894,
+        "quality_pass": true,
+        "valid_fraction": 0.9964191973517924
+      },
+      {
+        "grid_id": "G100_2130_33604",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7376498483089559,
+        "quality_pass": true,
+        "valid_fraction": 0.9964191973517924
+      },
+      {
+        "grid_id": "G100_2130_33607",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.32637476973819884,
+        "quality_pass": true,
+        "valid_fraction": 0.9964191973517924
+      },
+      {
+        "grid_id": "G100_2130_33603",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6479217944778117,
+        "quality_pass": true,
+        "valid_fraction": 0.9964191973517924
+      },
+      {
+        "grid_id": "G100_2130_33608",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.477941897093058,
+        "quality_pass": true,
+        "valid_fraction": 0.9964191973517924
+      },
+      {
+        "grid_id": "G100_2130_33602",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.4095292405940128,
+        "quality_pass": true,
+        "valid_fraction": 0.9964191973517924
+      },
+      {
+        "grid_id": "G100_2130_33609",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5815736741977349,
+        "quality_pass": true,
+        "valid_fraction": 0.9964191973517924
+      },
+      {
+        "grid_id": "G100_2130_33601",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.37053228238507835,
+        "quality_pass": true,
+        "valid_fraction": 0.9964191973517924
+      },
+      {
+        "grid_id": "G100_2130_33610",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6031977801571521,
+        "quality_pass": true,
+        "valid_fraction": 0.9964191973517924
+      },
+      {
+        "grid_id": "G100_2130_33600",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.1029532471617086,
+        "quality_pass": true,
+        "valid_fraction": 0.9964191973517924
+      },
+      {
+        "grid_id": "G100_2130_33611",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.4408494128565303,
+        "quality_pass": true,
+        "valid_fraction": 0.9964191973517924
+      },
+      {
+        "grid_id": "G100_2130_33599",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.18731654117438834,
+        "quality_pass": true,
+        "valid_fraction": 0.9964191973517924
+      },
+      {
+        "grid_id": "G100_2130_33612",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.3286961978658265,
+        "quality_pass": true,
+        "valid_fraction": 0.9964191973517924
+      },
+      {
+        "grid_id": "G100_2130_33598",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.08294103666455555,
+        "quality_pass": true,
+        "valid_fraction": 0.9964191973517924
+      },
+      {
+        "grid_id": "G100_2130_33613",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.1876051581417339,
+        "quality_pass": true,
+        "valid_fraction": 0.8765668291877297
+      },
+      {
+        "grid_id": "G100_2130_33597",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.31532172581574247,
+        "quality_pass": true,
+        "valid_fraction": 0.9964191973517924
+      },
+      {
+        "grid_id": "G100_2130_33596",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.09853856542414591,
+        "quality_pass": true,
+        "valid_fraction": 0.9964191973517924
+      },
+      {
+        "grid_id": "G100_2111_33596",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5447454395962846,
+        "quality_pass": true,
+        "valid_fraction": 0.9963922968247357
+      },
+      {
+        "grid_id": "G100_2112_33596",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5755275565936078,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2113_33596",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6670960009961784,
+        "quality_pass": true,
+        "valid_fraction": 0.9971784733790977
+      },
+      {
+        "grid_id": "G100_2114_33596",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5745761594628482,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2115_33596",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.735632846668578,
+        "quality_pass": true,
+        "valid_fraction": 0.9963979757869945
+      },
+      {
+        "grid_id": "G100_2116_33596",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7429774825025942,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2117_33596",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7165606281128805,
+        "quality_pass": true,
+        "valid_fraction": 0.9964008081772748
+      },
+      {
+        "grid_id": "G100_2118_33596",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7304182180725348,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2119_33596",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7427997469237657,
+        "quality_pass": true,
+        "valid_fraction": 0.9964036396699794
+      },
+      {
+        "grid_id": "G100_2120_33596",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.8060214503979086,
+        "quality_pass": true,
+        "valid_fraction": 0.9964050526338466
+      },
+      {
+        "grid_id": "G100_2121_33596",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7642954922368674,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2122_33596",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.8110062232777248,
+        "quality_pass": true,
+        "valid_fraction": 0.9964078850241269
+      },
+      {
+        "grid_id": "G100_2123_33596",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7539700264509207,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2124_33596",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.3871161475902247,
+        "quality_pass": true,
+        "valid_fraction": 0.9964107165168314
+      },
+      {
+        "grid_id": "G100_2125_33596",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.14926183442852553,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2126_33596",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.10150018268111148,
+        "quality_pass": true,
+        "valid_fraction": 0.9964135336483226
+      },
+      {
+        "grid_id": "G100_2127_33596",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.19422490185518668,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2128_33596",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.115971713762928,
+        "quality_pass": true,
+        "valid_fraction": 0.9970430423153149
+      },
+      {
+        "grid_id": "G100_2129_33596",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.19008751160995166,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2111_33597",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5814677437470767,
+        "quality_pass": true,
+        "valid_fraction": 0.9963922968247357
+      },
+      {
+        "grid_id": "G100_2112_33597",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6143192621248851,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2113_33597",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6623529132216927,
+        "quality_pass": true,
+        "valid_fraction": 0.9971784733790977
+      },
+      {
+        "grid_id": "G100_2114_33597",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5341836080733401,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2115_33597",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7215748888207495,
+        "quality_pass": true,
+        "valid_fraction": 0.9963979757869945
+      },
+      {
+        "grid_id": "G100_2116_33597",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7329572787339801,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2117_33597",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7409780805600907,
+        "quality_pass": true,
+        "valid_fraction": 0.9964008081772748
+      },
+      {
+        "grid_id": "G100_2118_33597",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7457708462760789,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2119_33597",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7755504488811322,
+        "quality_pass": true,
+        "valid_fraction": 0.9964036396699794
+      },
+      {
+        "grid_id": "G100_2120_33597",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7598153975002068,
+        "quality_pass": true,
+        "valid_fraction": 0.9964050526338466
+      },
+      {
+        "grid_id": "G100_2121_33597",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.8138600722524025,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2122_33597",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.8129021243453607,
+        "quality_pass": true,
+        "valid_fraction": 0.9964078850241269
+      },
+      {
+        "grid_id": "G100_2123_33597",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.49956569461274347,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2124_33597",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.13707888512283956,
+        "quality_pass": true,
+        "valid_fraction": 0.9964107165168314
+      },
+      {
+        "grid_id": "G100_2125_33597",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.1736576648182917,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2126_33597",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.14495622607708583,
+        "quality_pass": true,
+        "valid_fraction": 0.9964135427317901
+      },
+      {
+        "grid_id": "G100_2127_33597",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.15733378408182577,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2128_33597",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.11894366072292577,
+        "quality_pass": true,
+        "valid_fraction": 0.9970430423153148
+      },
+      {
+        "grid_id": "G100_2129_33597",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.12100951612939993,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2111_33598",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5854523295026729,
+        "quality_pass": true,
+        "valid_fraction": 0.9963922968247357
+      },
+      {
+        "grid_id": "G100_2112_33598",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6747609843882844,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2113_33598",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6710089027094702,
+        "quality_pass": true,
+        "valid_fraction": 0.9971784733790977
+      },
+      {
+        "grid_id": "G100_2114_33598",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5765604632056764,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2115_33598",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7549084568998389,
+        "quality_pass": true,
+        "valid_fraction": 0.9963979757869945
+      },
+      {
+        "grid_id": "G100_2116_33598",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6596898257136637,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2117_33598",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7673334674358768,
+        "quality_pass": true,
+        "valid_fraction": 0.9964008081772748
+      },
+      {
+        "grid_id": "G100_2118_33598",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7729354663144805,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2119_33598",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7731117059251137,
+        "quality_pass": true,
+        "valid_fraction": 0.9964036396699794
+      },
+      {
+        "grid_id": "G100_2120_33598",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.8110439212780576,
+        "quality_pass": true,
+        "valid_fraction": 0.9964050526338466
+      },
+      {
+        "grid_id": "G100_2121_33598",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7985076181035473,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2122_33598",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7662075053930114,
+        "quality_pass": true,
+        "valid_fraction": 0.9964078850241269
+      },
+      {
+        "grid_id": "G100_2123_33598",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6563314017893149,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2124_33598",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.19241530720302283,
+        "quality_pass": true,
+        "valid_fraction": 0.9964107165168314
+      },
+      {
+        "grid_id": "G100_2125_33598",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.17928149215072067,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2126_33598",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.21291678277228915,
+        "quality_pass": true,
+        "valid_fraction": 0.9964135487874349
+      },
+      {
+        "grid_id": "G100_2127_33598",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.16085079507163363,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2128_33598",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.12722300298029973,
+        "quality_pass": true,
+        "valid_fraction": 0.997199711638806
+      },
+      {
+        "grid_id": "G100_2129_33598",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.13414199560243104,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2111_33599",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6246188386042297,
+        "quality_pass": true,
+        "valid_fraction": 0.9963922968247357
+      },
+      {
+        "grid_id": "G100_2112_33599",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6375335077731125,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2113_33599",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6820974102027586,
+        "quality_pass": true,
+        "valid_fraction": 0.9971784733790977
+      },
+      {
+        "grid_id": "G100_2114_33599",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6099359585465548,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2115_33599",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6447701028333127,
+        "quality_pass": true,
+        "valid_fraction": 0.9963979757869945
+      },
+      {
+        "grid_id": "G100_2116_33599",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.4659061504479642,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2117_33599",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5523420640202304,
+        "quality_pass": true,
+        "valid_fraction": 0.9964008081772748
+      },
+      {
+        "grid_id": "G100_2118_33599",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7867724255377242,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2119_33599",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7852536409709888,
+        "quality_pass": true,
+        "valid_fraction": 0.9964036396699794
+      },
+      {
+        "grid_id": "G100_2120_33599",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7231423322516286,
+        "quality_pass": true,
+        "valid_fraction": 0.9964050526338466
+      },
+      {
+        "grid_id": "G100_2121_33599",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7316079845124008,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2122_33599",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7487576301126567,
+        "quality_pass": true,
+        "valid_fraction": 0.9964078850241269
+      },
+      {
+        "grid_id": "G100_2123_33599",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.724274307108874,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2124_33599",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6672392912202854,
+        "quality_pass": true,
+        "valid_fraction": 0.9964107165168314
+      },
+      {
+        "grid_id": "G100_2125_33599",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.35000332598170186,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2126_33599",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.29993603902802923,
+        "quality_pass": true,
+        "valid_fraction": 0.9964135487874349
+      },
+      {
+        "grid_id": "G100_2127_33599",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.23953738305046157,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2128_33599",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.13802471683134027,
+        "quality_pass": true,
+        "valid_fraction": 0.997199711638806
+      },
+      {
+        "grid_id": "G100_2129_33599",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.07803569142509129,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2111_33600",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5893277892408342,
+        "quality_pass": true,
+        "valid_fraction": 0.9963922968247357
+      },
+      {
+        "grid_id": "G100_2112_33600",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6360755674078471,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2113_33600",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6409084866266707,
+        "quality_pass": true,
+        "valid_fraction": 0.9971784733790977
+      },
+      {
+        "grid_id": "G100_2114_33600",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.585251207679088,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2115_33600",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6513339275424456,
+        "quality_pass": true,
+        "valid_fraction": 0.9963979757869945
+      },
+      {
+        "grid_id": "G100_2116_33600",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5893100715662436,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2117_33600",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5773037709793425,
+        "quality_pass": true,
+        "valid_fraction": 0.9964008081772748
+      },
+      {
+        "grid_id": "G100_2118_33600",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7753943185510483,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2119_33600",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7757500877472343,
+        "quality_pass": true,
+        "valid_fraction": 0.9964036396699794
+      },
+      {
+        "grid_id": "G100_2120_33600",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.730939689531373,
+        "quality_pass": true,
+        "valid_fraction": 0.9964050526338466
+      },
+      {
+        "grid_id": "G100_2121_33600",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7601175067058088,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2122_33600",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7327945284427304,
+        "quality_pass": true,
+        "valid_fraction": 0.9964078850241269
+      },
+      {
+        "grid_id": "G100_2123_33600",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7333465139535366,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2124_33600",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7419608958000373,
+        "quality_pass": true,
+        "valid_fraction": 0.9964107165168314
+      },
+      {
+        "grid_id": "G100_2125_33600",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7044714998324938,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2126_33600",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6626082652622259,
+        "quality_pass": true,
+        "valid_fraction": 0.9964135487874349
+      },
+      {
+        "grid_id": "G100_2127_33600",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6160964152477613,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2128_33600",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5579231736918754,
+        "quality_pass": true,
+        "valid_fraction": 0.997199711638806
+      },
+      {
+        "grid_id": "G100_2129_33600",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.1749519780588407,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2111_33601",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6259416102938486,
+        "quality_pass": true,
+        "valid_fraction": 0.9963922968247357
+      },
+      {
+        "grid_id": "G100_2112_33601",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.4669671724901115,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2113_33601",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5685959653649187,
+        "quality_pass": true,
+        "valid_fraction": 0.9971784733790977
+      },
+      {
+        "grid_id": "G100_2114_33601",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6185543932264679,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2115_33601",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6457867656130446,
+        "quality_pass": true,
+        "valid_fraction": 0.9963979757869945
+      },
+      {
+        "grid_id": "G100_2116_33601",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6092955237848453,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2117_33601",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6936988071843408,
+        "quality_pass": true,
+        "valid_fraction": 0.9964008081772748
+      },
+      {
+        "grid_id": "G100_2118_33601",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7437975101502065,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2119_33601",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7642075621991817,
+        "quality_pass": true,
+        "valid_fraction": 0.9964036396699794
+      },
+      {
+        "grid_id": "G100_2120_33601",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7590810541898951,
+        "quality_pass": true,
+        "valid_fraction": 0.9964050526338466
+      },
+      {
+        "grid_id": "G100_2121_33601",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7462133678539156,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2122_33601",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.73808864990778,
+        "quality_pass": true,
+        "valid_fraction": 0.9964078850241269
+      },
+      {
+        "grid_id": "G100_2123_33601",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7336287391241022,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2124_33601",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7275745672539554,
+        "quality_pass": true,
+        "valid_fraction": 0.9964107165168314
+      },
+      {
+        "grid_id": "G100_2125_33601",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7374524048962481,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2126_33601",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6749917167424013,
+        "quality_pass": true,
+        "valid_fraction": 0.9964135487874349
+      },
+      {
+        "grid_id": "G100_2127_33601",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6808583507318726,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2128_33601",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6939433513702076,
+        "quality_pass": true,
+        "valid_fraction": 0.9970430423153149
+      },
+      {
+        "grid_id": "G100_2129_33601",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.43280739420601627,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2111_33602",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5508857929623695,
+        "quality_pass": true,
+        "valid_fraction": 0.9963922968247357
+      },
+      {
+        "grid_id": "G100_2112_33602",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.405051075400061,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2113_33602",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5146995806827884,
+        "quality_pass": true,
+        "valid_fraction": 0.9971784733790977
+      },
+      {
+        "grid_id": "G100_2114_33602",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6147479493312394,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2115_33602",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5951584461070745,
+        "quality_pass": true,
+        "valid_fraction": 0.9963979757869945
+      },
+      {
+        "grid_id": "G100_2116_33602",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5246848046849061,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2117_33602",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6571859123073333,
+        "quality_pass": true,
+        "valid_fraction": 0.9964008081772748
+      },
+      {
+        "grid_id": "G100_2118_33602",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7023605022902262,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2119_33602",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7564051065174268,
+        "quality_pass": true,
+        "valid_fraction": 0.9964036396699794
+      },
+      {
+        "grid_id": "G100_2120_33602",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7643052260674045,
+        "quality_pass": true,
+        "valid_fraction": 0.9964050526338466
+      },
+      {
+        "grid_id": "G100_2121_33602",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7409770577566505,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2122_33602",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6982605651063055,
+        "quality_pass": true,
+        "valid_fraction": 0.9964078850241269
+      },
+      {
+        "grid_id": "G100_2123_33602",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.694927880074803,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2124_33602",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7336308360090812,
+        "quality_pass": true,
+        "valid_fraction": 0.9964107165168314
+      },
+      {
+        "grid_id": "G100_2125_33602",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7257311695970834,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2126_33602",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7194945618844323,
+        "quality_pass": true,
+        "valid_fraction": 0.9964135487874349
+      },
+      {
+        "grid_id": "G100_2127_33602",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7398898451262654,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2128_33602",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7293765916260223,
+        "quality_pass": true,
+        "valid_fraction": 0.9968863729918237
+      },
+      {
+        "grid_id": "G100_2129_33602",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.666038746129751,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2111_33603",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5089476819925741,
+        "quality_pass": true,
+        "valid_fraction": 0.9963922968247357
+      },
+      {
+        "grid_id": "G100_2112_33603",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.3076253218909793,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2113_33603",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.511579681160727,
+        "quality_pass": true,
+        "valid_fraction": 0.9971784733790977
+      },
+      {
+        "grid_id": "G100_2114_33603",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5646049265947827,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2115_33603",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.4076460878706571,
+        "quality_pass": true,
+        "valid_fraction": 0.9963979757869945
+      },
+      {
+        "grid_id": "G100_2116_33603",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5702472574840771,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2117_33603",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.574769635529166,
+        "quality_pass": true,
+        "valid_fraction": 0.9964008081772748
+      },
+      {
+        "grid_id": "G100_2118_33603",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.608271118782509,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2119_33603",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7213233008775614,
+        "quality_pass": true,
+        "valid_fraction": 0.9964036396699794
+      },
+      {
+        "grid_id": "G100_2120_33603",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7087213484649846,
+        "quality_pass": true,
+        "valid_fraction": 0.9964050526338466
+      },
+      {
+        "grid_id": "G100_2121_33603",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6810718998532014,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2122_33603",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7168450217838073,
+        "quality_pass": true,
+        "valid_fraction": 0.9964078850241269
+      },
+      {
+        "grid_id": "G100_2123_33603",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7025722748927149,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2124_33603",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7318753075365784,
+        "quality_pass": true,
+        "valid_fraction": 0.9964107165168314
+      },
+      {
+        "grid_id": "G100_2125_33603",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7094751244566301,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2126_33603",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7373200590719183,
+        "quality_pass": true,
+        "valid_fraction": 0.9964135487874349
+      },
+      {
+        "grid_id": "G100_2127_33603",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7192468644662132,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2128_33603",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7511631073411357,
+        "quality_pass": true,
+        "valid_fraction": 0.9967297036683327
+      },
+      {
+        "grid_id": "G100_2129_33603",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7449405152356914,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2111_33604",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5868092649579274,
+        "quality_pass": true,
+        "valid_fraction": 0.9963922968247357
+      },
+      {
+        "grid_id": "G100_2112_33604",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.4443331159643305,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2113_33604",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5162338637373733,
+        "quality_pass": true,
+        "valid_fraction": 0.9971784733790977
+      },
+      {
+        "grid_id": "G100_2114_33604",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5656223092544556,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2115_33604",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.587794990213822,
+        "quality_pass": true,
+        "valid_fraction": 0.9963979757869945
+      },
+      {
+        "grid_id": "G100_2116_33604",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.4814425487503058,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2117_33604",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.655622634454724,
+        "quality_pass": true,
+        "valid_fraction": 0.9964008081772748
+      },
+      {
+        "grid_id": "G100_2118_33604",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7162628370529954,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2119_33604",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6657184529672231,
+        "quality_pass": true,
+        "valid_fraction": 0.9964036396699794
+      },
+      {
+        "grid_id": "G100_2120_33604",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6769708373762651,
+        "quality_pass": true,
+        "valid_fraction": 0.9964050526338466
+      },
+      {
+        "grid_id": "G100_2121_33604",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7102247418371552,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2122_33604",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7021236698208091,
+        "quality_pass": true,
+        "valid_fraction": 0.9964078850241269
+      },
+      {
+        "grid_id": "G100_2123_33604",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7125425161397227,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2124_33604",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7221968308696061,
+        "quality_pass": true,
+        "valid_fraction": 0.9964107165168314
+      },
+      {
+        "grid_id": "G100_2125_33604",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7348985559087429,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2126_33604",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7372981589450589,
+        "quality_pass": true,
+        "valid_fraction": 0.9964135487874349
+      },
+      {
+        "grid_id": "G100_2127_33604",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7369020786183575,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2128_33604",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7590519930726835,
+        "quality_pass": true,
+        "valid_fraction": 0.9964163650213504
+      },
+      {
+        "grid_id": "G100_2129_33604",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7648854256770677,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2111_33605",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5226857731324704,
+        "quality_pass": true,
+        "valid_fraction": 0.9963922968247357
+      },
+      {
+        "grid_id": "G100_2112_33605",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.49948833880292126,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2113_33605",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.4879562840438848,
+        "quality_pass": true,
+        "valid_fraction": 0.9971784733790977
+      },
+      {
+        "grid_id": "G100_2114_33605",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5491696249166882,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2115_33605",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5162567416321171,
+        "quality_pass": true,
+        "valid_fraction": 0.9963979757869945
+      },
+      {
+        "grid_id": "G100_2116_33605",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5181567220639491,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2117_33605",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6949754675565591,
+        "quality_pass": true,
+        "valid_fraction": 0.9964008081772748
+      },
+      {
+        "grid_id": "G100_2118_33605",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7065001827115324,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2119_33605",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6621118429374128,
+        "quality_pass": true,
+        "valid_fraction": 0.9964036396699794
+      },
+      {
+        "grid_id": "G100_2120_33605",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5277581880919674,
+        "quality_pass": true,
+        "valid_fraction": 0.9964050678926356
+      },
+      {
+        "grid_id": "G100_2121_33605",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6161380285801433,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2122_33605",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7095807311313125,
+        "quality_pass": true,
+        "valid_fraction": 0.9964078850241269
+      },
+      {
+        "grid_id": "G100_2123_33605",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7405114176683868,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2124_33605",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7395980128693317,
+        "quality_pass": true,
+        "valid_fraction": 0.9964107165168314
+      },
+      {
+        "grid_id": "G100_2125_33605",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7262367300180657,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2126_33605",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6820748534711399,
+        "quality_pass": true,
+        "valid_fraction": 0.9964135487874349
+      },
+      {
+        "grid_id": "G100_2127_33605",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7080236676259275,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2128_33605",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.4776727094919746,
+        "quality_pass": true,
+        "valid_fraction": 0.997199711638806
+      },
+      {
+        "grid_id": "G100_2129_33605",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7171926773025492,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2111_33606",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5400900547010581,
+        "quality_pass": true,
+        "valid_fraction": 0.9963922968247357
+      },
+      {
+        "grid_id": "G100_2112_33606",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.4395683137168727,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2113_33606",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5086998624450138,
+        "quality_pass": true,
+        "valid_fraction": 0.9971784733790977
+      },
+      {
+        "grid_id": "G100_2114_33606",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5250442812166909,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2115_33606",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.43836546378648644,
+        "quality_pass": true,
+        "valid_fraction": 0.9963979757869945
+      },
+      {
+        "grid_id": "G100_2116_33606",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.49964869034724196,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2117_33606",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6501633038641947,
+        "quality_pass": true,
+        "valid_fraction": 0.9964008081772748
+      },
+      {
+        "grid_id": "G100_2118_33606",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6079689323636203,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2119_33606",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7070757219046087,
+        "quality_pass": true,
+        "valid_fraction": 0.9964036396699794
+      },
+      {
+        "grid_id": "G100_2120_33606",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6649546830795995,
+        "quality_pass": true,
+        "valid_fraction": 0.9964050678926356
+      },
+      {
+        "grid_id": "G100_2121_33606",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7052782606073557,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2122_33606",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.697279751665544,
+        "quality_pass": true,
+        "valid_fraction": 0.9964078850241269
+      },
+      {
+        "grid_id": "G100_2123_33606",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7222764175174975,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2124_33606",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7202602635396745,
+        "quality_pass": true,
+        "valid_fraction": 0.9964107165168314
+      },
+      {
+        "grid_id": "G100_2125_33606",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7160115874984818,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2126_33606",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7191136806473973,
+        "quality_pass": true,
+        "valid_fraction": 0.9964135487874349
+      },
+      {
+        "grid_id": "G100_2127_33606",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7303853978425414,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2128_33606",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.43991686522460377,
+        "quality_pass": true,
+        "valid_fraction": 0.9970430423153149
+      },
+      {
+        "grid_id": "G100_2129_33606",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.44577309555222994,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2111_33607",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.523749425684203,
+        "quality_pass": true,
+        "valid_fraction": 0.9963922968247357
+      },
+      {
+        "grid_id": "G100_2112_33607",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.3134600788899458,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2113_33607",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.3299752273304955,
+        "quality_pass": true,
+        "valid_fraction": 0.9971784733790977
+      },
+      {
+        "grid_id": "G100_2114_33607",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.33767091387347414,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2116_33607",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.46695294094879836,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2118_33607",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6069598305986023,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2119_33607",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7151849065812784,
+        "quality_pass": true,
+        "valid_fraction": 0.9964036396699794
+      },
+      {
+        "grid_id": "G100_2120_33607",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.694957639017397,
+        "quality_pass": true,
+        "valid_fraction": 0.9964050678926356
+      },
+      {
+        "grid_id": "G100_2121_33607",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7023693427460034,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2122_33607",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7207824566476762,
+        "quality_pass": true,
+        "valid_fraction": 0.9964078850241269
+      },
+      {
+        "grid_id": "G100_2123_33607",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.696658909677183,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2124_33607",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6333520703514144,
+        "quality_pass": true,
+        "valid_fraction": 0.9964107165168314
+      },
+      {
+        "grid_id": "G100_2125_33607",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7363211068875393,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2126_33607",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7103607737842523,
+        "quality_pass": true,
+        "valid_fraction": 0.9964135487874349
+      },
+      {
+        "grid_id": "G100_2127_33607",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.693021777249926,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2128_33607",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.44439157166094617,
+        "quality_pass": true,
+        "valid_fraction": 0.9970430423153148
+      },
+      {
+        "grid_id": "G100_2129_33607",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.4542471379072531,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2111_33608",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5676782261971447,
+        "quality_pass": true,
+        "valid_fraction": 0.9963922968247357
+      },
+      {
+        "grid_id": "G100_2112_33608",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5115031978876161,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2113_33608",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5661665538009604,
+        "quality_pass": true,
+        "valid_fraction": 0.9971784733790977
+      },
+      {
+        "grid_id": "G100_2114_33608",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6104169999087551,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2116_33608",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5694256330236823,
+        "quality_pass": true,
+        "valid_fraction": 0.9595827371036306
+      },
+      {
+        "grid_id": "G100_2118_33608",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.34009091643038986,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2119_33608",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7023261606455831,
+        "quality_pass": true,
+        "valid_fraction": 0.9964036396699794
+      },
+      {
+        "grid_id": "G100_2120_33608",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7211138891072725,
+        "quality_pass": true,
+        "valid_fraction": 0.9964050678926356
+      },
+      {
+        "grid_id": "G100_2121_33608",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7405172273099239,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2122_33608",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7265079694734583,
+        "quality_pass": true,
+        "valid_fraction": 0.9964078850241269
+      },
+      {
+        "grid_id": "G100_2123_33608",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6984919796970962,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2124_33608",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6138985670812032,
+        "quality_pass": true,
+        "valid_fraction": 0.9964107165168314
+      },
+      {
+        "grid_id": "G100_2125_33608",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5678930804804014,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2126_33608",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6752206308236117,
+        "quality_pass": true,
+        "valid_fraction": 0.9964135487874349
+      },
+      {
+        "grid_id": "G100_2127_33608",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6130832572295303,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2128_33608",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5677710597509614,
+        "quality_pass": true,
+        "valid_fraction": 0.9572490677179075
+      },
+      {
+        "grid_id": "G100_2129_33608",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.4793451848918403,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2111_33609",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.592899054931614,
+        "quality_pass": true,
+        "valid_fraction": 0.9963922968247357
+      },
+      {
+        "grid_id": "G100_2114_33609",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.639759771416482,
+        "quality_pass": true,
+        "valid_fraction": 0.8007206394689224
+      },
+      {
+        "grid_id": "G100_2116_33609",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5666596482683245,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2117_33609",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.4785729579291841,
+        "quality_pass": true,
+        "valid_fraction": 0.9964008081772748
+      },
+      {
+        "grid_id": "G100_2118_33609",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5376123547246318,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2119_33609",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5772200984864923,
+        "quality_pass": true,
+        "valid_fraction": 0.9964036396699794
+      },
+      {
+        "grid_id": "G100_2120_33609",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6148096054551456,
+        "quality_pass": true,
+        "valid_fraction": 0.9964050678926356
+      },
+      {
+        "grid_id": "G100_2121_33609",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6156580571970031,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2122_33609",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6884664117095065,
+        "quality_pass": true,
+        "valid_fraction": 0.9964078850241269
+      },
+      {
+        "grid_id": "G100_2123_33609",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6122643810257284,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2124_33609",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6357888556644316,
+        "quality_pass": true,
+        "valid_fraction": 0.9964107165168314
+      },
+      {
+        "grid_id": "G100_2125_33609",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5433476721733271,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2126_33609",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5231532956293079,
+        "quality_pass": true,
+        "valid_fraction": 0.9964135487874349
+      },
+      {
+        "grid_id": "G100_2127_33609",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.43744818447240214,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2129_33609",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5756558984990421,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2111_33610",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6807801880030535,
+        "quality_pass": true,
+        "valid_fraction": 0.9963922968247357
+      },
+      {
+        "grid_id": "G100_2115_33610",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6022663922729862,
+        "quality_pass": true,
+        "valid_fraction": 0.9963979757869945
+      },
+      {
+        "grid_id": "G100_2116_33610",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6299218577477803,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2118_33610",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6123440000000833,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2119_33610",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6539373542285948,
+        "quality_pass": true,
+        "valid_fraction": 0.9964036396699794
+      },
+      {
+        "grid_id": "G100_2120_33610",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5688467001429156,
+        "quality_pass": true,
+        "valid_fraction": 0.9964050678926356
+      },
+      {
+        "grid_id": "G100_2121_33610",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.49574350220645863,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2122_33610",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5859660116900938,
+        "quality_pass": true,
+        "valid_fraction": 0.9964078850241269
+      },
+      {
+        "grid_id": "G100_2123_33610",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.427104717855843,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2124_33610",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.25809683180781406,
+        "quality_pass": true,
+        "valid_fraction": 0.9964107165168314
+      },
+      {
+        "grid_id": "G100_2125_33610",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.2712462954171976,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2126_33610",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.23822433825586745,
+        "quality_pass": true,
+        "valid_fraction": 0.9964135487874349
+      },
+      {
+        "grid_id": "G100_2127_33610",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.3635179528601814,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2128_33610",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.393932855822954,
+        "quality_pass": true,
+        "valid_fraction": 0.9971997268975951
+      },
+      {
+        "grid_id": "G100_2129_33610",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5432929444783305,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2111_33611",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5701610113676608,
+        "quality_pass": true,
+        "valid_fraction": 0.9963922968247357
+      },
+      {
+        "grid_id": "G100_2112_33611",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6135768651827471,
+        "quality_pass": true,
+        "valid_fraction": 0.9205674923765893
+      },
+      {
+        "grid_id": "G100_2116_33611",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.655155226251968,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2118_33611",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6140078032689286,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2119_33611",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6384277976789924,
+        "quality_pass": true,
+        "valid_fraction": 0.8366029682832606
+      },
+      {
+        "grid_id": "G100_2121_33611",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.42743814254484747,
+        "quality_pass": true,
+        "valid_fraction": 0.9205793685613894
+      },
+      {
+        "grid_id": "G100_2122_33611",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.2778819997261518,
+        "quality_pass": true,
+        "valid_fraction": 0.9964078850241269
+      },
+      {
+        "grid_id": "G100_2123_33611",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.15975939825828264,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2124_33611",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.1150796833989305,
+        "quality_pass": true,
+        "valid_fraction": 0.9964107165168314
+      },
+      {
+        "grid_id": "G100_2125_33611",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.1308346678004627,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2126_33611",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.21350434083828443,
+        "quality_pass": true,
+        "valid_fraction": 0.9964135487874349
+      },
+      {
+        "grid_id": "G100_2127_33611",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.17628931208923057,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2128_33611",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.24781300242932208,
+        "quality_pass": true,
+        "valid_fraction": 0.9971997268975951
+      },
+      {
+        "grid_id": "G100_2129_33611",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.4140972696882846,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2111_33612",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6781926211961751,
+        "quality_pass": true,
+        "valid_fraction": 0.9963922968247357
+      },
+      {
+        "grid_id": "G100_2112_33612",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7356305561252241,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2115_33612",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6312348761076212,
+        "quality_pass": true,
+        "valid_fraction": 0.8375383761776195
+      },
+      {
+        "grid_id": "G100_2116_33612",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6393087277014826,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2117_33612",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5400659758197276,
+        "quality_pass": true,
+        "valid_fraction": 0.9165007105210249
+      },
+      {
+        "grid_id": "G100_2119_33612",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5042017663756737,
+        "quality_pass": true,
+        "valid_fraction": 0.8770231833424288
+      },
+      {
+        "grid_id": "G100_2122_33612",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.18030365283442915,
+        "quality_pass": true,
+        "valid_fraction": 0.9964078850241269
+      },
+      {
+        "grid_id": "G100_2123_33612",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.15569795150623666,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2124_33612",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.12349041571884437,
+        "quality_pass": true,
+        "valid_fraction": 0.9964107165168314
+      },
+      {
+        "grid_id": "G100_2125_33612",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.16703700976262437,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2126_33612",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.21105484950926823,
+        "quality_pass": true,
+        "valid_fraction": 0.9964135487874349
+      },
+      {
+        "grid_id": "G100_2127_33612",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.3932831631268933,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2128_33612",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.24109969975991985,
+        "quality_pass": true,
+        "valid_fraction": 0.9971997268975951
+      },
+      {
+        "grid_id": "G100_2129_33612",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.19746829860011278,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2111_33613",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.7002032124960295,
+        "quality_pass": true,
+        "valid_fraction": 0.9963922968247357
+      },
+      {
+        "grid_id": "G100_2112_33613",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6906040247453823,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2113_33613",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6759809343787543,
+        "quality_pass": true,
+        "valid_fraction": 0.9573853102740119
+      },
+      {
+        "grid_id": "G100_2114_33613",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6950548351833473,
+        "quality_pass": true,
+        "valid_fraction": 0.9210402015835633
+      },
+      {
+        "grid_id": "G100_2115_33613",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.681332563172339,
+        "quality_pass": true,
+        "valid_fraction": 0.9963979757869945
+      },
+      {
+        "grid_id": "G100_2116_33613",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6625295192736703,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2117_33613",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.46028739268528057,
+        "quality_pass": true,
+        "valid_fraction": 0.9564507532456342
+      },
+      {
+        "grid_id": "G100_2120_33613",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.11692032817932808,
+        "quality_pass": true,
+        "valid_fraction": 0.916974631096335
+      },
+      {
+        "grid_id": "G100_2121_33613",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.19213540861448328,
+        "quality_pass": true,
+        "valid_fraction": 0.9614696119121477
+      },
+      {
+        "grid_id": "G100_2122_33613",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.1669180130021843,
+        "quality_pass": true,
+        "valid_fraction": 0.9964078850241269
+      },
+      {
+        "grid_id": "G100_2123_33613",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.14470554269485766,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2124_33613",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.17287901235024328,
+        "quality_pass": true,
+        "valid_fraction": 0.9964107165168314
+      },
+      {
+        "grid_id": "G100_2125_33613",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.1571242829460784,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2126_33613",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.2410260752827537,
+        "quality_pass": true,
+        "valid_fraction": 0.9964135487874349
+      },
+      {
+        "grid_id": "G100_2127_33613",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.3379899967053069,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2128_33613",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.23357907457246047,
+        "quality_pass": true,
+        "valid_fraction": 0.9968863882266774
+      },
+      {
+        "grid_id": "G100_2129_33613",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.23031319284325552,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2111_33614",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6132885541296113,
+        "quality_pass": true,
+        "valid_fraction": 0.9963922968247356
+      },
+      {
+        "grid_id": "G100_2112_33614",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6099924025997218,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2113_33614",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.6078099917280758,
+        "quality_pass": true,
+        "valid_fraction": 0.9971784733790977
+      },
+      {
+        "grid_id": "G100_2114_33614",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5941151374029913,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2115_33614",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5404211517180955,
+        "quality_pass": true,
+        "valid_fraction": 0.9963979757869944
+      },
+      {
+        "grid_id": "G100_2116_33614",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.5680080676684809,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2117_33614",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.41044649062018884,
+        "quality_pass": true,
+        "valid_fraction": 0.9964008081772748
+      },
+      {
+        "grid_id": "G100_2120_33614",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.16083560827134596,
+        "quality_pass": true,
+        "valid_fraction": 0.9964050678926356
+      },
+      {
+        "grid_id": "G100_2121_33614",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.2031274614213974,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2122_33614",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.10911720250303514,
+        "quality_pass": true,
+        "valid_fraction": 0.9964078850241269
+      },
+      {
+        "grid_id": "G100_2123_33614",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.16884607028175555,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2124_33614",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.21831573873000362,
+        "quality_pass": true,
+        "valid_fraction": 0.9964107165168314
+      },
+      {
+        "grid_id": "G100_2125_33614",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.18936592836066699,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2126_33614",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.20379580070172276,
+        "quality_pass": true,
+        "valid_fraction": 0.9964135487874348
+      },
+      {
+        "grid_id": "G100_2127_33614",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.3010690201829399,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      },
+      {
+        "grid_id": "G100_2129_33614",
+        "region_name": "FRI",
+        "observation_date": "2026-05-23",
+        "index": "NDVI",
+        "value": 0.29131002681873447,
+        "quality_pass": true,
+        "valid_fraction": 1.0
+      }
+    ]
+  },
+  "metadata": {
+    "grid_join_key": "grid_id",
+    "source": "accepted Sentinel-2 SR Harmonized observations"
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "version": "1.0.0",
+  "mode": "Archived validation forecast demonstration",
+  "target": "clear-sky daytime Landsat LST, Celsius",
+  "metrics_cohort": {
+    "partition": "validation",
+    "rows_per_model": 20078,
+    "acquisitions": 7
+  },
+  "models": [
+    {
+      "model_id": "historical_climatology",
+      "display_name": "Historical climatology",
+      "category": "baseline",
+      "model_version": "ml_phase1_baseline",
+      "description": "Issue-time-eligible historical grid/season reference.",
+      "validation_metrics": {
+        "records": 20078,
+        "acquisitions": 7,
+        "MAE_Celsius": 1.675688637889175,
+        "RMSE_Celsius": 1.913285688428852,
+        "R2": 0.9076265758373366,
+        "bias_pred_minus_actual_Celsius": -0.6115647849142309,
+        "acquisition_balanced_MAE_Celsius": 1.5436163753597694,
+        "within_1C_pct": 25.87907162067935,
+        "within_2C_pct": 63.59199123418667,
+        "within_3C_pct": 92.58890327721885,
+        "p90_absolute_error_Celsius": 2.8692667757818775
+      },
+      "supported_horizons_hours": [
+        24,
+        48,
+        72
+      ],
+      "trained_ml_model": false,
+      "saved_inference_artifact_exists": false,
+      "artifact_reference": null,
+      "selection_rationale": "Strongest overall external validation benchmark.",
+      "recommended_experimental_ml_model": false,
+      "strongest_overall_validation_benchmark": true,
+      "lowest_row_level_validation_MAE_among_learned_ML_models": false,
+      "mode": "Archived validation forecast demonstration"
+    },
+    {
+      "model_id": "persistence",
+      "display_name": "Persistence",
+      "category": "baseline",
+      "model_version": "ml_phase1_baseline",
+      "description": "Carries prior observed LST forward.",
+      "validation_metrics": {
+        "records": 20078,
+        "acquisitions": 7,
+        "MAE_Celsius": 8.549808101545459,
+        "RMSE_Celsius": 9.592357533240959,
+        "R2": -1.3218711333625528,
+        "bias_pred_minus_actual_Celsius": -8.547626016381797,
+        "acquisition_balanced_MAE_Celsius": 7.257950820023784,
+        "within_1C_pct": 1.8079489989042734,
+        "within_2C_pct": 7.560513995417869,
+        "within_3C_pct": 19.98705050303815,
+        "p90_absolute_error_Celsius": 13.081925857402002
+      },
+      "supported_horizons_hours": [
+        24,
+        48,
+        72
+      ],
+      "trained_ml_model": false,
+      "saved_inference_artifact_exists": false,
+      "artifact_reference": null,
+      "selection_rationale": "Simple baseline; weak validation result in this cohort.",
+      "recommended_experimental_ml_model": false,
+      "strongest_overall_validation_benchmark": false,
+      "lowest_row_level_validation_MAE_among_learned_ML_models": false,
+      "mode": "Archived validation forecast demonstration"
+    },
+    {
+      "model_id": "linear_regression",
+      "display_name": "Linear Regression",
+      "category": "trained_ml",
+      "model_version": "ml_phase2_v1",
+      "description": "Direct F13 regression with acquisition-balanced W1 fit.",
+      "validation_metrics": {
+        "records": 20078,
+        "acquisitions": 7,
+        "MAE_Celsius": 2.53415665534405,
+        "RMSE_Celsius": 2.879117318423334,
+        "R2": 0.7908267614210132,
+        "bias_pred_minus_actual_Celsius": -2.404430430268805,
+        "acquisition_balanced_MAE_Celsius": 2.0986696837751215,
+        "within_1C_pct": 13.512302022113756,
+        "within_2C_pct": 37.57346349237972,
+        "within_3C_pct": 65.83823089949198,
+        "p90_absolute_error_Celsius": 4.448818961075528
+      },
+      "supported_horizons_hours": [
+        24,
+        48,
+        72
+      ],
+      "trained_ml_model": true,
+      "saved_inference_artifact_exists": true,
+      "artifact_reference": "models/ml_phase2_v1/linear_regression.joblib",
+      "selection_rationale": "Frozen using internal rolling-origin acquisition-balanced MAE.",
+      "recommended_experimental_ml_model": false,
+      "strongest_overall_validation_benchmark": false,
+      "lowest_row_level_validation_MAE_among_learned_ML_models": false,
+      "mode": "Archived validation forecast demonstration"
+    },
+    {
+      "model_id": "ridge_regression",
+      "display_name": "Ridge Regression",
+      "category": "trained_ml",
+      "model_version": "ml_phase2_v1",
+      "description": "L2-regularized direct F13 regression, alpha=1000, W1.",
+      "validation_metrics": {
+        "records": 20078,
+        "acquisitions": 7,
+        "MAE_Celsius": 2.592086548889786,
+        "RMSE_Celsius": 2.93472262809857,
+        "R2": 0.782669080166811,
+        "bias_pred_minus_actual_Celsius": -2.4598766953099505,
+        "acquisition_balanced_MAE_Celsius": 2.138664681299277,
+        "within_1C_pct": 12.859846598266762,
+        "within_2C_pct": 35.083175615101105,
+        "within_3C_pct": 64.62297041538002,
+        "p90_absolute_error_Celsius": 4.537868367760216
+      },
+      "supported_horizons_hours": [
+        24,
+        48,
+        72
+      ],
+      "trained_ml_model": true,
+      "saved_inference_artifact_exists": true,
+      "artifact_reference": "models/ml_phase2_v1/ridge_regression.joblib",
+      "selection_rationale": "Recommended experimental ML demonstration, selected internally before validation.",
+      "recommended_experimental_ml_model": true,
+      "strongest_overall_validation_benchmark": false,
+      "lowest_row_level_validation_MAE_among_learned_ML_models": false,
+      "mode": "Archived validation forecast demonstration"
+    },
+    {
+      "model_id": "random_forest",
+      "display_name": "Random Forest",
+      "category": "trained_ml",
+      "model_version": "ml_phase2_v1",
+      "description": "Regularized depth-8, 100-tree forest with larger leaves.",
+      "validation_metrics": {
+        "records": 20078,
+        "acquisitions": 7,
+        "MAE_Celsius": 2.9659203342209928,
+        "RMSE_Celsius": 3.677606083051818,
+        "R2": 0.6587145173685338,
+        "bias_pred_minus_actual_Celsius": -2.310036372706883,
+        "acquisition_balanced_MAE_Celsius": 2.3542730257369215,
+        "within_1C_pct": 20.739117441976294,
+        "within_2C_pct": 42.44446658033669,
+        "within_3C_pct": 58.24783344954677,
+        "p90_absolute_error_Celsius": 6.301994888133866
+      },
+      "supported_horizons_hours": [
+        24,
+        48,
+        72
+      ],
+      "trained_ml_model": true,
+      "saved_inference_artifact_exists": true,
+      "artifact_reference": "models/ml_phase2_v1/random_forest.joblib",
+      "selection_rationale": "Phase 2 increased tree regularization; validation improved over Phase 1.",
+      "recommended_experimental_ml_model": false,
+      "strongest_overall_validation_benchmark": false,
+      "lowest_row_level_validation_MAE_among_learned_ML_models": false,
+      "mode": "Archived validation forecast demonstration"
+    },
+    {
+      "model_id": "xgboost",
+      "display_name": "XGBoost",
+      "category": "trained_ml",
+      "model_version": "ml_phase2_v1",
+      "description": "CPU histogram boosting using the Phase 1 reference hyperparameters.",
+      "validation_metrics": {
+        "records": 20078,
+        "acquisitions": 7,
+        "MAE_Celsius": 2.4552355222597884,
+        "RMSE_Celsius": 3.100322514833532,
+        "R2": 0.7574500747358919,
+        "bias_pred_minus_actual_Celsius": -1.9328448790086223,
+        "acquisition_balanced_MAE_Celsius": 2.3723540309858184,
+        "within_1C_pct": 31.885645980675363,
+        "within_2C_pct": 48.540691303914734,
+        "within_3C_pct": 62.605837234784346,
+        "p90_absolute_error_Celsius": 5.32979495788942
+      },
+      "supported_horizons_hours": [
+        24,
+        48,
+        72
+      ],
+      "trained_ml_model": true,
+      "saved_inference_artifact_exists": true,
+      "artifact_reference": "models/ml_phase2_v1/xgboost.json",
+      "selection_rationale": "Lowest row-level validation MAE among learned models; climatology remains better.",
+      "recommended_experimental_ml_model": false,
+      "strongest_overall_validation_benchmark": false,
+      "lowest_row_level_validation_MAE_among_learned_ML_models": true,
+      "mode": "Archived validation forecast demonstration"
+    }
+  ],
+  "test_included": false
+}

@@ -1,0 +1,80 @@
+{
+  "status": "success",
+  "data": [
+    {
+      "region_name": "Clement Town",
+      "region_id": 5,
+      "model_id": "ridge_regression",
+      "model_display_name": "Ridge Regression",
+      "forecast_horizon_hours": 24,
+      "forecast_issue_time_utc": "2026-01-24T05:18:33.033000+00:00",
+      "target_acquisition_time_utc": "2026-01-25T05:18:33.033000+00:00",
+      "available_grid_cells": 69,
+      "total_assigned_grid_cells": 400,
+      "missing_grid_cells": 331,
+      "coverage_pct": 17.25,
+      "status": "archived_validation_forecast"
+    },
+    {
+      "region_name": "Clement Town",
+      "region_id": 5,
+      "model_id": "ridge_regression",
+      "model_display_name": "Ridge Regression",
+      "forecast_horizon_hours": 24,
+      "forecast_issue_time_utc": "2026-03-05T05:18:33.697000+00:00",
+      "target_acquisition_time_utc": "2026-03-06T05:18:33.697000+00:00",
+      "available_grid_cells": 400,
+      "total_assigned_grid_cells": 400,
+      "missing_grid_cells": 0,
+      "coverage_pct": 100.0,
+      "status": "archived_validation_forecast"
+    },
+    {
+      "region_name": "Clement Town",
+      "region_id": 5,
+      "model_id": "ridge_regression",
+      "model_display_name": "Ridge Regression",
+      "forecast_horizon_hours": 24,
+      "forecast_issue_time_utc": "2026-04-14T05:18:01.268000+00:00",
+      "target_acquisition_time_utc": "2026-04-15T05:18:01.268000+00:00",
+      "available_grid_cells": 399,
+      "total_assigned_grid_cells": 400,
+      "missing_grid_cells": 1,
+      "coverage_pct": 99.75,
+      "status": "archived_validation_forecast"
+    },
+    {
+      "region_name": "Clement Town",
+      "region_id": 5,
+      "model_id": "ridge_regression",
+      "model_display_name": "Ridge Regression",
+      "forecast_horizon_hours": 24,
+      "forecast_issue_time_utc": "2026-04-22T05:18:12.588000+00:00",
+      "target_acquisition_time_utc": "2026-04-23T05:18:12.588000+00:00",
+      "available_grid_cells": 399,
+      "total_assigned_grid_cells": 400,
+      "missing_grid_cells": 1,
+      "coverage_pct": 99.75,
+      "status": "archived_validation_forecast"
+    },
+    {
+      "region_name": "Clement Town",
+      "region_id": 5,
+      "model_id": "ridge_regression",
+      "model_display_name": "Ridge Regression",
+      "forecast_horizon_hours": 24,
+      "forecast_issue_time_utc": "2026-05-16T05:17:34.218000+00:00",
+      "target_acquisition_time_utc": "2026-05-17T05:17:34.218000+00:00",
+      "available_grid_cells": 400,
+      "total_assigned_grid_cells": 400,
+      "missing_grid_cells": 0,
+      "coverage_pct": 100.0,
+      "status": "archived_validation_forecast"
+    }
+  ],
+  "metadata": {
+    "count": 5,
+    "source": "verified availability matrix",
+    "cartesian_product_generated": false
+  }
+}

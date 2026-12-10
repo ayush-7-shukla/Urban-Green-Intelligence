@@ -1,0 +1,4 @@
+year,rows,unique_runs,regions,open_meteo_cache_misses
+2024,13320,24,6,198
+2025,25200,42,6,177
+2026,28080,51,6,234

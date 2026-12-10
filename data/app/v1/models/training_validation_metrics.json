@@ -1,0 +1,65 @@
+{
+  "metrics": [
+    {
+      "model_name": "linear_regression",
+      "phase": "phase1",
+      "training_MAE_Celsius": 1.0495876635434966,
+      "validation_MAE_Celsius": 2.6614017453476837,
+      "absolute_MAE_gap_Celsius": 1.611814081804187,
+      "validation_to_training_MAE_ratio": 2.535664087707135,
+      "training_R2": 0.9645084633641415,
+      "validation_R2": 0.7659719538998901
+    },
+    {
+      "model_name": "linear_regression",
+      "phase": "phase2",
+      "training_MAE_Celsius": 1.1191873429337338,
+      "validation_MAE_Celsius": 2.53415665534405,
+      "absolute_MAE_gap_Celsius": 1.4149693124103162,
+      "validation_to_training_MAE_ratio": 2.264282804254422,
+      "training_R2": 0.9605784766089632,
+      "validation_R2": 0.7908267614210132
+    },
+    {
+      "model_name": "random_forest",
+      "phase": "phase1",
+      "training_MAE_Celsius": 0.11117871642144085,
+      "validation_MAE_Celsius": 3.7252248694514334,
+      "absolute_MAE_gap_Celsius": 3.6140461530299923,
+      "validation_to_training_MAE_ratio": 33.50663678586078,
+      "training_R2": 0.9994928589903083,
+      "validation_R2": 0.47906297999910796
+    },
+    {
+      "model_name": "random_forest",
+      "phase": "phase2",
+      "training_MAE_Celsius": 0.39205452432048243,
+      "validation_MAE_Celsius": 2.9659203342209928,
+      "absolute_MAE_gap_Celsius": 2.5738658099005103,
+      "validation_to_training_MAE_ratio": 7.565071055771111,
+      "training_R2": 0.9943175345013772,
+      "validation_R2": 0.6587145173685338
+    },
+    {
+      "model_name": "xgboost",
+      "phase": "phase1",
+      "training_MAE_Celsius": 0.243608518452838,
+      "validation_MAE_Celsius": 2.455235522259788,
+      "absolute_MAE_gap_Celsius": 2.21162700380695,
+      "validation_to_training_MAE_ratio": 10.078611116938898,
+      "training_R2": 0.9977490165551209,
+      "validation_R2": 0.7574500747358919
+    },
+    {
+      "model_name": "xgboost",
+      "phase": "phase2",
+      "training_MAE_Celsius": 0.243608518452838,
+      "validation_MAE_Celsius": 2.4552355222597884,
+      "absolute_MAE_gap_Celsius": 2.2116270038069503,
+      "validation_to_training_MAE_ratio": 10.0786111169389,
+      "training_R2": 0.9977490165551209,
+      "validation_R2": 0.7574500747358919
+    }
+  ],
+  "note": "Training metrics are descriptive, not model-selection criteria."
+}

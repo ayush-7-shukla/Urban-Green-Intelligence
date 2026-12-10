@@ -1,0 +1,102 @@
+{
+  "regions_count": 6,
+  "asset_region_names": [
+    "Clement_Town",
+    "Clock_Tower",
+    "FRI",
+    "ISBT",
+    "Rajpur",
+    "Rispana"
+  ],
+  "region_names": [
+    "Clement Town",
+    "Clock Tower",
+    "FRI",
+    "ISBT",
+    "Rajpur",
+    "Rispana"
+  ],
+  "region_ids": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
+  "region_area_km2": {
+    "FRI": 4.004020402211522,
+    "Clock Tower": 4.004049342791875,
+    "ISBT": 4.004018658552135,
+    "Rajpur": 4.0040711778624996,
+    "Clement Town": 4.004022949259495,
+    "Rispana": 4.004062619626668
+  },
+  "total_region_area_km2": 24.024245150304196,
+  "region_overlap_area_m2": 0,
+  "grid_rows": 2400,
+  "unique_grid_ids": 2400,
+  "duplicate_grid_ids": 0,
+  "grid_regions": [
+    "Clement Town",
+    "Clock Tower",
+    "FRI",
+    "ISBT",
+    "Rajpur",
+    "Rispana"
+  ],
+  "verified_analysis_crs": "EPSG:32644",
+  "projected_area_sample_m2": [
+    10004.2,
+    10053.96,
+    10004.28,
+    10004.46,
+    10053.75,
+    10054.14,
+    10003.6,
+    10004.18,
+    10053.57,
+    10004.27,
+    10004.38,
+    10053.93,
+    10054.27,
+    10003.99,
+    10053.68,
+    10004.17,
+    10053.86,
+    10004.81,
+    10054.05,
+    10004.07
+  ],
+  "projected_geometry_area_stats_m2": {
+    "min": 9953.683654785156,
+    "mean": 10000.173659362794,
+    "max": 10055.063720703125,
+    "total_count": 2400
+  },
+  "projected_geometry_max_area_deviation_from_nominal_m2": 55.063720703125,
+  "projected_center_error_max_m": 0.13554682163521647,
+  "cell_area_property_unique": [
+    10000.0
+  ],
+  "cell_size_property_unique": [
+    100.0
+  ],
+  "inside_fraction_min": 0.35395126735433563,
+  "inside_fraction_max": 1.0,
+  "required_properties": [
+    "grid_id",
+    "region_id",
+    "region_name",
+    "latitude",
+    "longitude",
+    "easting",
+    "northing",
+    "grid_column",
+    "grid_row",
+    "cell_size_m",
+    "cell_area_m2",
+    "centre_inside",
+    "inside_fraction"
+  ]
+}

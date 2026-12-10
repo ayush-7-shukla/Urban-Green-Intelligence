@@ -1,0 +1,4 @@
+assumed_satellite_generation_buffer_hours,eligible_train_rows,eligible_train_acquisitions,purged_rows,label_clearance_only,predictor_availability_reconstructed
+24,94829,21,0,True,False
+48,94829,21,0,True,False
+72,94829,21,0,True,False

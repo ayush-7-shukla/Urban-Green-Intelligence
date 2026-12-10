@@ -1,0 +1,60 @@
+project:
+  name: Urban Green Intelligence
+  version: 0.1.0
+  timezone: Asia/Kolkata
+  crs: EPSG:32644
+  cell_size_m: 100
+  pilot_start: '2025-04-01'
+  pilot_end_exclusive: '2025-07-01'
+  satellite_lookback_start: '2025-01-01'
+  historical_start: '2018-01-01'
+  historical_satellite_end_exclusive: '2027-01-01'
+  historical_weather_end_exclusive: '2026-12-05'
+  forecast_archive_start_utc: '2024-03-14T00:00:00Z'
+  weather_lookback_days: 15
+  minimum_valid_fraction: 0.80
+  forecast_horizons_hours: [24, 48, 72]
+  sentinel2_availability_buffer_hours: 24
+  landsat_availability_buffer_hours: 24
+  maximum_previous_lst_age_days: 60
+  maximum_sentinel2_age_days: 45
+gee:
+  cloud_project: subtle-osprey-517216-v7
+  regions_asset: projects/subtle-osprey-517216-v7/assets/Dehradun_Study_Regions
+  grid_asset: projects/subtle-osprey-517216-v7/assets/Dehradun_Grid_100m
+  sentinel2_collection: COPERNICUS/S2_SR_HARMONIZED
+  landsat_collections:
+    - LANDSAT/LC08/C02/T1_L2
+    - LANDSAT/LC09/C02/T1_L2
+  elevation_collection: USGS/SRTMGL1_003
+weather:
+  provider: open-meteo
+  previous_runs_endpoint: https://previous-runs-api.open-meteo.com/v1/forecast
+  single_runs_endpoint: https://single-runs-api.open-meteo.com/v1/forecast
+  historical_endpoint: https://archive-api.open-meteo.com/v1/archive
+  forecast_model: ecmwf_ifs
+  historical_model: era5
+  forecast_run_availability_lag_hours: 6
+  historical_weather_availability_lag_hours: 120
+  timezone: UTC
+  forecast_variables:
+    - temperature_2m
+    - shortwave_radiation
+    - precipitation
+    - cloud_cover
+  request_timeout_seconds: 45
+  minimum_request_interval_seconds: 1.0
+  representative_locations:
+    - {region_name: FRI, latitude: 30.342764, longitude: 78.005102}
+    - {region_name: Clock Tower, latitude: 30.324414, longitude: 78.041826}
+    - {region_name: ISBT, latitude: 30.288358, longitude: 77.997977}
+    - {region_name: Rajpur, latitude: 30.370146, longitude: 78.075582}
+    - {region_name: Clement Town, latitude: 30.265819, longitude: 78.001571}
+    - {region_name: Rispana, latitude: 30.294688, longitude: 78.057243}
+paths:
+  raw: data/raw
+  interim: data/interim
+  processed: data/processed
+  reports: reports
+  logs: logs
+  checkpoints: checkpoints

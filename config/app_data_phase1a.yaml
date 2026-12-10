@@ -1,0 +1,48 @@
+phase: application_development_1a
+status: conditionally_ready_geometry_blocked
+authoritative_assets:
+  project: subtle-osprey-517216-v7
+  study_regions: projects/subtle-osprey-517216-v7/assets/Dehradun_Study_Regions
+  grid: projects/subtle-osprey-517216-v7/assets/Dehradun_Grid_100m
+expected:
+  regions: 6
+  grid_cells: 2400
+  cells_per_region: 400
+  source_crs: EPSG:32644
+  geojson_crs: WGS84
+  forecast_horizons_hours: [24, 48, 72]
+  models:
+    - historical_climatology
+    - persistence
+    - linear_regression
+    - ridge_regression
+    - random_forest
+    - xgboost
+inputs:
+  prediction_source: data/predictions/ml_phase2/validation/UGI_All_Model_Validation_Predictions_Long.csv
+  historical_data: data/processed
+  split_manifest: data/final/DATASET_MANIFEST.json
+  test_data_policy: locked; do not open test feature or target rows
+outputs:
+  app_root: data/app/v1
+  reports: reports/app_phase1a
+geometry_export:
+  batch_by_region: true
+  features_per_region_expected: 400
+  preserve_full_cells: true
+  no_fallback_geometry: true
+  authentication_required: true
+historical_cutoff_policy:
+  basis: earliest date-only target date in locked split manifest
+  exclusive_utc: '2026-05-25T00:00:00Z'
+processing:
+  execution: sequential
+  retry_policy: bounded
+  checkpointing: enabled
+  app_manifest_checksums: sha256
+phase_boundary:
+  backend_implementation: prohibited
+  frontend_implementation: prohibited
+  model_training: prohibited
+  full_historical_collection: prohibited
+  phase_1b_requires: manual_review_and_explicit_approval

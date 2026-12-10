@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-10",
+  "routes": 6,
+  "frontend_unit_test_files": 3,
+  "frontend_unit_tests_passed": 11,
+  "backend_project_tests_passed": 90,
+  "backend_project_tests_failed": 0,
+  "typescript_build": "passed",
+  "vite_production_build": "passed",
+  "biome_focused_lint": "passed: unused imports and unreachable code",
+  "npm_audit_vulnerabilities": 0,
+  "browser_console_errors": 0,
+  "real_archived_model_replay": "passed",
+  "model_replay_difference_celsius": 0.0,
+  "test_partition_accessed": false,
+  "historical_data_collection_started": false,
+  "ml_training_started": false,
+  "phase_1d_started": false,
+  "screenshot_png_files_saved": false,
+  "api_loopback_port": 8001
+}

@@ -1,0 +1,3 @@
+# Precipitation feature audit
+
+The candidate forecast precipitation feature was a constant zero for all train and validation records at the selected target hours, so it was excluded from the effective feature set. The normalized archived ECMWF IFS data matched selected joined values exactly, and raw cached API samples confirmed the value and millimetre unit. Broader archive records contain nonzero values; the zero pattern is specific to selected valid-time joins. It may reflect clear-sky/daytime sampling, but the evidence does not establish a single cause. No fill or unit conversion was applied.

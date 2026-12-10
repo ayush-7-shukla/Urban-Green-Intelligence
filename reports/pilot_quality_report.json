@@ -1,0 +1,217 @@
+{
+  "pilot_start_inclusive": "2025-04-01",
+  "pilot_end_exclusive": "2025-07-01",
+  "satellite_lookback_start": "2025-01-01",
+  "sentinel2_pilot_rows": 36317,
+  "landsat_pilot_rows": 3984,
+  "historical_monitoring_rows": 3984,
+  "forecast_candidate_rows": 11952,
+  "forecast_accepted_rows": 5907,
+  "forecast_rejected_rows": 6045,
+  "weather_rows": 15264,
+  "weather_model": "era5",
+  "weather_effective_grid_points": 1,
+  "independent_landsat_target_times": 3,
+  "pilot_readiness_note": "Pipeline validation only: the pilot has 3 unique Landsat target acquisition times, too few to assess temporal generalization. Do not train a model from this pilot.",
+  "forecast_by_horizon": [
+    {
+      "forecast_horizon_hours": 24,
+      "candidate_rows": 3984,
+      "accepted_rows": 1969,
+      "target_dates": 3,
+      "regions": 6
+    },
+    {
+      "forecast_horizon_hours": 48,
+      "candidate_rows": 3984,
+      "accepted_rows": 1969,
+      "target_dates": 3,
+      "regions": 6
+    },
+    {
+      "forecast_horizon_hours": 72,
+      "candidate_rows": 3984,
+      "accepted_rows": 1969,
+      "target_dates": 3,
+      "regions": 6
+    }
+  ],
+  "forecast_by_region_horizon": [
+    {
+      "region_name": "Clement Town",
+      "forecast_horizon_hours": 24,
+      "candidate_rows": 800,
+      "accepted_rows": 400,
+      "independent_target_times": 2
+    },
+    {
+      "region_name": "Clement Town",
+      "forecast_horizon_hours": 48,
+      "candidate_rows": 800,
+      "accepted_rows": 400,
+      "independent_target_times": 2
+    },
+    {
+      "region_name": "Clement Town",
+      "forecast_horizon_hours": 72,
+      "candidate_rows": 800,
+      "accepted_rows": 400,
+      "independent_target_times": 2
+    },
+    {
+      "region_name": "Clock Tower",
+      "forecast_horizon_hours": 24,
+      "candidate_rows": 778,
+      "accepted_rows": 390,
+      "independent_target_times": 2
+    },
+    {
+      "region_name": "Clock Tower",
+      "forecast_horizon_hours": 48,
+      "candidate_rows": 778,
+      "accepted_rows": 390,
+      "independent_target_times": 2
+    },
+    {
+      "region_name": "Clock Tower",
+      "forecast_horizon_hours": 72,
+      "candidate_rows": 778,
+      "accepted_rows": 390,
+      "independent_target_times": 2
+    },
+    {
+      "region_name": "FRI",
+      "forecast_horizon_hours": 24,
+      "candidate_rows": 711,
+      "accepted_rows": 379,
+      "independent_target_times": 2
+    },
+    {
+      "region_name": "FRI",
+      "forecast_horizon_hours": 48,
+      "candidate_rows": 711,
+      "accepted_rows": 379,
+      "independent_target_times": 2
+    },
+    {
+      "region_name": "FRI",
+      "forecast_horizon_hours": 72,
+      "candidate_rows": 711,
+      "accepted_rows": 379,
+      "independent_target_times": 2
+    },
+    {
+      "region_name": "ISBT",
+      "forecast_horizon_hours": 24,
+      "candidate_rows": 800,
+      "accepted_rows": 400,
+      "independent_target_times": 2
+    },
+    {
+      "region_name": "ISBT",
+      "forecast_horizon_hours": 48,
+      "candidate_rows": 800,
+      "accepted_rows": 400,
+      "independent_target_times": 2
+    },
+    {
+      "region_name": "ISBT",
+      "forecast_horizon_hours": 72,
+      "candidate_rows": 800,
+      "accepted_rows": 400,
+      "independent_target_times": 2
+    },
+    {
+      "region_name": "Rajpur",
+      "forecast_horizon_hours": 24,
+      "candidate_rows": 95,
+      "accepted_rows": 0,
+      "independent_target_times": 1
+    },
+    {
+      "region_name": "Rajpur",
+      "forecast_horizon_hours": 48,
+      "candidate_rows": 95,
+      "accepted_rows": 0,
+      "independent_target_times": 1
+    },
+    {
+      "region_name": "Rajpur",
+      "forecast_horizon_hours": 72,
+      "candidate_rows": 95,
+      "accepted_rows": 0,
+      "independent_target_times": 1
+    },
+    {
+      "region_name": "Rispana",
+      "forecast_horizon_hours": 24,
+      "candidate_rows": 800,
+      "accepted_rows": 400,
+      "independent_target_times": 2
+    },
+    {
+      "region_name": "Rispana",
+      "forecast_horizon_hours": 48,
+      "candidate_rows": 800,
+      "accepted_rows": 400,
+      "independent_target_times": 2
+    },
+    {
+      "region_name": "Rispana",
+      "forecast_horizon_hours": 72,
+      "candidate_rows": 800,
+      "accepted_rows": 400,
+      "independent_target_times": 2
+    }
+  ],
+  "rejection_reasons": [
+    {
+      "reason": "missing_or_stale_previous_LST",
+      "rows": 6045
+    }
+  ],
+  "forecast_feature_schema": [
+    "grid_id",
+    "region_id",
+    "region_name",
+    "latitude",
+    "longitude",
+    "forecast_issue_time",
+    "target_time",
+    "forecast_horizon_hours",
+    "month",
+    "target_LST_Celsius",
+    "target_source_image_ids",
+    "target_valid_fraction",
+    "target_satellite_acquisition_time",
+    "NDVI",
+    "NDBI",
+    "NDWI",
+    "sentinel_observation_time",
+    "sentinel_available_at",
+    "satellite_index_age_days",
+    "previous_7day_rainfall",
+    "rainfall_window_start_time",
+    "rainfall_window_end_time",
+    "rainfall_data_available_at",
+    "elevation_m",
+    "forecast_air_temperature",
+    "forecast_solar_radiation",
+    "forecast_precipitation",
+    "forecast_cloud_cover",
+    "weather_model",
+    "weather_forecast_initialization_time",
+    "weather_forecast_available_at",
+    "weather_forecast_valid_time",
+    "weather_forecast_lead_hours",
+    "weather_data_retrieved_at",
+    "weather_location_latitude",
+    "weather_location_longitude",
+    "quality_pass",
+    "rejection_reason",
+    "previous_LST_Celsius",
+    "previous_LST_observation_time",
+    "previous_LST_available_at",
+    "LST_age_days"
+  ]
+}

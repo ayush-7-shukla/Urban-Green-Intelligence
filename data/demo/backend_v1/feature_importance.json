@@ -1,0 +1,387 @@
+{
+  "measures": [
+    {
+      "importance_type": "gain",
+      "interpretation": "Model-specific scale; not causal and not directly comparable across importance types.",
+      "values": [
+        {
+          "model_name": "xgboost",
+          "feature": "forecast_air_temperature",
+          "importance_type": "gain",
+          "importance": 24452.861328125,
+          "booster_feature_name": "forecast_air_temperature"
+        },
+        {
+          "model_name": "xgboost",
+          "feature": "forecast_solar_radiation",
+          "importance_type": "gain",
+          "importance": 9947.443359375,
+          "booster_feature_name": "forecast_solar_radiation"
+        },
+        {
+          "model_name": "xgboost",
+          "feature": "month",
+          "importance_type": "gain",
+          "importance": 3375.23779296875,
+          "booster_feature_name": "month"
+        },
+        {
+          "model_name": "xgboost",
+          "feature": "previous_LST_Celsius",
+          "importance_type": "gain",
+          "importance": 2353.839599609375,
+          "booster_feature_name": "previous_LST_Celsius"
+        },
+        {
+          "model_name": "xgboost",
+          "feature": "lagged_7day_rainfall_mm",
+          "importance_type": "gain",
+          "importance": 1301.547119140625,
+          "booster_feature_name": "lagged_7day_rainfall_mm"
+        },
+        {
+          "model_name": "xgboost",
+          "feature": "satellite_index_age_days",
+          "importance_type": "gain",
+          "importance": 1161.0018310546875,
+          "booster_feature_name": "satellite_index_age_days"
+        },
+        {
+          "model_name": "xgboost",
+          "feature": "NDBI",
+          "importance_type": "gain",
+          "importance": 584.4590454101562,
+          "booster_feature_name": "NDBI"
+        },
+        {
+          "model_name": "xgboost",
+          "feature": "LST_age_days",
+          "importance_type": "gain",
+          "importance": 553.4752807617188,
+          "booster_feature_name": "LST_age_days"
+        },
+        {
+          "model_name": "xgboost",
+          "feature": "NDVI",
+          "importance_type": "gain",
+          "importance": 293.2405090332031,
+          "booster_feature_name": "NDVI"
+        },
+        {
+          "model_name": "xgboost",
+          "feature": "NDWI",
+          "importance_type": "gain",
+          "importance": 92.37063598632812,
+          "booster_feature_name": "NDWI"
+        },
+        {
+          "model_name": "xgboost",
+          "feature": "forecast_horizon_hours",
+          "importance_type": "gain",
+          "importance": 69.8686294555664,
+          "booster_feature_name": "forecast_horizon_hours"
+        },
+        {
+          "model_name": "xgboost",
+          "feature": "elevation_m",
+          "importance_type": "gain",
+          "importance": 25.928911209106445,
+          "booster_feature_name": "elevation_m"
+        },
+        {
+          "model_name": "xgboost",
+          "feature": "forecast_cloud_cover",
+          "importance_type": "gain",
+          "importance": 24.275516510009766,
+          "booster_feature_name": "forecast_cloud_cover"
+        }
+      ]
+    },
+    {
+      "importance_type": "impurity_importance",
+      "interpretation": "Model-specific scale; not causal and not directly comparable across importance types.",
+      "values": [
+        {
+          "model_name": "random_forest",
+          "feature": "forecast_air_temperature",
+          "importance_type": "impurity_importance",
+          "importance": 0.43387684977009594,
+          "booster_feature_name": null
+        },
+        {
+          "model_name": "random_forest",
+          "feature": "forecast_solar_radiation",
+          "importance_type": "impurity_importance",
+          "importance": 0.28967179126583037,
+          "booster_feature_name": null
+        },
+        {
+          "model_name": "random_forest",
+          "feature": "previous_LST_Celsius",
+          "importance_type": "impurity_importance",
+          "importance": 0.16758193891708734,
+          "booster_feature_name": null
+        },
+        {
+          "model_name": "random_forest",
+          "feature": "lagged_7day_rainfall_mm",
+          "importance_type": "impurity_importance",
+          "importance": 0.04021870077900421,
+          "booster_feature_name": null
+        },
+        {
+          "model_name": "random_forest",
+          "feature": "month",
+          "importance_type": "impurity_importance",
+          "importance": 0.025237385520858815,
+          "booster_feature_name": null
+        },
+        {
+          "model_name": "random_forest",
+          "feature": "LST_age_days",
+          "importance_type": "impurity_importance",
+          "importance": 0.01234763235372556,
+          "booster_feature_name": null
+        },
+        {
+          "model_name": "random_forest",
+          "feature": "satellite_index_age_days",
+          "importance_type": "impurity_importance",
+          "importance": 0.011615927190490448,
+          "booster_feature_name": null
+        },
+        {
+          "model_name": "random_forest",
+          "feature": "NDBI",
+          "importance_type": "impurity_importance",
+          "importance": 0.009195622324835567,
+          "booster_feature_name": null
+        },
+        {
+          "model_name": "random_forest",
+          "feature": "NDVI",
+          "importance_type": "impurity_importance",
+          "importance": 0.005698359581346471,
+          "booster_feature_name": null
+        },
+        {
+          "model_name": "random_forest",
+          "feature": "NDWI",
+          "importance_type": "impurity_importance",
+          "importance": 0.0020540506022912563,
+          "booster_feature_name": null
+        },
+        {
+          "model_name": "random_forest",
+          "feature": "forecast_cloud_cover",
+          "importance_type": "impurity_importance",
+          "importance": 0.0018547073794781598,
+          "booster_feature_name": null
+        },
+        {
+          "model_name": "random_forest",
+          "feature": "elevation_m",
+          "importance_type": "impurity_importance",
+          "importance": 0.0004988139476489967,
+          "booster_feature_name": null
+        },
+        {
+          "model_name": "random_forest",
+          "feature": "forecast_horizon_hours",
+          "importance_type": "impurity_importance",
+          "importance": 0.0001482203673069749,
+          "booster_feature_name": null
+        }
+      ]
+    },
+    {
+      "importance_type": "standardized_coefficient",
+      "interpretation": "Model-specific scale; not causal and not directly comparable across importance types.",
+      "values": [
+        {
+          "model_name": "linear_regression",
+          "feature": "forecast_air_temperature",
+          "importance_type": "standardized_coefficient",
+          "importance": 2.8908499099284994,
+          "booster_feature_name": null
+        },
+        {
+          "model_name": "ridge_regression",
+          "feature": "forecast_air_temperature",
+          "importance_type": "standardized_coefficient",
+          "importance": 2.775661292367456,
+          "booster_feature_name": null
+        },
+        {
+          "model_name": "ridge_regression",
+          "feature": "forecast_solar_radiation",
+          "importance_type": "standardized_coefficient",
+          "importance": 2.539860546205325,
+          "booster_feature_name": null
+        },
+        {
+          "model_name": "linear_regression",
+          "feature": "forecast_solar_radiation",
+          "importance_type": "standardized_coefficient",
+          "importance": 2.491967897562536,
+          "booster_feature_name": null
+        },
+        {
+          "model_name": "ridge_regression",
+          "feature": "previous_LST_Celsius",
+          "importance_type": "standardized_coefficient",
+          "importance": 1.7626542021636806,
+          "booster_feature_name": null
+        },
+        {
+          "model_name": "linear_regression",
+          "feature": "previous_LST_Celsius",
+          "importance_type": "standardized_coefficient",
+          "importance": 1.7351135361600547,
+          "booster_feature_name": null
+        },
+        {
+          "model_name": "ridge_regression",
+          "feature": "NDBI",
+          "importance_type": "standardized_coefficient",
+          "importance": 0.8554992061699882,
+          "booster_feature_name": null
+        },
+        {
+          "model_name": "linear_regression",
+          "feature": "NDBI",
+          "importance_type": "standardized_coefficient",
+          "importance": 0.7575935467242775,
+          "booster_feature_name": null
+        },
+        {
+          "model_name": "linear_regression",
+          "feature": "forecast_cloud_cover",
+          "importance_type": "standardized_coefficient",
+          "importance": 0.147871067241098,
+          "booster_feature_name": null
+        },
+        {
+          "model_name": "ridge_regression",
+          "feature": "forecast_cloud_cover",
+          "importance_type": "standardized_coefficient",
+          "importance": 0.1368578103700048,
+          "booster_feature_name": null
+        },
+        {
+          "model_name": "linear_regression",
+          "feature": "elevation_m",
+          "importance_type": "standardized_coefficient",
+          "importance": 0.033088633540799495,
+          "booster_feature_name": null
+        },
+        {
+          "model_name": "ridge_regression",
+          "feature": "elevation_m",
+          "importance_type": "standardized_coefficient",
+          "importance": 0.019827750030678475,
+          "booster_feature_name": null
+        },
+        {
+          "model_name": "ridge_regression",
+          "feature": "lagged_7day_rainfall_mm",
+          "importance_type": "standardized_coefficient",
+          "importance": 0.011766818394516496,
+          "booster_feature_name": null
+        },
+        {
+          "model_name": "linear_regression",
+          "feature": "lagged_7day_rainfall_mm",
+          "importance_type": "standardized_coefficient",
+          "importance": -0.020880858281539315,
+          "booster_feature_name": null
+        },
+        {
+          "model_name": "linear_regression",
+          "feature": "LST_age_days",
+          "importance_type": "standardized_coefficient",
+          "importance": -0.05114154372490533,
+          "booster_feature_name": null
+        },
+        {
+          "model_name": "ridge_regression",
+          "feature": "LST_age_days",
+          "importance_type": "standardized_coefficient",
+          "importance": -0.05566008747170438,
+          "booster_feature_name": null
+        },
+        {
+          "model_name": "ridge_regression",
+          "feature": "forecast_horizon_hours",
+          "importance_type": "standardized_coefficient",
+          "importance": -0.0983319243612064,
+          "booster_feature_name": null
+        },
+        {
+          "model_name": "linear_regression",
+          "feature": "forecast_horizon_hours",
+          "importance_type": "standardized_coefficient",
+          "importance": -0.10193136436668213,
+          "booster_feature_name": null
+        },
+        {
+          "model_name": "ridge_regression",
+          "feature": "satellite_index_age_days",
+          "importance_type": "standardized_coefficient",
+          "importance": -0.34413136892686247,
+          "booster_feature_name": null
+        },
+        {
+          "model_name": "linear_regression",
+          "feature": "satellite_index_age_days",
+          "importance_type": "standardized_coefficient",
+          "importance": -0.3577152416969289,
+          "booster_feature_name": null
+        },
+        {
+          "model_name": "ridge_regression",
+          "feature": "NDWI",
+          "importance_type": "standardized_coefficient",
+          "importance": -0.4380525478158986,
+          "booster_feature_name": null
+        },
+        {
+          "model_name": "linear_regression",
+          "feature": "month",
+          "importance_type": "standardized_coefficient",
+          "importance": -0.48795405016165594,
+          "booster_feature_name": null
+        },
+        {
+          "model_name": "ridge_regression",
+          "feature": "month",
+          "importance_type": "standardized_coefficient",
+          "importance": -0.4898336187094869,
+          "booster_feature_name": null
+        },
+        {
+          "model_name": "ridge_regression",
+          "feature": "NDVI",
+          "importance_type": "standardized_coefficient",
+          "importance": -0.5458135376348395,
+          "booster_feature_name": null
+        },
+        {
+          "model_name": "linear_regression",
+          "feature": "NDWI",
+          "importance_type": "standardized_coefficient",
+          "importance": -0.9251253437547211,
+          "booster_feature_name": null
+        },
+        {
+          "model_name": "linear_regression",
+          "feature": "NDVI",
+          "importance_type": "standardized_coefficient",
+          "importance": -1.1201932579773528,
+          "booster_feature_name": null
+        }
+      ]
+    }
+  ],
+  "test_used": false
+}

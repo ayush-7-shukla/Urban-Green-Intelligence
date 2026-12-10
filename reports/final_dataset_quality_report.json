@@ -1,0 +1,593 @@
+{
+  "period": {
+    "start": "2018-01-01",
+    "satellite_end_exclusive": "2027-01-01",
+    "weather_end_exclusive": "2026-12-05"
+  },
+  "satellite_totals": {
+    "sentinel2": {
+      "raw_rows": 1528800,
+      "accepted_rows": 955323,
+      "rejected_rows": 573477,
+      "unique_acquisition_dates_sum_yearly": 637,
+      "duplicate_key_rows": 0,
+      "first_acquisition_date": "2018-01-15",
+      "last_acquisition_date": "2026-12-09"
+    },
+    "landsat": {
+      "raw_rows": 700800,
+      "accepted_rows": 197463,
+      "rejected_rows": 503337,
+      "unique_acquisition_dates_sum_yearly": 292,
+      "duplicate_key_rows": 0,
+      "first_acquisition_date": "2018-01-03",
+      "last_acquisition_date": "2026-12-03"
+    }
+  },
+  "historical_weather": {
+    "model": "era5",
+    "start": "2018-01-01T00:00:00+00:00",
+    "end_exclusive": "2026-12-05T00:00:00+00:00",
+    "rows": 469440,
+    "regions": 6,
+    "hours_per_region": {
+      "Clement Town": 78240,
+      "Clock Tower": 78240,
+      "FRI": 78240,
+      "ISBT": 78240,
+      "Rajpur": 78240,
+      "Rispana": 78240
+    },
+    "missing_by_variable": {
+      "temperature_2m": 0,
+      "shortwave_radiation": 0,
+      "precipitation": 0,
+      "cloud_cover": 0
+    },
+    "monthly_chunks": 648,
+    "parquet": "data\\processed\\weather\\historical_era5_2018_2026.parquet",
+    "csv": "data\\processed\\weather\\historical_era5_2018_2026.csv",
+    "chunks_created_this_run": 648,
+    "existing_chunks_reused": 0,
+    "pilot_rows_reused": 15264,
+    "open_meteo_request_upper_bound_without_response_cache": 630
+  },
+  "forecast_totals_by_horizon": [
+    {
+      "forecast_horizon_hours": 24,
+      "candidate_rows": 72056,
+      "accepted_rows": 50644,
+      "candidate_target_times": 45,
+      "regions": 6,
+      "independent_target_times": 35,
+      "accepted_regions": 6
+    },
+    {
+      "forecast_horizon_hours": 48,
+      "candidate_rows": 69966,
+      "accepted_rows": 48532,
+      "candidate_target_times": 44,
+      "regions": 6,
+      "independent_target_times": 33,
+      "accepted_regions": 6
+    },
+    {
+      "forecast_horizon_hours": 72,
+      "candidate_rows": 69966,
+      "accepted_rows": 48530,
+      "candidate_target_times": 44,
+      "regions": 6,
+      "independent_target_times": 33,
+      "accepted_regions": 6
+    }
+  ],
+  "earliest_eligible_target_by_horizon_utc": {
+    "24": "2024-03-16 05:18:36.719+00:00",
+    "48": "2024-04-09 05:18:02.862+00:00",
+    "72": "2024-04-09 05:18:02.862+00:00"
+  },
+  "forecast_cohorts": {
+    "clean_60day_rows": 147706,
+    "clean_32day_rows": 130509,
+    "fallback_candidates_without_previous_LST": 35178
+  },
+  "forecast_weather_summary": [
+    {
+      "year": 2024,
+      "rows": 13320,
+      "unique_runs": 24,
+      "regions": 6,
+      "open_meteo_cache_misses": 198
+    },
+    {
+      "year": 2025,
+      "rows": 25200,
+      "unique_runs": 42,
+      "regions": 6,
+      "open_meteo_cache_misses": 177
+    },
+    {
+      "year": 2026,
+      "rows": 28080,
+      "unique_runs": 51,
+      "regions": 6,
+      "open_meteo_cache_misses": 234
+    }
+  ],
+  "forecast_weather_rows": 66600,
+  "forecast_weather_cache_misses": 609,
+  "historical_monitoring_by_year": [
+    {
+      "year": 2018,
+      "target_rows": 17491,
+      "monitoring_rows": 17491,
+      "independent_target_dates": 11,
+      "regions": 6
+    },
+    {
+      "year": 2019,
+      "target_rows": 13857,
+      "monitoring_rows": 13857,
+      "independent_target_dates": 8,
+      "regions": 6
+    },
+    {
+      "year": 2020,
+      "target_rows": 11971,
+      "monitoring_rows": 11971,
+      "independent_target_dates": 6,
+      "regions": 6
+    },
+    {
+      "year": 2021,
+      "target_rows": 17482,
+      "monitoring_rows": 17482,
+      "independent_target_dates": 13,
+      "regions": 6
+    },
+    {
+      "year": 2022,
+      "target_rows": 29553,
+      "monitoring_rows": 29553,
+      "independent_target_dates": 19,
+      "regions": 6
+    },
+    {
+      "year": 2023,
+      "target_rows": 29781,
+      "monitoring_rows": 29781,
+      "independent_target_dates": 18,
+      "regions": 6
+    },
+    {
+      "year": 2024,
+      "target_rows": 28387,
+      "monitoring_rows": 28387,
+      "independent_target_dates": 18,
+      "regions": 6
+    },
+    {
+      "year": 2025,
+      "target_rows": 23944,
+      "monitoring_rows": 23944,
+      "independent_target_dates": 14,
+      "regions": 6
+    },
+    {
+      "year": 2026,
+      "target_rows": 24997,
+      "monitoring_rows": 24997,
+      "independent_target_dates": 17,
+      "regions": 6
+    }
+  ],
+  "forecasting_by_year_horizon": [
+    {
+      "year": 2024,
+      "forecast_horizon_hours": 24,
+      "candidate_rows": 23115,
+      "accepted_rows": 9660,
+      "candidate_target_times": 14,
+      "regions": 6,
+      "independent_target_times": 7,
+      "accepted_regions": 6
+    },
+    {
+      "year": 2024,
+      "forecast_horizon_hours": 48,
+      "candidate_rows": 21025,
+      "accepted_rows": 9660,
+      "candidate_target_times": 13,
+      "regions": 6,
+      "independent_target_times": 7,
+      "accepted_regions": 6
+    },
+    {
+      "year": 2024,
+      "forecast_horizon_hours": 72,
+      "candidate_rows": 21025,
+      "accepted_rows": 9659,
+      "candidate_target_times": 13,
+      "regions": 6,
+      "independent_target_times": 7,
+      "accepted_regions": 6
+    },
+    {
+      "year": 2025,
+      "forecast_horizon_hours": 24,
+      "candidate_rows": 23944,
+      "accepted_rows": 19708,
+      "candidate_target_times": 14,
+      "regions": 6,
+      "independent_target_times": 12,
+      "accepted_regions": 6
+    },
+    {
+      "year": 2025,
+      "forecast_horizon_hours": 48,
+      "candidate_rows": 23944,
+      "accepted_rows": 19387,
+      "candidate_target_times": 14,
+      "regions": 6,
+      "independent_target_times": 11,
+      "accepted_regions": 6
+    },
+    {
+      "year": 2025,
+      "forecast_horizon_hours": 72,
+      "candidate_rows": 23944,
+      "accepted_rows": 19387,
+      "candidate_target_times": 14,
+      "regions": 6,
+      "independent_target_times": 11,
+      "accepted_regions": 6
+    },
+    {
+      "year": 2026,
+      "forecast_horizon_hours": 24,
+      "candidate_rows": 24997,
+      "accepted_rows": 21276,
+      "candidate_target_times": 17,
+      "regions": 6,
+      "independent_target_times": 16,
+      "accepted_regions": 6
+    },
+    {
+      "year": 2026,
+      "forecast_horizon_hours": 48,
+      "candidate_rows": 24997,
+      "accepted_rows": 19485,
+      "candidate_target_times": 17,
+      "regions": 6,
+      "independent_target_times": 15,
+      "accepted_regions": 6
+    },
+    {
+      "year": 2026,
+      "forecast_horizon_hours": 72,
+      "candidate_rows": 24997,
+      "accepted_rows": 19484,
+      "candidate_target_times": 17,
+      "regions": 6,
+      "independent_target_times": 15,
+      "accepted_regions": 6
+    }
+  ],
+  "forecast_rejection_reason_incidences": {
+    "archived_forecast_run_unavailable": 29063,
+    "missing_forecast_air_temperature": 29063,
+    "missing_forecast_cloud_cover": 29063,
+    "missing_forecast_precipitation": 29063,
+    "missing_forecast_solar_radiation": 29063,
+    "missing_or_stale_previous_LST": 36762,
+    "missing_or_stale_sentinel_indices": 59
+  },
+  "forecast_region_coverage_by_horizon": [
+    {
+      "horizon": 24,
+      "region": "Clement Town",
+      "candidate_rows": 14704,
+      "accepted_rows": 11102,
+      "independent_target_times": 29,
+      "distinct_grid_ids": 400
+    },
+    {
+      "horizon": 24,
+      "region": "Clock Tower",
+      "candidate_rows": 13021,
+      "accepted_rows": 9005,
+      "independent_target_times": 28,
+      "distinct_grid_ids": 400
+    },
+    {
+      "horizon": 24,
+      "region": "FRI",
+      "candidate_rows": 13258,
+      "accepted_rows": 9255,
+      "independent_target_times": 31,
+      "distinct_grid_ids": 400
+    },
+    {
+      "horizon": 24,
+      "region": "ISBT",
+      "candidate_rows": 14355,
+      "accepted_rows": 10630,
+      "independent_target_times": 28,
+      "distinct_grid_ids": 400
+    },
+    {
+      "horizon": 24,
+      "region": "Rajpur",
+      "candidate_rows": 3369,
+      "accepted_rows": 1431,
+      "independent_target_times": 16,
+      "distinct_grid_ids": 400
+    },
+    {
+      "horizon": 24,
+      "region": "Rispana",
+      "candidate_rows": 13349,
+      "accepted_rows": 9221,
+      "independent_target_times": 28,
+      "distinct_grid_ids": 400
+    },
+    {
+      "horizon": 48,
+      "region": "Clement Town",
+      "candidate_rows": 14304,
+      "accepted_rows": 10702,
+      "independent_target_times": 28,
+      "distinct_grid_ids": 400
+    },
+    {
+      "horizon": 48,
+      "region": "Clock Tower",
+      "candidate_rows": 12621,
+      "accepted_rows": 8630,
+      "independent_target_times": 27,
+      "distinct_grid_ids": 400
+    },
+    {
+      "horizon": 48,
+      "region": "FRI",
+      "candidate_rows": 12858,
+      "accepted_rows": 8735,
+      "independent_target_times": 29,
+      "distinct_grid_ids": 400
+    },
+    {
+      "horizon": 48,
+      "region": "ISBT",
+      "candidate_rows": 13955,
+      "accepted_rows": 10230,
+      "independent_target_times": 27,
+      "distinct_grid_ids": 400
+    },
+    {
+      "horizon": 48,
+      "region": "Rajpur",
+      "candidate_rows": 3279,
+      "accepted_rows": 1414,
+      "independent_target_times": 15,
+      "distinct_grid_ids": 400
+    },
+    {
+      "horizon": 48,
+      "region": "Rispana",
+      "candidate_rows": 12949,
+      "accepted_rows": 8821,
+      "independent_target_times": 27,
+      "distinct_grid_ids": 400
+    },
+    {
+      "horizon": 72,
+      "region": "Clement Town",
+      "candidate_rows": 14304,
+      "accepted_rows": 10700,
+      "independent_target_times": 28,
+      "distinct_grid_ids": 400
+    },
+    {
+      "horizon": 72,
+      "region": "Clock Tower",
+      "candidate_rows": 12621,
+      "accepted_rows": 8630,
+      "independent_target_times": 27,
+      "distinct_grid_ids": 400
+    },
+    {
+      "horizon": 72,
+      "region": "FRI",
+      "candidate_rows": 12858,
+      "accepted_rows": 8735,
+      "independent_target_times": 29,
+      "distinct_grid_ids": 400
+    },
+    {
+      "horizon": 72,
+      "region": "ISBT",
+      "candidate_rows": 13955,
+      "accepted_rows": 10230,
+      "independent_target_times": 27,
+      "distinct_grid_ids": 400
+    },
+    {
+      "horizon": 72,
+      "region": "Rajpur",
+      "candidate_rows": 3279,
+      "accepted_rows": 1414,
+      "independent_target_times": 15,
+      "distinct_grid_ids": 400
+    },
+    {
+      "horizon": 72,
+      "region": "Rispana",
+      "candidate_rows": 12949,
+      "accepted_rows": 8821,
+      "independent_target_times": 27,
+      "distinct_grid_ids": 400
+    }
+  ],
+  "accepted_predictor_missing_counts": {
+    "previous_LST_Celsius": 0,
+    "LST_age_days": 0,
+    "NDVI": 0,
+    "NDBI": 0,
+    "NDWI": 0,
+    "previous_7day_rainfall": 0,
+    "elevation_m": 0,
+    "forecast_air_temperature": 0,
+    "forecast_solar_radiation": 0,
+    "forecast_precipitation": 0,
+    "forecast_cloud_cover": 0
+  },
+  "satellite_quality_detail": "full_satellite_quality_year_month_region.csv",
+  "satellite_missing_detail": "full_satellite_missing_values.csv",
+  "forecast_region_detail": "forecasting_year_month_season_region_horizon.csv",
+  "forecast_rejection_detail": "forecasting_rejection_reasons_year.csv",
+  "forecast_leakage_checks": [
+    {
+      "year": 2024,
+      "candidate_rows": 65165,
+      "sentinel_available_at_after_issue": 0,
+      "previous_LST_available_at_after_issue": 0,
+      "rainfall_data_available_at_after_issue": 0,
+      "weather_forecast_available_at_after_issue": 0,
+      "previous_LST_after_issue": 0,
+      "sentinel_acquisition_after_issue": 0,
+      "forecast_valid_after_target": 0,
+      "target_issue_horizon_mismatch": 0,
+      "invalid_rainfall_window": 0
+    },
+    {
+      "year": 2025,
+      "candidate_rows": 71832,
+      "sentinel_available_at_after_issue": 0,
+      "previous_LST_available_at_after_issue": 0,
+      "rainfall_data_available_at_after_issue": 0,
+      "weather_forecast_available_at_after_issue": 0,
+      "previous_LST_after_issue": 0,
+      "sentinel_acquisition_after_issue": 0,
+      "forecast_valid_after_target": 0,
+      "target_issue_horizon_mismatch": 0,
+      "invalid_rainfall_window": 0
+    },
+    {
+      "year": 2026,
+      "candidate_rows": 74991,
+      "sentinel_available_at_after_issue": 0,
+      "previous_LST_available_at_after_issue": 0,
+      "rainfall_data_available_at_after_issue": 0,
+      "weather_forecast_available_at_after_issue": 0,
+      "previous_LST_after_issue": 0,
+      "sentinel_acquisition_after_issue": 0,
+      "forecast_valid_after_target": 0,
+      "target_issue_horizon_mismatch": 0,
+      "invalid_rainfall_window": 0
+    }
+  ],
+  "batch_status": [
+    {
+      "dataset": "landsat_qa_audit",
+      "status": "verified",
+      "batches": 108
+    },
+    {
+      "dataset": "sentinel2_v4",
+      "status": "verified",
+      "batches": 108
+    }
+  ],
+  "batch_retries": [
+    {
+      "dataset": "landsat_qa_audit",
+      "batches": 108,
+      "retries": 0,
+      "failed": 0
+    },
+    {
+      "dataset": "sentinel2_v4",
+      "batches": 108,
+      "retries": 0,
+      "failed": 0
+    }
+  ],
+  "satellite_batch_processing": {
+    "first_verified_batch_at_utc": "2026-12-10 02:19:45.714965+00:00",
+    "last_verified_batch_at_utc": "2026-12-10 05:42:27.598270+00:00",
+    "elapsed_between_first_and_last_verified_seconds": 12161.883305,
+    "note": "Checkpoint completion span excludes setup and the first task's initial queue time; GEE queue time varies.",
+    "historical_weather_chunk_span": {
+      "first_chunk_written_at_utc": "2026-12-10 02:20:06.144523+00:00",
+      "last_chunk_written_at_utc": "2026-12-10 02:33:10.088876+00:00",
+      "elapsed_between_first_and_last_chunk_seconds": 783.9443538188934
+    }
+  },
+  "dataset_integration_timing": [
+    {
+      "year": 2018,
+      "started_at_utc": "2026-12-10T05:45:00.857953+00:00",
+      "completed_at_utc": "2026-12-10T05:45:28.065987+00:00",
+      "elapsed_seconds": 27.20822020000196
+    },
+    {
+      "year": 2019,
+      "started_at_utc": "2026-12-10T05:45:28.089609+00:00",
+      "completed_at_utc": "2026-12-10T05:46:10.015018+00:00",
+      "elapsed_seconds": 41.92535969999153
+    },
+    {
+      "year": 2020,
+      "started_at_utc": "2026-12-10T05:46:45.931497+00:00",
+      "completed_at_utc": "2026-12-10T05:47:24.600837+00:00",
+      "elapsed_seconds": 38.66913559999375
+    },
+    {
+      "year": 2021,
+      "started_at_utc": "2026-12-10T05:47:24.617166+00:00",
+      "completed_at_utc": "2026-12-10T05:48:19.266958+00:00",
+      "elapsed_seconds": 54.649430499994196
+    },
+    {
+      "year": 2022,
+      "started_at_utc": "2026-12-10T05:48:19.290058+00:00",
+      "completed_at_utc": "2026-12-10T05:49:45.321232+00:00",
+      "elapsed_seconds": 86.03066649999528
+    },
+    {
+      "year": 2023,
+      "started_at_utc": "2026-12-10T05:49:45.346743+00:00",
+      "completed_at_utc": "2026-12-10T05:51:21.307324+00:00",
+      "elapsed_seconds": 95.96045679999224
+    },
+    {
+      "year": 2024,
+      "started_at_utc": "2026-12-10T06:01:21.213000+00:00",
+      "completed_at_utc": "2026-12-10T06:17:44.670144+00:00",
+      "elapsed_seconds": 983.4569275999966
+    },
+    {
+      "year": 2025,
+      "started_at_utc": "2026-12-10T06:17:44.943919+00:00",
+      "completed_at_utc": "2026-12-10T06:33:51.795870+00:00",
+      "elapsed_seconds": 966.8539801000006
+    },
+    {
+      "year": 2026,
+      "started_at_utc": "2026-12-10T06:33:52.131653+00:00",
+      "completed_at_utc": "2026-12-10T06:53:06.348558+00:00",
+      "elapsed_seconds": 1154.2177882999968
+    }
+  ],
+  "dataset_integration_elapsed_seconds": 3448.971965299963,
+  "storage_bytes": {
+    "raw": {
+      "files": 2738,
+      "bytes": 685081786
+    },
+    "processed": {
+      "files": 138,
+      "bytes": 1412547442
+    }
+  }
+}

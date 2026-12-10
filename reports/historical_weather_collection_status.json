@@ -1,0 +1,28 @@
+{
+  "model": "era5",
+  "start": "2018-01-01T00:00:00+00:00",
+  "end_exclusive": "2026-12-05T00:00:00+00:00",
+  "rows": 469440,
+  "regions": 6,
+  "hours_per_region": {
+    "Clement Town": 78240,
+    "Clock Tower": 78240,
+    "FRI": 78240,
+    "ISBT": 78240,
+    "Rajpur": 78240,
+    "Rispana": 78240
+  },
+  "missing_by_variable": {
+    "temperature_2m": 0,
+    "shortwave_radiation": 0,
+    "precipitation": 0,
+    "cloud_cover": 0
+  },
+  "monthly_chunks": 648,
+  "parquet": "data\\processed\\weather\\historical_era5_2018_2026.parquet",
+  "csv": "data\\processed\\weather\\historical_era5_2018_2026.csv",
+  "chunks_created_this_run": 648,
+  "existing_chunks_reused": 0,
+  "pilot_rows_reused": 15264,
+  "open_meteo_request_upper_bound_without_response_cache": 630
+}

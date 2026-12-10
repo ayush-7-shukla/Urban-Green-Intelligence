@@ -1,0 +1,201 @@
+{
+  "dataset_version": "1.0.0",
+  "train_rows": 94829,
+  "validation_rows": 20078,
+  "train_acquisitions": 21,
+  "validation_acquisitions": 7,
+  "effective_feature_name": "effective_13_features",
+  "effective_feature_count": 13,
+  "effective_features": [
+    "NDVI",
+    "NDBI",
+    "NDWI",
+    "elevation_m",
+    "previous_LST_Celsius",
+    "LST_age_days",
+    "satellite_index_age_days",
+    "forecast_air_temperature",
+    "forecast_solar_radiation",
+    "forecast_cloud_cover",
+    "lagged_7day_rainfall_mm",
+    "month",
+    "forecast_horizon_hours"
+  ],
+  "candidate_15_features": [
+    "NDVI",
+    "NDBI",
+    "NDWI",
+    "elevation_m",
+    "previous_LST_Celsius",
+    "LST_age_days",
+    "satellite_index_age_days",
+    "forecast_air_temperature",
+    "forecast_solar_radiation",
+    "forecast_precipitation",
+    "forecast_cloud_cover",
+    "lagged_7day_rainfall_mm",
+    "month",
+    "forecast_horizon_hours",
+    "weather_forecast_lead_hours"
+  ],
+  "original_13_features": [
+    "NDVI",
+    "NDBI",
+    "NDWI",
+    "elevation_m",
+    "previous_LST_Celsius",
+    "LST_age_days",
+    "forecast_air_temperature",
+    "forecast_solar_radiation",
+    "forecast_precipitation",
+    "forecast_cloud_cover",
+    "lagged_7day_rainfall_mm",
+    "forecast_horizon_hours",
+    "weather_forecast_lead_hours"
+  ],
+  "manifest_files_checksum_verified": 44,
+  "constant_candidate_features": [
+    "forecast_precipitation"
+  ],
+  "weather_lead_redundancy": {
+    "mismatch_count_vs_horizon_plus_11": 0,
+    "unique_lead_minus_horizon_values": [
+      11.0
+    ]
+  },
+  "precipitation_audit": {
+    "development_rows": 114907,
+    "training_nonzero_rows": 0,
+    "validation_nonzero_rows": 0,
+    "training_unique_values": [
+      0.0
+    ],
+    "validation_unique_values": [
+      0.0
+    ],
+    "normalized_archive_rows": 66600,
+    "normalized_archive_missing": 555,
+    "normalized_archive_nonzero_rows": 1831,
+    "normalized_archive_max_mm": 14.4,
+    "candidate_archive_join_unmatched": 0,
+    "candidate_archive_value_mismatches": 0,
+    "joined_candidate_nonzero_rows": 0,
+    "direct_cached_response": {
+      "verified": true,
+      "cache_file": "data/raw/weather/cache/c33b37a6e8b41c1a0a3318c6069e7c1588d4e0768f4dc12852cc09ee1d878633.json",
+      "valid_time_utc": "2024-11-03T05:00",
+      "raw_response_value": 0.0,
+      "unit": "mm",
+      "candidate_value": 0.0
+    },
+    "implementation": "src/weather.py requests precipitation directly in FORECAST_VARIABLES and copies the hourly precipitation value without numeric conversion; the cache probe confirms API units are mm.",
+    "interpretation": "Selected clear-sky Landsat target hours have genuine zero ECMWF IFS precipitation in the archived responses. The broader normalized archive includes nonzero values at other valid hours, so the column is not globally zero and no missing values were filled with zero. This supports genuine dry forecast values at selected target hours; the data alone cannot separate the clear-sky sampling effect from the chosen daytime hour."
+  },
+  "boundary_sensitivity": [
+    {
+      "assumed_landsat_generation_buffer_hours": 24,
+      "boundary": "train_to_validation",
+      "clearance_hours_positive_means_pass": 148.7572313888889,
+      "affected_rows_requiring_purge": 0,
+      "affected_target_acquisition_times": 0,
+      "affected_target_times_utc": "",
+      "next_split_earliest_issue_utc": "2026-01-22T05:18:33.033000+00:00"
+    },
+    {
+      "assumed_landsat_generation_buffer_hours": 24,
+      "boundary": "validation_to_test",
+      "clearance_hours_positive_means_pass": 1.396943611111111,
+      "affected_rows_requiring_purge": 0,
+      "affected_target_acquisition_times": 0,
+      "affected_target_times_utc": "",
+      "next_split_earliest_issue_utc": "2026-05-22T05:17:45.997000+00:00"
+    },
+    {
+      "assumed_landsat_generation_buffer_hours": 48,
+      "boundary": "train_to_validation",
+      "clearance_hours_positive_means_pass": 124.75723138888888,
+      "affected_rows_requiring_purge": 0,
+      "affected_target_acquisition_times": 0,
+      "affected_target_times_utc": "",
+      "next_split_earliest_issue_utc": "2026-01-22T05:18:33.033000+00:00"
+    },
+    {
+      "assumed_landsat_generation_buffer_hours": 48,
+      "boundary": "validation_to_test",
+      "clearance_hours_positive_means_pass": -22.603056388888888,
+      "affected_rows_requiring_purge": 6188,
+      "affected_target_acquisition_times": 1,
+      "affected_target_times_utc": "2026-05-17 05:17:34.218000+00:00",
+      "next_split_earliest_issue_utc": "2026-05-22T05:17:45.997000+00:00"
+    },
+    {
+      "assumed_landsat_generation_buffer_hours": 72,
+      "boundary": "train_to_validation",
+      "clearance_hours_positive_means_pass": 100.75723138888888,
+      "affected_rows_requiring_purge": 0,
+      "affected_target_acquisition_times": 0,
+      "affected_target_times_utc": "",
+      "next_split_earliest_issue_utc": "2026-01-22T05:18:33.033000+00:00"
+    },
+    {
+      "assumed_landsat_generation_buffer_hours": 72,
+      "boundary": "validation_to_test",
+      "clearance_hours_positive_means_pass": -46.60305638888889,
+      "affected_rows_requiring_purge": 6188,
+      "affected_target_acquisition_times": 1,
+      "affected_target_times_utc": "2026-05-17 05:17:34.218000+00:00",
+      "next_split_earliest_issue_utc": "2026-05-22T05:17:45.997000+00:00"
+    }
+  ],
+  "satellite_availability_sensitivity": [
+    {
+      "assumed_satellite_generation_buffer_hours": 24,
+      "source": "Sentinel-2 indices",
+      "current_selected_input_unavailable_rows": 0,
+      "affected_target_times": 0,
+      "interpretation": "Counts current selected observation failing the stricter buffer; an older eligible observation could rescue some rows and was not reselected here."
+    },
+    {
+      "assumed_satellite_generation_buffer_hours": 24,
+      "source": "previous Landsat LST",
+      "current_selected_input_unavailable_rows": 0,
+      "affected_target_times": 0,
+      "interpretation": "Counts current selected observation failing the stricter buffer; an older eligible observation could rescue some rows and was not reselected here."
+    },
+    {
+      "assumed_satellite_generation_buffer_hours": 48,
+      "source": "Sentinel-2 indices",
+      "current_selected_input_unavailable_rows": 17380,
+      "affected_target_times": 16,
+      "interpretation": "Counts current selected observation failing the stricter buffer; an older eligible observation could rescue some rows and was not reselected here."
+    },
+    {
+      "assumed_satellite_generation_buffer_hours": 48,
+      "source": "previous Landsat LST",
+      "current_selected_input_unavailable_rows": 3063,
+      "affected_target_times": 3,
+      "interpretation": "Counts current selected observation failing the stricter buffer; an older eligible observation could rescue some rows and was not reselected here."
+    },
+    {
+      "assumed_satellite_generation_buffer_hours": 72,
+      "source": "Sentinel-2 indices",
+      "current_selected_input_unavailable_rows": 36859,
+      "affected_target_times": 18,
+      "interpretation": "Counts current selected observation failing the stricter buffer; an older eligible observation could rescue some rows and was not reselected here."
+    },
+    {
+      "assumed_satellite_generation_buffer_hours": 72,
+      "source": "previous Landsat LST",
+      "current_selected_input_unavailable_rows": 7702,
+      "affected_target_times": 4,
+      "interpretation": "Counts current selected observation failing the stricter buffer; an older eligible observation could rescue some rows and was not reselected here."
+    }
+  ],
+  "feature_target_forbidden_column_checks": {
+    "target_excluded": true,
+    "identifiers_excluded": true,
+    "coordinates_excluded": true
+  },
+  "test_partition_model_evaluated": false,
+  "test_partition_loaded_for_predictions": false
+}

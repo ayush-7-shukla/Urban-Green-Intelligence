@@ -1,0 +1,114 @@
+{
+  "checked_at_utc": "2026-12-09T19:18:51.391723Z",
+  "location": {
+    "name": "Clock Tower",
+    "requested_latitude": 30.324414,
+    "requested_longitude": 78.041826,
+    "model_grid_latitude": 30.333918,
+    "model_grid_longitude": 77.97186,
+    "elevation_m": 676.0
+  },
+  "previous_runs": {
+    "model_selector": "ecmwf_ifs025",
+    "start": "2025-04-01",
+    "end": "2025-04-30",
+    "row_count": 720,
+    "first_time": "2025-04-01T00:00",
+    "last_time": "2025-04-30T23:00",
+    "units": {
+      "time": "iso8601",
+      "temperature_2m_previous_day1": "\u00b0C",
+      "temperature_2m_previous_day2": "\u00b0C",
+      "temperature_2m_previous_day3": "\u00b0C",
+      "shortwave_radiation_previous_day1": "W/m\u00b2",
+      "shortwave_radiation_previous_day2": "W/m\u00b2",
+      "shortwave_radiation_previous_day3": "W/m\u00b2",
+      "precipitation_previous_day1": "mm",
+      "precipitation_previous_day2": "mm",
+      "precipitation_previous_day3": "mm",
+      "cloud_cover_previous_day1": "%",
+      "cloud_cover_previous_day2": "%",
+      "cloud_cover_previous_day3": "%"
+    },
+    "non_null_counts": {
+      "temperature_2m_previous_day1": 720,
+      "temperature_2m_previous_day2": 720,
+      "temperature_2m_previous_day3": 720,
+      "shortwave_radiation_previous_day1": 720,
+      "shortwave_radiation_previous_day2": 720,
+      "shortwave_radiation_previous_day3": 720,
+      "precipitation_previous_day1": 720,
+      "precipitation_previous_day2": 720,
+      "precipitation_previous_day3": 720,
+      "cloud_cover_previous_day1": 720,
+      "cloud_cover_previous_day2": 720,
+      "cloud_cover_previous_day3": 720
+    },
+    "elevation": 676.0,
+    "timezone": "GMT",
+    "lead_semantics": "previous_day1/2/3 are documented fixed 24/48/72-hour offsets from valid time; no exact run ID or publication timestamp is exposed by these fields.",
+    "coverage_pass": true
+  },
+  "previous_runs_explanation": "Open-Meteo defines previous_day1/2/3 as the value predicted 24/48/72 hours before each valid time. These fields do not expose an individual run identifier or exact publication timestamp; they are not used as if they did.",
+  "single_runs": {
+    "endpoint": "https://single-runs-api.open-meteo.com/v1/forecast",
+    "model_selector": "ecmwf_ifs",
+    "samples_from_one_run": [
+      {
+        "nominal_lead_hours_from_run_initialization": 24,
+        "run_initialization_time": "2025-04-01T00:00:00Z",
+        "valid_time": "2025-04-02T00:00:00Z",
+        "available_variables": {
+          "temperature_2m": 13.7,
+          "shortwave_radiation": 0.0,
+          "precipitation": 0.0,
+          "cloud_cover": 0
+        },
+        "all_variables_non_null": true
+      },
+      {
+        "nominal_lead_hours_from_run_initialization": 48,
+        "run_initialization_time": "2025-04-01T00:00:00Z",
+        "valid_time": "2025-04-03T00:00:00Z",
+        "available_variables": {
+          "temperature_2m": 14.1,
+          "shortwave_radiation": 0.0,
+          "precipitation": 0.0,
+          "cloud_cover": 95
+        },
+        "all_variables_non_null": true
+      },
+      {
+        "nominal_lead_hours_from_run_initialization": 72,
+        "run_initialization_time": "2025-04-01T00:00:00Z",
+        "valid_time": "2025-04-04T00:00:00Z",
+        "available_variables": {
+          "temperature_2m": 11.6,
+          "shortwave_radiation": 0.0,
+          "precipitation": 0.0,
+          "cloud_cover": 0
+        },
+        "all_variables_non_null": true
+      }
+    ],
+    "run_availability_assumption": "Use initialization time + 6 hours as a conservative availability bound; Open-Meteo says global forecasts typically take 4\u20136 hours after initialization to distribute. This is an assumption, not an exact per-run publication timestamp."
+  },
+  "historical_archive": {
+    "model_selector": "era5",
+    "units": {
+      "time": "iso8601",
+      "temperature_2m": "\u00b0C",
+      "shortwave_radiation": "W/m\u00b2",
+      "precipitation": "mm",
+      "cloud_cover": "%"
+    },
+    "non_null_counts_2025_04_01_to_02": {
+      "temperature_2m": 48,
+      "shortwave_radiation": 48,
+      "precipitation": 48,
+      "cloud_cover": 48
+    },
+    "historical_data_availability_assumption": "ERA5 is updated daily with a documented 5-day delay; rainfall features use only time steps whose +120 h availability is no later than issue time."
+  },
+  "attribution": "Weather data by Open-Meteo.com (CC BY 4.0)"
+}

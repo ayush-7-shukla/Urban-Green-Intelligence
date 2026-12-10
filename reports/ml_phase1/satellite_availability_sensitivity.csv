@@ -1,0 +1,7 @@
+assumed_satellite_generation_buffer_hours,source,current_selected_input_unavailable_rows,affected_target_times,interpretation
+24,Sentinel-2 indices,0,0,Counts current selected observation failing the stricter buffer; an older eligible observation could rescue some rows and was not reselected here.
+24,previous Landsat LST,0,0,Counts current selected observation failing the stricter buffer; an older eligible observation could rescue some rows and was not reselected here.
+48,Sentinel-2 indices,17380,16,Counts current selected observation failing the stricter buffer; an older eligible observation could rescue some rows and was not reselected here.
+48,previous Landsat LST,3063,3,Counts current selected observation failing the stricter buffer; an older eligible observation could rescue some rows and was not reselected here.
+72,Sentinel-2 indices,36859,18,Counts current selected observation failing the stricter buffer; an older eligible observation could rescue some rows and was not reselected here.
+72,previous Landsat LST,7702,4,Counts current selected observation failing the stricter buffer; an older eligible observation could rescue some rows and was not reselected here.

@@ -1,0 +1,7 @@
+model_name,MAE_Celsius
+historical_climatology,1.675688637889175
+linear_regression,2.53415665534405
+persistence,8.549808101545459
+random_forest,2.9659203342209928
+ridge_regression,2.592086548889786
+xgboost,2.4552355222597884

@@ -1,0 +1,10 @@
+# Spatial validation report
+
+- Status: **PASS — independently validated from the eight existing local authoritative GeoJSON files.**
+- Study regions: 6 Polygon features; grid: 2400 Polygon features, 2400 unique IDs, region counts {'FRI': 400, 'Clock Tower': 400, 'ISBT': 400, 'Rajpur': 400, 'Clement Town': 400, 'Rispana': 400}.
+- Null/empty geometries: 0; open/short rings: 0; self-intersections: 0. WGS84 longitude/latitude bounds: regions [77.98728340619839, 30.256585497244316, 78.0862737064229, 30.379373089454226]; grid [77.98692018822545, 30.256134889805388, 78.08584380035056, 30.379108288863737].
+- Projected in EPSG:32644: full-cell area min/mean/max 9953.684/10000.174/10055.064 m² (sum 24000416.805 m²); source nominal full-grid area 24000000 m².
+- Projected study-region polygon area total 24027078.420 m²; full grid area intersecting assigned regions 23231941.346 m². Boundary cells remain uncut. Polygon-derived inside fractions range 0.3526–1.0000; maximum difference from source `inside_fraction` is 0.001839 (tolerance 0.005).
+- Region `area_km2` source fields are retained; projected local polygon areas differ from those source values by at most 1625.531 m² per region (under 0.1%). The two measures are reported separately.
+- Projected centroid/source easting/northing maximum error: 0.191 m. Grid positive-area overlaps: 0 across 8025 candidates (threshold 0.001 m²); study-region positive-area overlaps: 0.
+- Each region file matches its exact 400-feature subset of `grid_100m.geojson`: {'FRI': {'features': 400, 'grid_ids_match': True, 'geometry_and_properties_match': True}, 'Clock Tower': {'features': 400, 'grid_ids_match': True, 'geometry_and_properties_match': True}, 'ISBT': {'features': 400, 'grid_ids_match': True, 'geometry_and_properties_match': True}, 'Rajpur': {'features': 400, 'grid_ids_match': True, 'geometry_and_properties_match': True}, 'Clement Town': {'features': 400, 'grid_ids_match': True, 'geometry_and_properties_match': True}, 'Rispana': {'features': 400, 'grid_ids_match': True, 'geometry_and_properties_match': True}}.

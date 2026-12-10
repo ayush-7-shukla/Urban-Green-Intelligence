@@ -1,0 +1,63 @@
+{
+  "selection_metric": "acquisition_balanced_MAE_across_OOF_predictions_Celsius",
+  "tie_rule": {
+    "primary_metric": "acquisition_balanced_MAE_across_OOF_predictions_Celsius",
+    "tie_tolerance_Celsius": 0.02,
+    "tie_break": "F13_then_W0_then_lower_model_complexity_then_lower_MAE"
+  },
+  "external_validation_used_for_selection": false,
+  "frozen_before_external_validation": true,
+  "models": {
+    "linear_regression": {
+      "experiment_id": "LINEAR_REGRESSION-4a45606c3d",
+      "feature_configuration": "F13",
+      "weight_configuration": "W1",
+      "hyperparameters": {},
+      "oof_acquisition_balanced_MAE_Celsius": 2.2634926837442717,
+      "selection_stage": "primary"
+    },
+    "ridge_regression": {
+      "experiment_id": "RIDGE_REGRESSION-d43df370e8",
+      "feature_configuration": "F13",
+      "weight_configuration": "W1",
+      "hyperparameters": {
+        "alpha": 1000.0
+      },
+      "oof_acquisition_balanced_MAE_Celsius": 2.1539002714311626,
+      "selection_stage": "primary"
+    },
+    "random_forest": {
+      "experiment_id": "RANDOM_FOREST-0250e64176",
+      "feature_configuration": "F13",
+      "weight_configuration": "W0",
+      "hyperparameters": {
+        "max_depth": 8,
+        "max_features": 0.5,
+        "min_samples_leaf": 50,
+        "min_samples_split": 100,
+        "n_estimators": 100
+      },
+      "oof_acquisition_balanced_MAE_Celsius": 2.515380229402865,
+      "selection_stage": "primary"
+    },
+    "xgboost": {
+      "experiment_id": "XGBOOST-41da632a58",
+      "feature_configuration": "F13",
+      "weight_configuration": "W0",
+      "hyperparameters": {
+        "colsample_bytree": 0.8,
+        "learning_rate": 0.05,
+        "max_depth": 5,
+        "min_child_weight": 1,
+        "n_estimators": 300,
+        "phase1_reference": true,
+        "reg_alpha": 0,
+        "reg_lambda": 1,
+        "subsample": 0.8
+      },
+      "oof_acquisition_balanced_MAE_Celsius": 2.402287630648822,
+      "selection_stage": "primary"
+    }
+  },
+  "fold_count": 3
+}

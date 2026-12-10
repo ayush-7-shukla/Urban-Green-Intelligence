@@ -1,0 +1,18 @@
+{
+  "status": "success",
+  "data": {
+    "record_id": "00000aff8cdb4a0eb88503ae4b373428081ae4b20c615ddf27a9c1206068fd78",
+    "model_id": "ridge_regression",
+    "predicted_LST_Celsius": 27.06503928170796,
+    "stored_archived_prediction_Celsius": 27.065039281708,
+    "difference_from_archived_Celsius": -3.907985046680551e-14,
+    "agreement_within_1e-5_Celsius": true,
+    "mode": "archived_validation_record_replay",
+    "actual_LST_Celsius_returned": false,
+    "test_data_used": false
+  },
+  "metadata": {
+    "feature_count": 13,
+    "artifact_loaded_lazily": true
+  }
+}

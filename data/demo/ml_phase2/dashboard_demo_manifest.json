@@ -1,0 +1,39 @@
+{
+  "dataset_version": "1.0.0",
+  "model_version": "ml_phase2_v1",
+  "forecast_type": "archived validation forecasts only",
+  "test_data_included": false,
+  "prediction_export": "UGI_Dashboard_Validation_Predictions.csv",
+  "prediction_format": "one selected-model row per validation record",
+  "model_comparison": "dashboard_model_comparison.csv",
+  "validation_predictions_parquet": "dashboard_validation_predictions.parquet",
+  "coverage_rows": 20078,
+  "coverage_acquisitions": 7,
+  "selected_experimental_ml_model": "ridge_regression",
+  "geometry": {
+    "local_grid_metadata_path": "data/raw/grid/grid_metadata.parquet",
+    "local_region_geometry_paths": [],
+    "grid_metadata_columns": [
+      "grid_id",
+      "region_id",
+      "region_name",
+      "latitude",
+      "longitude",
+      "easting",
+      "northing",
+      "inside_fraction",
+      "cell_area_m2",
+      "cell_size_m"
+    ],
+    "grid_metadata_contains_polygon_geometry": false,
+    "grid_geometry_asset": "projects/subtle-osprey-517216-v7/assets/Dehradun_Grid_100m",
+    "region_geometry_asset": "projects/subtle-osprey-517216-v7/assets/Dehradun_Study_Regions",
+    "crs_note": "The local metadata parquet has no embedded CRS metadata or geometry column. The earlier spatial audit verified projected easting/northing against EPSG:32644 and geographic latitude/longitude are WGS84. Polygon boundaries are not available as local vector files; the existing GEE assets remain authoritative. No geometry export was started."
+  },
+  "limitations": [
+    "Forecasts are archived validation examples, not live future predictions",
+    "Coverage varies by target acquisition and does not guarantee all 2,400 cells",
+    "Local grid metadata has points and projected coordinates but no polygons",
+    "The held-out test partition was not used"
+  ]
+}

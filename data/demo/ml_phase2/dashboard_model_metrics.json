@@ -1,0 +1,262 @@
+{
+  "validation_rows": 20078,
+  "validation_acquisitions": 7,
+  "models": [
+    {
+      "model_name": "historical_climatology",
+      "records": 20078,
+      "acquisitions": 7,
+      "MAE_Celsius": 1.675688637889175,
+      "RMSE_Celsius": 1.913285688428852,
+      "R2": 0.9076265758373366,
+      "bias_pred_minus_actual_Celsius": -0.6115647849142309,
+      "median_absolute_error_Celsius": 1.6526739397633108,
+      "p90_absolute_error_Celsius": 2.8692667757818775,
+      "max_absolute_error_Celsius": 8.902098958480579,
+      "within_1C_pct": 25.87907162067935,
+      "within_2C_pct": 63.59199123418667,
+      "within_3C_pct": 92.58890327721885,
+      "acquisition_balanced_MAE_Celsius": 1.5436163753597694,
+      "acquisition_balanced_RMSE_Celsius": 1.6657140777054866,
+      "common_cohort_MAE_Celsius": 1.675688637889175,
+      "persistence_skill": 0.8040086259262031,
+      "climatology_skill": 0.0,
+      "absolute_MAE_improvement_vs_persistence_Celsius": 6.8741194636562835,
+      "absolute_MAE_improvement_vs_climatology_Celsius": 0.0
+    },
+    {
+      "model_name": "linear_regression",
+      "records": 20078,
+      "acquisitions": 7,
+      "MAE_Celsius": 2.53415665534405,
+      "RMSE_Celsius": 2.879117318423334,
+      "R2": 0.7908267614210132,
+      "bias_pred_minus_actual_Celsius": -2.404430430268805,
+      "median_absolute_error_Celsius": 2.3846294990301935,
+      "p90_absolute_error_Celsius": 4.448818961075528,
+      "max_absolute_error_Celsius": 8.874273646614476,
+      "within_1C_pct": 13.512302022113756,
+      "within_2C_pct": 37.57346349237972,
+      "within_3C_pct": 65.83823089949198,
+      "acquisition_balanced_MAE_Celsius": 2.0986696837751215,
+      "acquisition_balanced_RMSE_Celsius": 2.354294312811386,
+      "common_cohort_MAE_Celsius": 2.53415665534405,
+      "persistence_skill": 0.7036007562689065,
+      "climatology_skill": -0.5123075958408756,
+      "absolute_MAE_improvement_vs_persistence_Celsius": 6.015651446201408,
+      "absolute_MAE_improvement_vs_climatology_Celsius": -0.8584680174548749
+    },
+    {
+      "model_name": "persistence",
+      "records": 20078,
+      "acquisitions": 7,
+      "MAE_Celsius": 8.549808101545459,
+      "RMSE_Celsius": 9.592357533240959,
+      "R2": -1.3218711333625528,
+      "bias_pred_minus_actual_Celsius": -8.547626016381797,
+      "median_absolute_error_Celsius": 10.197124869650395,
+      "p90_absolute_error_Celsius": 13.081925857402002,
+      "max_absolute_error_Celsius": 16.815468879412663,
+      "within_1C_pct": 1.8079489989042734,
+      "within_2C_pct": 7.560513995417869,
+      "within_3C_pct": 19.98705050303815,
+      "acquisition_balanced_MAE_Celsius": 7.257950820023784,
+      "acquisition_balanced_RMSE_Celsius": 7.3310301829020705,
+      "common_cohort_MAE_Celsius": 8.549808101545459,
+      "persistence_skill": 0.0,
+      "climatology_skill": -4.102265366145495,
+      "absolute_MAE_improvement_vs_persistence_Celsius": 0.0,
+      "absolute_MAE_improvement_vs_climatology_Celsius": -6.8741194636562835
+    },
+    {
+      "model_name": "random_forest",
+      "records": 20078,
+      "acquisitions": 7,
+      "MAE_Celsius": 2.9659203342209928,
+      "RMSE_Celsius": 3.677606083051818,
+      "R2": 0.6587145173685338,
+      "bias_pred_minus_actual_Celsius": -2.310036372706883,
+      "median_absolute_error_Celsius": 2.4139962359133023,
+      "p90_absolute_error_Celsius": 6.301994888133866,
+      "max_absolute_error_Celsius": 10.47732115319507,
+      "within_1C_pct": 20.739117441976294,
+      "within_2C_pct": 42.44446658033669,
+      "within_3C_pct": 58.24783344954677,
+      "acquisition_balanced_MAE_Celsius": 2.3542730257369215,
+      "acquisition_balanced_RMSE_Celsius": 2.6623296400078105,
+      "common_cohort_MAE_Celsius": 2.9659203342209928,
+      "persistence_skill": 0.6531009469458298,
+      "climatology_skill": -0.7699710239469617,
+      "absolute_MAE_improvement_vs_persistence_Celsius": 5.583887767324466,
+      "absolute_MAE_improvement_vs_climatology_Celsius": -1.2902316963318177
+    },
+    {
+      "model_name": "ridge_regression",
+      "records": 20078,
+      "acquisitions": 7,
+      "MAE_Celsius": 2.592086548889786,
+      "RMSE_Celsius": 2.93472262809857,
+      "R2": 0.782669080166811,
+      "bias_pred_minus_actual_Celsius": -2.4598766953099505,
+      "median_absolute_error_Celsius": 2.451909076136616,
+      "p90_absolute_error_Celsius": 4.537868367760216,
+      "max_absolute_error_Celsius": 8.89856680858977,
+      "within_1C_pct": 12.859846598266762,
+      "within_2C_pct": 35.083175615101105,
+      "within_3C_pct": 64.62297041538002,
+      "acquisition_balanced_MAE_Celsius": 2.138664681299277,
+      "acquisition_balanced_RMSE_Celsius": 2.3915159690337013,
+      "common_cohort_MAE_Celsius": 2.592086548889786,
+      "persistence_skill": 0.6968251780503423,
+      "climatology_skill": -0.5468783939210662,
+      "absolute_MAE_improvement_vs_persistence_Celsius": 5.957721552655673,
+      "absolute_MAE_improvement_vs_climatology_Celsius": -0.9163979110006111
+    },
+    {
+      "model_name": "xgboost",
+      "records": 20078,
+      "acquisitions": 7,
+      "MAE_Celsius": 2.4552355222597884,
+      "RMSE_Celsius": 3.100322514833532,
+      "R2": 0.7574500747358919,
+      "bias_pred_minus_actual_Celsius": -1.9328448790086223,
+      "median_absolute_error_Celsius": 2.0957548092606384,
+      "p90_absolute_error_Celsius": 5.32979495788942,
+      "max_absolute_error_Celsius": 8.63565023419153,
+      "within_1C_pct": 31.885645980675363,
+      "within_2C_pct": 48.540691303914734,
+      "within_3C_pct": 62.605837234784346,
+      "acquisition_balanced_MAE_Celsius": 2.3723540309858184,
+      "acquisition_balanced_RMSE_Celsius": 2.5718178612560147,
+      "common_cohort_MAE_Celsius": 2.4552355222597884,
+      "persistence_skill": 0.7128315053274726,
+      "climatology_skill": -0.4652098646157736,
+      "absolute_MAE_improvement_vs_persistence_Celsius": 6.09457257928567,
+      "absolute_MAE_improvement_vs_climatology_Celsius": -0.7795468843706133
+    }
+  ],
+  "selected_experimental_ml_model": "ridge_regression",
+  "coverage_by_acquisition": [
+    {
+      "target_acquisition_time": "2026-01-25T05:18:33.033000+00:00",
+      "available_grid_cells": 69,
+      "prediction_rows": 207,
+      "predicted_grid_cells": 69,
+      "regions": [
+        "Clement Town"
+      ],
+      "forecast_horizons": [
+        24,
+        48,
+        72
+      ]
+    },
+    {
+      "target_acquisition_time": "2026-02-26T05:18:27.071000+00:00",
+      "available_grid_cells": 140,
+      "prediction_rows": 420,
+      "predicted_grid_cells": 140,
+      "regions": [
+        "Clock Tower",
+        "FRI",
+        "Rispana"
+      ],
+      "forecast_horizons": [
+        24,
+        48,
+        72
+      ]
+    },
+    {
+      "target_acquisition_time": "2026-03-06T05:18:33.697000+00:00",
+      "available_grid_cells": 1225,
+      "prediction_rows": 3675,
+      "predicted_grid_cells": 1225,
+      "regions": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rispana"
+      ],
+      "forecast_horizons": [
+        24,
+        48,
+        72
+      ]
+    },
+    {
+      "target_acquisition_time": "2026-03-22T05:18:22.777000+00:00",
+      "available_grid_cells": 36,
+      "prediction_rows": 108,
+      "predicted_grid_cells": 36,
+      "regions": [
+        "Clock Tower",
+        "FRI",
+        "Rispana"
+      ],
+      "forecast_horizons": [
+        24,
+        48,
+        72
+      ]
+    },
+    {
+      "target_acquisition_time": "2026-04-15T05:18:01.268000+00:00",
+      "available_grid_cells": 1469,
+      "prediction_rows": 4407,
+      "predicted_grid_cells": 1469,
+      "regions": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rispana"
+      ],
+      "forecast_horizons": [
+        24,
+        48,
+        72
+      ]
+    },
+    {
+      "target_acquisition_time": "2026-04-23T05:18:12.588000+00:00",
+      "available_grid_cells": 1691,
+      "prediction_rows": 5073,
+      "predicted_grid_cells": 1691,
+      "regions": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rajpur",
+        "Rispana"
+      ],
+      "forecast_horizons": [
+        24,
+        48,
+        72
+      ]
+    },
+    {
+      "target_acquisition_time": "2026-05-17T05:17:34.218000+00:00",
+      "available_grid_cells": 2063,
+      "prediction_rows": 6188,
+      "predicted_grid_cells": 2063,
+      "regions": [
+        "Clement Town",
+        "Clock Tower",
+        "FRI",
+        "ISBT",
+        "Rajpur",
+        "Rispana"
+      ],
+      "forecast_horizons": [
+        24,
+        48,
+        72
+      ]
+    }
+  ],
+  "test_set_used": false
+}

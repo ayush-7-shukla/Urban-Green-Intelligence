@@ -1,0 +1,90 @@
+{
+  "project_name": "Urban Green Intelligence",
+  "app_data_version": "1.0.0",
+  "study_region_count": 6,
+  "unique_grid_cell_count": 2400,
+  "nominal_grid_resolution_m": 100,
+  "nominal_cell_area_m2": 10000,
+  "nominal_total_grid_area_km2": 24.0,
+  "authoritative_study_region_area_km2": 24.024245150304196,
+  "area_distinction": "24 km2 is nominal 100m grid area; source GEE polygons sum to 24.024 km2. `inside_fraction` records boundary-cell share.",
+  "historical_LST_start_utc": "2018-01-03 05:18:35.645000+00:00",
+  "historical_LST_end_utc": "2026-05-17 05:17:34.218000+00:00",
+  "historical_vegetation_start_utc": "2018-01-15 00:00:00+00:00",
+  "historical_vegetation_end_utc": "2026-05-23 00:00:00+00:00",
+  "forecasting_record_count": 147706,
+  "train_records": 94829,
+  "validation_records": 20078,
+  "locked_test_record_count_from_manifest_metadata_only": 32799,
+  "training_acquisitions": 21,
+  "validation_acquisitions": 7,
+  "forecasting_method_count": 6,
+  "trained_ML_model_count": 4,
+  "forecast_horizons_hours": [
+    24,
+    48,
+    72
+  ],
+  "phase2_completed_configurations": 63,
+  "phase2_temporal_folds": 3,
+  "existing_project_test_suite": {
+    "passed": 51,
+    "failed": 0,
+    "skipped": 0,
+    "scope": "Phase 2 suite before Application Phase 1A tests were added"
+  },
+  "application_phase1a_test_suite": {
+    "status": "passed",
+    "command": ".venv/Scripts/python.exe -m pytest tests -q",
+    "passed": 82,
+    "failed": 0,
+    "skipped": 0,
+    "runtime_seconds": 23.13,
+    "exit_code": 0,
+    "earth_engine_accessed": false,
+    "local_geometry_integration": "PASS",
+    "scope": "Full project suite; Phase 1A includes fixture regressions and a test against the existing authoritative GeoJSON files. No Earth Engine requests were made.",
+    "summary_line": "82 passed in 23.13s"
+  },
+  "phase1_to_phase2_MAE_improvement_pct": {
+    "linear_regression": 4.781130478555784,
+    "random_forest": 20.382783908082676,
+    "xgboost": -1.808743828540428e-14
+  },
+  "best_overall_validation_benchmark": {
+    "model": "historical_climatology",
+    "validation_MAE_Celsius": 1.675688637889175,
+    "cohort": "20,078 validation rows / seven acquisitions"
+  },
+  "recommended_experimental_ML_model": {
+    "model": "ridge_regression",
+    "validation_MAE_Celsius": 2.592086548889786,
+    "selection": "internal acquisition-balanced rolling-origin MAE"
+  },
+  "lowest_row_level_ML_validation_MAE": {
+    "model": "xgboost",
+    "MAE_Celsius": 2.4552355222597884
+  },
+  "test_status": "locked; test targets not parsed and no predictions/metrics created",
+  "geometry_status": "pending authenticated local geometry export",
+  "application_data": {
+    "archived_validation_prediction_rows": 120468,
+    "accepted_vegetation_observations": 891926,
+    "historical_cutoff_exclusive_utc": "2026-05-25T00:00:00+00:00"
+  },
+  "data_manifest_version": "1.0.0",
+  "limitations": [
+    "21 training and seven validation acquisitions",
+    "neighboring cells correlated; horizons share targets",
+    "limited summer/monsoon coverage",
+    "coarse weather forecasts",
+    "stale prior satellite inputs possible",
+    "source availability estimates",
+    "unequal acquisition coverage",
+    "final test evaluation pending",
+    "climatology beats ML on validation",
+    "no validated health-risk prediction",
+    "no causal cooling conclusion",
+    "not live forecasting"
+  ]
+}

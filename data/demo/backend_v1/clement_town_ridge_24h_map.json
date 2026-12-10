@@ -1,0 +1,3227 @@
+{
+  "status": "success",
+  "data": {
+    "application_mode": "Archived validation forecast demonstration",
+    "region": "Clement Town",
+    "model_id": "ridge_regression",
+    "model_display_name": "Ridge Regression",
+    "forecast_horizon_hours": 24,
+    "forecast_issue_time_utc": "2026-05-16T05:17:34.218000+00:00",
+    "target_acquisition_time_utc": "2026-05-17T05:17:34.218000+00:00",
+    "coverage": {
+      "expected_grid_cells": 400,
+      "available_grid_cells": 400,
+      "missing_grid_cells": 0,
+      "coverage_pct": 100.0
+    },
+    "missing_grid_ids": [],
+    "prediction_error_convention": "predicted_LST_Celsius - actual_LST_Celsius; actual is retrospective",
+    "cells": [
+      {
+        "grid_id": "G100_2105_33510",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 36.7784792941494,
+        "actual_LST_Celsius_retrospective": 34.061475236213,
+        "prediction_error_predicted_minus_actual_Celsius": 2.71700405793639,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2105_33511",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 36.8461992773083,
+        "actual_LST_Celsius_retrospective": 34.5114917627983,
+        "prediction_error_predicted_minus_actual_Celsius": 2.33470751450998,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2105_33512",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 37.2061434559241,
+        "actual_LST_Celsius_retrospective": 35.3604703595267,
+        "prediction_error_predicted_minus_actual_Celsius": 1.84567309639748,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2105_33513",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 36.8708509008936,
+        "actual_LST_Celsius_retrospective": 34.7724091197633,
+        "prediction_error_predicted_minus_actual_Celsius": 2.09844178113029,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2105_33514",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 36.7210988136617,
+        "actual_LST_Celsius_retrospective": 34.338545635141,
+        "prediction_error_predicted_minus_actual_Celsius": 2.38255317852068,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2105_33515",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 36.7728750074494,
+        "actual_LST_Celsius_retrospective": 34.394513875503,
+        "prediction_error_predicted_minus_actual_Celsius": 2.37836113194643,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2105_33516",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 36.772758360998,
+        "actual_LST_Celsius_retrospective": 34.3941712407101,
+        "prediction_error_predicted_minus_actual_Celsius": 2.3785871202879,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2105_33517",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 36.7457684665521,
+        "actual_LST_Celsius_retrospective": 34.5249105188287,
+        "prediction_error_predicted_minus_actual_Celsius": 2.22085794772341,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2105_33518",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 36.8529526068388,
+        "actual_LST_Celsius_retrospective": 34.8166351815385,
+        "prediction_error_predicted_minus_actual_Celsius": 2.03631742530035,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2105_33519",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 37.0960801682237,
+        "actual_LST_Celsius_retrospective": 35.2498159772781,
+        "prediction_error_predicted_minus_actual_Celsius": 1.84626419094554,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2105_33520",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 37.66991176758,
+        "actual_LST_Celsius_retrospective": 36.2882381208243,
+        "prediction_error_predicted_minus_actual_Celsius": 1.3816736467557,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2105_33521",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 39.3726818530855,
+        "actual_LST_Celsius_retrospective": 38.5902184893491,
+        "prediction_error_predicted_minus_actual_Celsius": 0.782463363736369,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2105_33522",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.5920543445895,
+        "actual_LST_Celsius_retrospective": 40.8591758305326,
+        "prediction_error_predicted_minus_actual_Celsius": -0.267121485943058,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2105_33523",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.268508199967,
+        "actual_LST_Celsius_retrospective": 42.0644694900217,
+        "prediction_error_predicted_minus_actual_Celsius": -0.795961290054656,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2105_33524",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.5587556868414,
+        "actual_LST_Celsius_retrospective": 43.4240792152663,
+        "prediction_error_predicted_minus_actual_Celsius": -1.86532352842488,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2105_33525",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.3516677705732,
+        "actual_LST_Celsius_retrospective": 44.022271975503,
+        "prediction_error_predicted_minus_actual_Celsius": -2.67060420492981,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2105_33526",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.7755405318561,
+        "actual_LST_Celsius_retrospective": 42.846338475705,
+        "prediction_error_predicted_minus_actual_Celsius": -2.07079794384892,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2105_33527",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.0499638239919,
+        "actual_LST_Celsius_retrospective": 41.7469616142012,
+        "prediction_error_predicted_minus_actual_Celsius": -0.696997790209309,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2105_33528",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.7035965558334,
+        "actual_LST_Celsius_retrospective": 41.6486777756213,
+        "prediction_error_predicted_minus_actual_Celsius": -0.945081219787873,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2105_33529",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.3310313355852,
+        "actual_LST_Celsius_retrospective": 42.6799231635575,
+        "prediction_error_predicted_minus_actual_Celsius": -1.3488918279723,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2106_33510",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 36.7620296948181,
+        "actual_LST_Celsius_retrospective": 34.6829927197761,
+        "prediction_error_predicted_minus_actual_Celsius": 2.07903697504204,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2106_33511",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 37.0580534570827,
+        "actual_LST_Celsius_retrospective": 35.392354424048,
+        "prediction_error_predicted_minus_actual_Celsius": 1.66569903303474,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2106_33512",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 39.3084488413444,
+        "actual_LST_Celsius_retrospective": 37.3610460722743,
+        "prediction_error_predicted_minus_actual_Celsius": 1.94740276907008,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2106_33513",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 37.824386361158,
+        "actual_LST_Celsius_retrospective": 36.822633773485,
+        "prediction_error_predicted_minus_actual_Celsius": 1.001752587673,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2106_33514",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 37.0155563462747,
+        "actual_LST_Celsius_retrospective": 35.2095748109375,
+        "prediction_error_predicted_minus_actual_Celsius": 1.80598153533717,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2106_33515",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 36.8843955171525,
+        "actual_LST_Celsius_retrospective": 34.697058266739,
+        "prediction_error_predicted_minus_actual_Celsius": 2.18733725041351,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2106_33516",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 36.6207427039264,
+        "actual_LST_Celsius_retrospective": 34.4469161298741,
+        "prediction_error_predicted_minus_actual_Celsius": 2.17382657405238,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2106_33517",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 36.6151771582708,
+        "actual_LST_Celsius_retrospective": 34.4271947525872,
+        "prediction_error_predicted_minus_actual_Celsius": 2.18798240568358,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2106_33518",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 36.7732839037809,
+        "actual_LST_Celsius_retrospective": 34.5257889146886,
+        "prediction_error_predicted_minus_actual_Celsius": 2.24749498909222,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2106_33519",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 36.8107605524745,
+        "actual_LST_Celsius_retrospective": 34.7257227535689,
+        "prediction_error_predicted_minus_actual_Celsius": 2.08503779890555,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2106_33520",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 37.3177868393812,
+        "actual_LST_Celsius_retrospective": 35.5721929501817,
+        "prediction_error_predicted_minus_actual_Celsius": 1.74559388919948,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2106_33521",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 38.0243211022251,
+        "actual_LST_Celsius_retrospective": 37.1361838887894,
+        "prediction_error_predicted_minus_actual_Celsius": 0.888137213435691,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2106_33522",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.449472152295,
+        "actual_LST_Celsius_retrospective": 40.4455292703919,
+        "prediction_error_predicted_minus_actual_Celsius": 0.00394288190311443,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2106_33523",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.6563164321094,
+        "actual_LST_Celsius_retrospective": 42.7262330114898,
+        "prediction_error_predicted_minus_actual_Celsius": -1.06991657938046,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2106_33524",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.7153833340283,
+        "actual_LST_Celsius_retrospective": 43.5812074237719,
+        "prediction_error_predicted_minus_actual_Celsius": -1.86582408974363,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2106_33525",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.8297876229545,
+        "actual_LST_Celsius_retrospective": 43.6630640993842,
+        "prediction_error_predicted_minus_actual_Celsius": -1.83327647642972,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2106_33526",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.5218309648411,
+        "actual_LST_Celsius_retrospective": 43.3377108278271,
+        "prediction_error_predicted_minus_actual_Celsius": -1.81587986298594,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2106_33527",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.0459416925787,
+        "actual_LST_Celsius_retrospective": 42.4883989782925,
+        "prediction_error_predicted_minus_actual_Celsius": -1.44245728571386,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2106_33528",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.8910100292451,
+        "actual_LST_Celsius_retrospective": 42.3564021737439,
+        "prediction_error_predicted_minus_actual_Celsius": -1.46539214449883,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2106_33529",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.4686482819821,
+        "actual_LST_Celsius_retrospective": 43.0920828687718,
+        "prediction_error_predicted_minus_actual_Celsius": -1.62343458678972,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2107_33510",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 37.251977969903,
+        "actual_LST_Celsius_retrospective": 35.6861476647256,
+        "prediction_error_predicted_minus_actual_Celsius": 1.56583030517735,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2107_33511",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 38.4080717338961,
+        "actual_LST_Celsius_retrospective": 37.4420734155556,
+        "prediction_error_predicted_minus_actual_Celsius": 0.965998318340532,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2107_33512",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.5431621296778,
+        "actual_LST_Celsius_retrospective": 39.8427980831737,
+        "prediction_error_predicted_minus_actual_Celsius": 0.700364046504085,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2107_33513",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 39.5736115275668,
+        "actual_LST_Celsius_retrospective": 39.6687203913946,
+        "prediction_error_predicted_minus_actual_Celsius": -0.0951088638278534,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2107_33514",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 38.0315437812665,
+        "actual_LST_Celsius_retrospective": 37.1442725277778,
+        "prediction_error_predicted_minus_actual_Celsius": 0.887271253488684,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2107_33515",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 37.0991298866176,
+        "actual_LST_Celsius_retrospective": 35.4834785522405,
+        "prediction_error_predicted_minus_actual_Celsius": 1.61565133437711,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2107_33516",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 36.786494023877,
+        "actual_LST_Celsius_retrospective": 34.7449222048305,
+        "prediction_error_predicted_minus_actual_Celsius": 2.04157181904654,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2107_33517",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 36.6210261533018,
+        "actual_LST_Celsius_retrospective": 34.6136953755556,
+        "prediction_error_predicted_minus_actual_Celsius": 2.00733077774621,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2107_33518",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 36.7436861828872,
+        "actual_LST_Celsius_retrospective": 34.6199380802866,
+        "prediction_error_predicted_minus_actual_Celsius": 2.12374810260058,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2107_33519",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 36.8396630577206,
+        "actual_LST_Celsius_retrospective": 34.7239517381895,
+        "prediction_error_predicted_minus_actual_Celsius": 2.11571131953117,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2107_33520",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 37.3525274296982,
+        "actual_LST_Celsius_retrospective": 35.3727328677778,
+        "prediction_error_predicted_minus_actual_Celsius": 1.97979456192039,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2107_33521",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 38.0713223591214,
+        "actual_LST_Celsius_retrospective": 37.3395960232926,
+        "prediction_error_predicted_minus_actual_Celsius": 0.731726335828803,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2107_33522",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.6560804519964,
+        "actual_LST_Celsius_retrospective": 41.2152424276896,
+        "prediction_error_predicted_minus_actual_Celsius": -0.559161975693208,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2107_33523",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.5485822242296,
+        "actual_LST_Celsius_retrospective": 43.63516201,
+        "prediction_error_predicted_minus_actual_Celsius": -2.08657978577043,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2107_33524",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.1161125381655,
+        "actual_LST_Celsius_retrospective": 44.1655205478155,
+        "prediction_error_predicted_minus_actual_Celsius": -2.04940800965002,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2107_33525",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.0630402661392,
+        "actual_LST_Celsius_retrospective": 43.4662863640825,
+        "prediction_error_predicted_minus_actual_Celsius": -1.40324609794328,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2107_33526",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.8429753046654,
+        "actual_LST_Celsius_retrospective": 43.1837078433334,
+        "prediction_error_predicted_minus_actual_Celsius": -1.34073253866801,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2107_33527",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.6117863453761,
+        "actual_LST_Celsius_retrospective": 43.3724694208599,
+        "prediction_error_predicted_minus_actual_Celsius": -1.76068307548375,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2107_33528",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.2014977509649,
+        "actual_LST_Celsius_retrospective": 43.3598677868298,
+        "prediction_error_predicted_minus_actual_Celsius": -2.15837003586488,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2107_33529",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.6184166449529,
+        "actual_LST_Celsius_retrospective": 43.1619387544445,
+        "prediction_error_predicted_minus_actual_Celsius": -1.54352210949156,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2108_33510",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 38.9201408152802,
+        "actual_LST_Celsius_retrospective": 38.3128280316516,
+        "prediction_error_predicted_minus_actual_Celsius": 0.607312783628629,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2108_33511",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.5593637688503,
+        "actual_LST_Celsius_retrospective": 40.5674901915485,
+        "prediction_error_predicted_minus_actual_Celsius": -0.00812642269816166,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2108_33512",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.3294316665526,
+        "actual_LST_Celsius_retrospective": 42.2447753259234,
+        "prediction_error_predicted_minus_actual_Celsius": -0.915343659370784,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2108_33513",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.7110602478688,
+        "actual_LST_Celsius_retrospective": 42.1476261463206,
+        "prediction_error_predicted_minus_actual_Celsius": -0.436565898451775,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2108_33514",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 39.7790245766611,
+        "actual_LST_Celsius_retrospective": 39.6625533204776,
+        "prediction_error_predicted_minus_actual_Celsius": 0.116471256183551,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2108_33515",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 37.8904928023274,
+        "actual_LST_Celsius_retrospective": 37.474974862885,
+        "prediction_error_predicted_minus_actual_Celsius": 0.415517939442395,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2108_33516",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 37.181049492189,
+        "actual_LST_Celsius_retrospective": 35.8998476344321,
+        "prediction_error_predicted_minus_actual_Celsius": 1.28120185775697,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2108_33517",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 36.8197081617994,
+        "actual_LST_Celsius_retrospective": 35.0632821791968,
+        "prediction_error_predicted_minus_actual_Celsius": 1.75642598260253,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2108_33518",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 36.9237261362095,
+        "actual_LST_Celsius_retrospective": 35.006058032439,
+        "prediction_error_predicted_minus_actual_Celsius": 1.91766810377042,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2108_33519",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 36.9106207134844,
+        "actual_LST_Celsius_retrospective": 35.1185490007666,
+        "prediction_error_predicted_minus_actual_Celsius": 1.7920717127178,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2108_33520",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 37.2556961616411,
+        "actual_LST_Celsius_retrospective": 35.5579045459045,
+        "prediction_error_predicted_minus_actual_Celsius": 1.69779161573662,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2108_33521",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 38.3342668184879,
+        "actual_LST_Celsius_retrospective": 38.3048462999303,
+        "prediction_error_predicted_minus_actual_Celsius": 0.0294205185575791,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2108_33522",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.2687360898935,
+        "actual_LST_Celsius_retrospective": 41.9745885860836,
+        "prediction_error_predicted_minus_actual_Celsius": -0.705852496190154,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2108_33523",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.7506169519248,
+        "actual_LST_Celsius_retrospective": 43.8672706899928,
+        "prediction_error_predicted_minus_actual_Celsius": -2.116653738068,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2108_33524",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 43.2329295079741,
+        "actual_LST_Celsius_retrospective": 44.6064318304948,
+        "prediction_error_predicted_minus_actual_Celsius": -1.37350232252069,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2108_33525",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.9369725158478,
+        "actual_LST_Celsius_retrospective": 44.0133755868014,
+        "prediction_error_predicted_minus_actual_Celsius": -2.07640307095364,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2108_33526",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.9414110371892,
+        "actual_LST_Celsius_retrospective": 43.402295071288,
+        "prediction_error_predicted_minus_actual_Celsius": -1.46088403409881,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2108_33527",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.4760020124114,
+        "actual_LST_Celsius_retrospective": 43.7884198509965,
+        "prediction_error_predicted_minus_actual_Celsius": -1.3124178385851,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2108_33528",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.1417357295434,
+        "actual_LST_Celsius_retrospective": 43.8987182845436,
+        "prediction_error_predicted_minus_actual_Celsius": -1.75698255500019,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2108_33529",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.4890129729789,
+        "actual_LST_Celsius_retrospective": 43.8827173208973,
+        "prediction_error_predicted_minus_actual_Celsius": -1.39370434791836,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2109_33510",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.0295430616611,
+        "actual_LST_Celsius_retrospective": 41.8066619738881,
+        "prediction_error_predicted_minus_actual_Celsius": -0.777118912227003,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2109_33511",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.5577449509279,
+        "actual_LST_Celsius_retrospective": 42.8813806233333,
+        "prediction_error_predicted_minus_actual_Celsius": -1.32363567240542,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2109_33512",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.8583176286578,
+        "actual_LST_Celsius_retrospective": 43.0238404079021,
+        "prediction_error_predicted_minus_actual_Celsius": -1.1655227792443,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2109_33513",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.6415746601356,
+        "actual_LST_Celsius_retrospective": 43.2930130682378,
+        "prediction_error_predicted_minus_actual_Celsius": -1.65143840810221,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2109_33514",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.2089630165035,
+        "actual_LST_Celsius_retrospective": 42.2010320577778,
+        "prediction_error_predicted_minus_actual_Celsius": -0.992069041274327,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2109_33515",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.5594578007833,
+        "actual_LST_Celsius_retrospective": 40.7628249583497,
+        "prediction_error_predicted_minus_actual_Celsius": -0.203367157566412,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2109_33516",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 38.8696108799645,
+        "actual_LST_Celsius_retrospective": 38.8157331337832,
+        "prediction_error_predicted_minus_actual_Celsius": 0.0538777461812288,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2109_33517",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 37.3700883147011,
+        "actual_LST_Celsius_retrospective": 36.5225093711111,
+        "prediction_error_predicted_minus_actual_Celsius": 0.847578943589923,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2109_33518",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 37.1684078040916,
+        "actual_LST_Celsius_retrospective": 35.5716449375315,
+        "prediction_error_predicted_minus_actual_Celsius": 1.59676286656016,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2109_33519",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 37.523289620943,
+        "actual_LST_Celsius_retrospective": 35.7482167434406,
+        "prediction_error_predicted_minus_actual_Celsius": 1.77507287750248,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2109_33520",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 37.5950654446585,
+        "actual_LST_Celsius_retrospective": 36.6140524855556,
+        "prediction_error_predicted_minus_actual_Celsius": 0.981012959102912,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2109_33521",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 39.9527648748514,
+        "actual_LST_Celsius_retrospective": 39.7696463455245,
+        "prediction_error_predicted_minus_actual_Celsius": 0.183118529326883,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2109_33522",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.4619328197064,
+        "actual_LST_Celsius_retrospective": 42.2010285800629,
+        "prediction_error_predicted_minus_actual_Celsius": -0.739095760356527,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2109_33523",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.7351191038971,
+        "actual_LST_Celsius_retrospective": 43.5328088177778,
+        "prediction_error_predicted_minus_actual_Celsius": -2.7976897138807,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2109_33524",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.7778747465158,
+        "actual_LST_Celsius_retrospective": 44.9362620365944,
+        "prediction_error_predicted_minus_actual_Celsius": -2.15838729007861,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2109_33525",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.3129164287221,
+        "actual_LST_Celsius_retrospective": 44.7433052466993,
+        "prediction_error_predicted_minus_actual_Celsius": -2.43038881797724,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2109_33526",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.2564254101396,
+        "actual_LST_Celsius_retrospective": 44.1646857888889,
+        "prediction_error_predicted_minus_actual_Celsius": -1.90826037874928,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2109_33527",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.8284825581483,
+        "actual_LST_Celsius_retrospective": 43.216853368056,
+        "prediction_error_predicted_minus_actual_Celsius": -1.38837080990769,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2109_33528",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.9865951313763,
+        "actual_LST_Celsius_retrospective": 42.2767317475035,
+        "prediction_error_predicted_minus_actual_Celsius": -1.29013661612718,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2109_33529",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.048654543196,
+        "actual_LST_Celsius_retrospective": 42.3729284288889,
+        "prediction_error_predicted_minus_actual_Celsius": -1.32427388569296,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2110_33510",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.4647680409814,
+        "actual_LST_Celsius_retrospective": 43.3519142354859,
+        "prediction_error_predicted_minus_actual_Celsius": -0.887146194504524,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2110_33511",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.8453047950299,
+        "actual_LST_Celsius_retrospective": 43.8709904454776,
+        "prediction_error_predicted_minus_actual_Celsius": -1.02568565044768,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2110_33512",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.030559743201,
+        "actual_LST_Celsius_retrospective": 43.7137457612539,
+        "prediction_error_predicted_minus_actual_Celsius": -1.68318601805292,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2110_33513",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.0390658377928,
+        "actual_LST_Celsius_retrospective": 44.0170661658307,
+        "prediction_error_predicted_minus_actual_Celsius": -1.97800032803794,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2110_33514",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.8891197098171,
+        "actual_LST_Celsius_retrospective": 43.771587152547,
+        "prediction_error_predicted_minus_actual_Celsius": -1.88246744272998,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2110_33515",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.4300945719962,
+        "actual_LST_Celsius_retrospective": 43.0129861819436,
+        "prediction_error_predicted_minus_actual_Celsius": -1.58289160994737,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2110_33516",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.3186305371774,
+        "actual_LST_Celsius_retrospective": 42.194062639185,
+        "prediction_error_predicted_minus_actual_Celsius": -0.875432102007622,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2110_33517",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 39.1354568023987,
+        "actual_LST_Celsius_retrospective": 40.2067493433936,
+        "prediction_error_predicted_minus_actual_Celsius": -1.07129254099496,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2110_33518",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 37.9760500791282,
+        "actual_LST_Celsius_retrospective": 37.6856216366771,
+        "prediction_error_predicted_minus_actual_Celsius": 0.290428442451116,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2110_33519",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 38.0593830534195,
+        "actual_LST_Celsius_retrospective": 37.482694110721,
+        "prediction_error_predicted_minus_actual_Celsius": 0.576688942698446,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2110_33520",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 39.028545138029,
+        "actual_LST_Celsius_retrospective": 38.6397701932779,
+        "prediction_error_predicted_minus_actual_Celsius": 0.38877494475112,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2110_33521",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.3639729793326,
+        "actual_LST_Celsius_retrospective": 40.6868110618182,
+        "prediction_error_predicted_minus_actual_Celsius": -0.322838082485553,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2110_33522",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.5824291733178,
+        "actual_LST_Celsius_retrospective": 42.2500974519122,
+        "prediction_error_predicted_minus_actual_Celsius": -0.667668278594455,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2110_33523",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.9675916084237,
+        "actual_LST_Celsius_retrospective": 43.2492904480753,
+        "prediction_error_predicted_minus_actual_Celsius": -1.2816988396516,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2110_33524",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.0197614708275,
+        "actual_LST_Celsius_retrospective": 44.0804334707837,
+        "prediction_error_predicted_minus_actual_Celsius": -2.06067199995618,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2110_33525",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.6507874711707,
+        "actual_LST_Celsius_retrospective": 44.654108423511,
+        "prediction_error_predicted_minus_actual_Celsius": -2.0033209523403,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2110_33526",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.3701732355219,
+        "actual_LST_Celsius_retrospective": 43.9034307199566,
+        "prediction_error_predicted_minus_actual_Celsius": -1.53325748443473,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2110_33527",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.861072872451,
+        "actual_LST_Celsius_retrospective": 42.973848602884,
+        "prediction_error_predicted_minus_actual_Celsius": -1.11277573043301,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2110_33528",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.7457839047084,
+        "actual_LST_Celsius_retrospective": 42.4815346695925,
+        "prediction_error_predicted_minus_actual_Celsius": -0.735750764884145,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2110_33529",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.1446798858845,
+        "actual_LST_Celsius_retrospective": 43.1179402923806,
+        "prediction_error_predicted_minus_actual_Celsius": -1.97326040649617,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2111_33510",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.4458537558314,
+        "actual_LST_Celsius_retrospective": 43.4554146472003,
+        "prediction_error_predicted_minus_actual_Celsius": -1.00956089136891,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2111_33511",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.5091423306781,
+        "actual_LST_Celsius_retrospective": 44.0948425196009,
+        "prediction_error_predicted_minus_actual_Celsius": -1.58570018892276,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2111_33512",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.8980767076016,
+        "actual_LST_Celsius_retrospective": 44.8234326498427,
+        "prediction_error_predicted_minus_actual_Celsius": -1.92535594224118,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2111_33513",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.6534615062301,
+        "actual_LST_Celsius_retrospective": 45.2039319884726,
+        "prediction_error_predicted_minus_actual_Celsius": -2.55047048224249,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2111_33514",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.3543982364728,
+        "actual_LST_Celsius_retrospective": 44.6672442898186,
+        "prediction_error_predicted_minus_actual_Celsius": -2.31284605334583,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2111_33515",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.396435622874,
+        "actual_LST_Celsius_retrospective": 44.0619465373646,
+        "prediction_error_predicted_minus_actual_Celsius": -2.66551091449058,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2111_33516",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.0701716426876,
+        "actual_LST_Celsius_retrospective": 43.6285712297798,
+        "prediction_error_predicted_minus_actual_Celsius": -1.55839958709223,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2111_33517",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.3542605152572,
+        "actual_LST_Celsius_retrospective": 42.7131153758636,
+        "prediction_error_predicted_minus_actual_Celsius": -1.35885486060644,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2111_33518",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 39.9006649520533,
+        "actual_LST_Celsius_retrospective": 40.8353177369521,
+        "prediction_error_predicted_minus_actual_Celsius": -0.934652784898823,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2111_33519",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.7445735407017,
+        "actual_LST_Celsius_retrospective": 41.0591986442992,
+        "prediction_error_predicted_minus_actual_Celsius": -0.31462510359755,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2111_33520",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.9911904149148,
+        "actual_LST_Celsius_retrospective": 41.5357129037518,
+        "prediction_error_predicted_minus_actual_Celsius": -0.544522488837032,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2111_33521",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.0363269962705,
+        "actual_LST_Celsius_retrospective": 41.6966659451171,
+        "prediction_error_predicted_minus_actual_Celsius": -0.660338948846629,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2111_33522",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.6278031497038,
+        "actual_LST_Celsius_retrospective": 42.2669914339812,
+        "prediction_error_predicted_minus_actual_Celsius": -0.639188284277317,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2111_33523",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.0106649091201,
+        "actual_LST_Celsius_retrospective": 41.9029900666038,
+        "prediction_error_predicted_minus_actual_Celsius": -0.892325157483704,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2111_33524",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.8787670121688,
+        "actual_LST_Celsius_retrospective": 42.049615636351,
+        "prediction_error_predicted_minus_actual_Celsius": -1.17084862418214,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2111_33525",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.0187900720584,
+        "actual_LST_Celsius_retrospective": 44.1131176777491,
+        "prediction_error_predicted_minus_actual_Celsius": -2.09432760569069,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2111_33526",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.5084452124339,
+        "actual_LST_Celsius_retrospective": 43.6524768150581,
+        "prediction_error_predicted_minus_actual_Celsius": -1.14403160262419,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2111_33527",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.1118932203799,
+        "actual_LST_Celsius_retrospective": 43.932505008899,
+        "prediction_error_predicted_minus_actual_Celsius": -1.82061178851912,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2111_33528",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.4110933205178,
+        "actual_LST_Celsius_retrospective": 44.0560841731073,
+        "prediction_error_predicted_minus_actual_Celsius": -1.6449908525895,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2111_33529",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.4391474530895,
+        "actual_LST_Celsius_retrospective": 44.73582916791,
+        "prediction_error_predicted_minus_actual_Celsius": -2.29668171482054,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2112_33510",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.8416288665924,
+        "actual_LST_Celsius_retrospective": 41.7239012335122,
+        "prediction_error_predicted_minus_actual_Celsius": 0.117727633080243,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2112_33511",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.404283495833,
+        "actual_LST_Celsius_retrospective": 43.8995384715352,
+        "prediction_error_predicted_minus_actual_Celsius": -1.4952549757022,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2112_33512",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 43.2716634839816,
+        "actual_LST_Celsius_retrospective": 45.4352552335331,
+        "prediction_error_predicted_minus_actual_Celsius": -2.16359174955149,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2112_33513",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 43.7989330655669,
+        "actual_LST_Celsius_retrospective": 45.2065611127875,
+        "prediction_error_predicted_minus_actual_Celsius": -1.40762804722061,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2112_33514",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.6982541161808,
+        "actual_LST_Celsius_retrospective": 44.5812156586677,
+        "prediction_error_predicted_minus_actual_Celsius": -1.88296154248684,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2112_33515",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.9074422838336,
+        "actual_LST_Celsius_retrospective": 44.5368340357979,
+        "prediction_error_predicted_minus_actual_Celsius": -1.62939175196435,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2112_33516",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.0777720728798,
+        "actual_LST_Celsius_retrospective": 43.393276492885,
+        "prediction_error_predicted_minus_actual_Celsius": -1.31550442000523,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2112_33517",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.5398627914392,
+        "actual_LST_Celsius_retrospective": 42.4458181825562,
+        "prediction_error_predicted_minus_actual_Celsius": -0.905955391116983,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2112_33518",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.5330432087957,
+        "actual_LST_Celsius_retrospective": 42.2409285647387,
+        "prediction_error_predicted_minus_actual_Celsius": -0.707885355942956,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2112_33519",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.3540163446323,
+        "actual_LST_Celsius_retrospective": 42.6180123913937,
+        "prediction_error_predicted_minus_actual_Celsius": -2.26399604676146,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2112_33520",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.3128890838061,
+        "actual_LST_Celsius_retrospective": 43.1958174066836,
+        "prediction_error_predicted_minus_actual_Celsius": -1.88292832287752,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2112_33521",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.743597186496,
+        "actual_LST_Celsius_retrospective": 42.8779403074425,
+        "prediction_error_predicted_minus_actual_Celsius": -1.13434312094651,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2112_33522",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.7715886197667,
+        "actual_LST_Celsius_retrospective": 42.3358721091359,
+        "prediction_error_predicted_minus_actual_Celsius": -0.564283489369195,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2112_33523",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.7555515760364,
+        "actual_LST_Celsius_retrospective": 42.0382558042868,
+        "prediction_error_predicted_minus_actual_Celsius": -0.282704228250424,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2112_33524",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.5840117727202,
+        "actual_LST_Celsius_retrospective": 42.2837883918328,
+        "prediction_error_predicted_minus_actual_Celsius": -0.699776619112576,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2112_33525",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.4488043791321,
+        "actual_LST_Celsius_retrospective": 43.1081123943275,
+        "prediction_error_predicted_minus_actual_Celsius": -1.65930801519544,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2112_33526",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.2884378372981,
+        "actual_LST_Celsius_retrospective": 43.3473995398407,
+        "prediction_error_predicted_minus_actual_Celsius": -1.05896170254259,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2112_33527",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.6925379757761,
+        "actual_LST_Celsius_retrospective": 44.2630625432753,
+        "prediction_error_predicted_minus_actual_Celsius": -1.57052456749919,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2112_33528",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.0345312151548,
+        "actual_LST_Celsius_retrospective": 44.4413736200836,
+        "prediction_error_predicted_minus_actual_Celsius": -2.40684240492887,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2112_33529",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.0770186726579,
+        "actual_LST_Celsius_retrospective": 44.4530597089283,
+        "prediction_error_predicted_minus_actual_Celsius": -2.37604103627043,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2113_33510",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 39.321247368312,
+        "actual_LST_Celsius_retrospective": 38.6537572293637,
+        "prediction_error_predicted_minus_actual_Celsius": 0.667490138948367,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2113_33511",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.8508333528405,
+        "actual_LST_Celsius_retrospective": 42.1629853049057,
+        "prediction_error_predicted_minus_actual_Celsius": -0.312151952065143,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2113_33512",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.3515595460705,
+        "actual_LST_Celsius_retrospective": 44.1431822023077,
+        "prediction_error_predicted_minus_actual_Celsius": -1.79162265623716,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2113_33513",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.4544564344779,
+        "actual_LST_Celsius_retrospective": 44.3382268526713,
+        "prediction_error_predicted_minus_actual_Celsius": -1.88377041819341,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2113_33514",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.2234238788451,
+        "actual_LST_Celsius_retrospective": 44.06137668082,
+        "prediction_error_predicted_minus_actual_Celsius": -1.83795280197492,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2113_33515",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.4239661639713,
+        "actual_LST_Celsius_retrospective": 43.871051640049,
+        "prediction_error_predicted_minus_actual_Celsius": -1.44708547607764,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2113_33516",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.0164027595144,
+        "actual_LST_Celsius_retrospective": 42.4263310732098,
+        "prediction_error_predicted_minus_actual_Celsius": -1.40992831369544,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2113_33517",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.5449084287637,
+        "actual_LST_Celsius_retrospective": 41.0332602431205,
+        "prediction_error_predicted_minus_actual_Celsius": -0.488351814356825,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2113_33518",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.146950543877,
+        "actual_LST_Celsius_retrospective": 41.475489299021,
+        "prediction_error_predicted_minus_actual_Celsius": -0.328538755143995,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2113_33519",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.1790668444318,
+        "actual_LST_Celsius_retrospective": 42.8165255437832,
+        "prediction_error_predicted_minus_actual_Celsius": -2.63745869935144,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2113_33520",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.8237294714192,
+        "actual_LST_Celsius_retrospective": 43.263034611045,
+        "prediction_error_predicted_minus_actual_Celsius": -2.4393051396258,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2113_33521",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.8934036077302,
+        "actual_LST_Celsius_retrospective": 43.1974782141259,
+        "prediction_error_predicted_minus_actual_Celsius": -1.30407460639567,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2113_33522",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.261595750294,
+        "actual_LST_Celsius_retrospective": 42.6598917895035,
+        "prediction_error_predicted_minus_actual_Celsius": -1.39829603920953,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2113_33523",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.5776785599435,
+        "actual_LST_Celsius_retrospective": 42.604384885508,
+        "prediction_error_predicted_minus_actual_Celsius": -1.02670632556451,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2113_33524",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.6889960888222,
+        "actual_LST_Celsius_retrospective": 42.8197846139021,
+        "prediction_error_predicted_minus_actual_Celsius": -1.13078852507992,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2113_33525",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.9273166115821,
+        "actual_LST_Celsius_retrospective": 43.1626944826224,
+        "prediction_error_predicted_minus_actual_Celsius": -1.23537787104028,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2113_33526",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.2710060932046,
+        "actual_LST_Celsius_retrospective": 43.2512216065095,
+        "prediction_error_predicted_minus_actual_Celsius": -1.98021551330483,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2113_33527",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.9725465021113,
+        "actual_LST_Celsius_retrospective": 44.0410108918811,
+        "prediction_error_predicted_minus_actual_Celsius": -2.06846438976981,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2113_33528",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.5425719942041,
+        "actual_LST_Celsius_retrospective": 44.7443904082937,
+        "prediction_error_predicted_minus_actual_Celsius": -2.20181841408964,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2113_33529",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.5309061344369,
+        "actual_LST_Celsius_retrospective": 44.7032401579173,
+        "prediction_error_predicted_minus_actual_Celsius": -2.17233402348043,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2114_33510",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 38.0908753960775,
+        "actual_LST_Celsius_retrospective": 36.8174121260627,
+        "prediction_error_predicted_minus_actual_Celsius": 1.27346327001476,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2114_33511",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.4548103136811,
+        "actual_LST_Celsius_retrospective": 39.5735676178928,
+        "prediction_error_predicted_minus_actual_Celsius": 0.881242695788202,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2114_33512",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.9899826158971,
+        "actual_LST_Celsius_retrospective": 42.8804841718049,
+        "prediction_error_predicted_minus_actual_Celsius": -0.890501555907775,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2114_33513",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.1492832334112,
+        "actual_LST_Celsius_retrospective": 43.7644305907666,
+        "prediction_error_predicted_minus_actual_Celsius": -1.61514735735534,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2114_33514",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.9241911970015,
+        "actual_LST_Celsius_retrospective": 43.9053993486966,
+        "prediction_error_predicted_minus_actual_Celsius": -1.9812081516951,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2114_33515",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.9750163763593,
+        "actual_LST_Celsius_retrospective": 43.8682228768363,
+        "prediction_error_predicted_minus_actual_Celsius": -1.89320650047696,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2114_33516",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.2217029298699,
+        "actual_LST_Celsius_retrospective": 43.3111118176864,
+        "prediction_error_predicted_minus_actual_Celsius": -2.08940888781651,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2114_33517",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.4227088230871,
+        "actual_LST_Celsius_retrospective": 41.8415612522013,
+        "prediction_error_predicted_minus_actual_Celsius": -1.41885242911425,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2114_33518",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.4769354459087,
+        "actual_LST_Celsius_retrospective": 41.7890496474704,
+        "prediction_error_predicted_minus_actual_Celsius": -1.31211420156166,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2114_33519",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.1765220964862,
+        "actual_LST_Celsius_retrospective": 43.1853453549547,
+        "prediction_error_predicted_minus_actual_Celsius": -2.00882325846849,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2114_33520",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.9376949051709,
+        "actual_LST_Celsius_retrospective": 43.7318203634395,
+        "prediction_error_predicted_minus_actual_Celsius": -1.79412545826866,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2114_33521",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.8980097654315,
+        "actual_LST_Celsius_retrospective": 43.4743621694356,
+        "prediction_error_predicted_minus_actual_Celsius": -1.57635240400408,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2114_33522",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.6290937236235,
+        "actual_LST_Celsius_retrospective": 42.7938058046899,
+        "prediction_error_predicted_minus_actual_Celsius": -1.16471208106645,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2114_33523",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.5659668340195,
+        "actual_LST_Celsius_retrospective": 42.3640530060753,
+        "prediction_error_predicted_minus_actual_Celsius": -0.798086172055868,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2114_33524",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.2540444022472,
+        "actual_LST_Celsius_retrospective": 42.3604056324809,
+        "prediction_error_predicted_minus_actual_Celsius": -1.10636123023361,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2114_33525",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.4800885922249,
+        "actual_LST_Celsius_retrospective": 42.7340762029269,
+        "prediction_error_predicted_minus_actual_Celsius": -1.25398761070197,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2114_33526",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.97225624065,
+        "actual_LST_Celsius_retrospective": 43.1665154959088,
+        "prediction_error_predicted_minus_actual_Celsius": -1.19425925525876,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2114_33527",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.591022534855,
+        "actual_LST_Celsius_retrospective": 43.5736514821185,
+        "prediction_error_predicted_minus_actual_Celsius": -1.98262894726349,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2114_33528",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.7918008677248,
+        "actual_LST_Celsius_retrospective": 43.7201964099861,
+        "prediction_error_predicted_minus_actual_Celsius": -1.92839554226129,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2114_33529",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.4673926563675,
+        "actual_LST_Celsius_retrospective": 44.1959904494787,
+        "prediction_error_predicted_minus_actual_Celsius": -1.72859779311115,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2115_33510",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 37.9547516101018,
+        "actual_LST_Celsius_retrospective": 36.9195869540021,
+        "prediction_error_predicted_minus_actual_Celsius": 1.03516465609967,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2115_33511",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 38.5868056150336,
+        "actual_LST_Celsius_retrospective": 38.5464783038679,
+        "prediction_error_predicted_minus_actual_Celsius": 0.0403273111656759,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2115_33512",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.1440307702283,
+        "actual_LST_Celsius_retrospective": 41.9367743832786,
+        "prediction_error_predicted_minus_actual_Celsius": -0.792743613050291,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2115_33513",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.8508934657221,
+        "actual_LST_Celsius_retrospective": 43.3843422914506,
+        "prediction_error_predicted_minus_actual_Celsius": -1.53344882572843,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2115_33514",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.7346532300117,
+        "actual_LST_Celsius_retrospective": 43.5250365098549,
+        "prediction_error_predicted_minus_actual_Celsius": -1.79038327984316,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2115_33515",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.9143127626267,
+        "actual_LST_Celsius_retrospective": 44.837693714065,
+        "prediction_error_predicted_minus_actual_Celsius": -1.92338095143838,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2115_33516",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.8591736757103,
+        "actual_LST_Celsius_retrospective": 45.8376981267739,
+        "prediction_error_predicted_minus_actual_Celsius": -2.97852445106358,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2115_33517",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.7862441565497,
+        "actual_LST_Celsius_retrospective": 44.8387765569376,
+        "prediction_error_predicted_minus_actual_Celsius": -3.05253240038791,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2115_33518",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.97702894848,
+        "actual_LST_Celsius_retrospective": 43.9964641556029,
+        "prediction_error_predicted_minus_actual_Celsius": -2.01943520712297,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2115_33519",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.2915126163738,
+        "actual_LST_Celsius_retrospective": 44.2948258811464,
+        "prediction_error_predicted_minus_actual_Celsius": -2.00331326477269,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2115_33520",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.3959853484994,
+        "actual_LST_Celsius_retrospective": 44.3800661188752,
+        "prediction_error_predicted_minus_actual_Celsius": -1.98408077037578,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2115_33521",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.9694795325916,
+        "actual_LST_Celsius_retrospective": 43.5162209960084,
+        "prediction_error_predicted_minus_actual_Celsius": -1.54674146341676,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2115_33522",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.1627724659864,
+        "actual_LST_Celsius_retrospective": 42.4246396916323,
+        "prediction_error_predicted_minus_actual_Celsius": -1.26186722564591,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2115_33523",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.0105968684299,
+        "actual_LST_Celsius_retrospective": 41.7486719205298,
+        "prediction_error_predicted_minus_actual_Celsius": -0.738075052099838,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2115_33524",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.0408703545812,
+        "actual_LST_Celsius_retrospective": 42.0429205702622,
+        "prediction_error_predicted_minus_actual_Celsius": -1.002050215681,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2115_33525",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.3339608763959,
+        "actual_LST_Celsius_retrospective": 42.3409657018525,
+        "prediction_error_predicted_minus_actual_Celsius": -1.00700482545655,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2115_33526",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.4937080599234,
+        "actual_LST_Celsius_retrospective": 42.529014816045,
+        "prediction_error_predicted_minus_actual_Celsius": -1.03530675612163,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2115_33527",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.8060807911176,
+        "actual_LST_Celsius_retrospective": 43.1886979806431,
+        "prediction_error_predicted_minus_actual_Celsius": -1.38261718952553,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2115_33528",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.155968489513,
+        "actual_LST_Celsius_retrospective": 43.9431210612303,
+        "prediction_error_predicted_minus_actual_Celsius": -1.78715257171739,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2115_33529",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.3026660610328,
+        "actual_LST_Celsius_retrospective": 44.3652766092598,
+        "prediction_error_predicted_minus_actual_Celsius": -2.06261054822699,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2116_33510",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 38.1526143540856,
+        "actual_LST_Celsius_retrospective": 37.4909183121003,
+        "prediction_error_predicted_minus_actual_Celsius": 0.661696041985309,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2116_33511",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 39.7151281926644,
+        "actual_LST_Celsius_retrospective": 39.4431433948119,
+        "prediction_error_predicted_minus_actual_Celsius": 0.271984797852546,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2116_33512",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.0596460026055,
+        "actual_LST_Celsius_retrospective": 42.548874782884,
+        "prediction_error_predicted_minus_actual_Celsius": -0.489228780278566,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2116_33513",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.1521192753911,
+        "actual_LST_Celsius_retrospective": 42.8455472516615,
+        "prediction_error_predicted_minus_actual_Celsius": -1.69342797627036,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2116_33514",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.2570815618607,
+        "actual_LST_Celsius_retrospective": 42.726042782178,
+        "prediction_error_predicted_minus_actual_Celsius": -1.46896122031735,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2116_33515",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.4639204126314,
+        "actual_LST_Celsius_retrospective": 44.2502737059561,
+        "prediction_error_predicted_minus_actual_Celsius": -1.78635329332469,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2116_33516",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.3809203218989,
+        "actual_LST_Celsius_retrospective": 45.6179257747336,
+        "prediction_error_predicted_minus_actual_Celsius": -3.23700545283472,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2116_33517",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.7170540588751,
+        "actual_LST_Celsius_retrospective": 45.299465588343,
+        "prediction_error_predicted_minus_actual_Celsius": -4.58241152946788,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2116_33518",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.860211873778,
+        "actual_LST_Celsius_retrospective": 44.3041143665204,
+        "prediction_error_predicted_minus_actual_Celsius": -2.44390249274244,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2116_33519",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.0473036194351,
+        "actual_LST_Celsius_retrospective": 44.4442841403762,
+        "prediction_error_predicted_minus_actual_Celsius": -2.39698052094109,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2116_33520",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.1049728307346,
+        "actual_LST_Celsius_retrospective": 44.9110875010492,
+        "prediction_error_predicted_minus_actual_Celsius": -2.80611467031458,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2116_33521",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.8063982409998,
+        "actual_LST_Celsius_retrospective": 43.8456853810659,
+        "prediction_error_predicted_minus_actual_Celsius": -2.03928714006603,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2116_33522",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.3027430013399,
+        "actual_LST_Celsius_retrospective": 42.5189697865831,
+        "prediction_error_predicted_minus_actual_Celsius": -1.21622678524319,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2116_33523",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.532192912067,
+        "actual_LST_Celsius_retrospective": 42.5154524363387,
+        "prediction_error_predicted_minus_actual_Celsius": -0.983259524271638,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2116_33524",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.6997733287983,
+        "actual_LST_Celsius_retrospective": 43.0746831692163,
+        "prediction_error_predicted_minus_actual_Celsius": -1.37490984041801,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2116_33525",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.1063641873195,
+        "actual_LST_Celsius_retrospective": 42.7646017282132,
+        "prediction_error_predicted_minus_actual_Celsius": -1.65823754089365,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2116_33526",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.3013162521375,
+        "actual_LST_Celsius_retrospective": 42.336581415029,
+        "prediction_error_predicted_minus_actual_Celsius": -1.03526516289148,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2116_33527",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.442768156368,
+        "actual_LST_Celsius_retrospective": 43.039593402069,
+        "prediction_error_predicted_minus_actual_Celsius": -1.59682524570101,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2116_33528",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.6289964518544,
+        "actual_LST_Celsius_retrospective": 43.4136076511599,
+        "prediction_error_predicted_minus_actual_Celsius": -1.78461119930552,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2116_33529",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.4413453143609,
+        "actual_LST_Celsius_retrospective": 43.6429451964906,
+        "prediction_error_predicted_minus_actual_Celsius": -2.20159988212977,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2117_33510",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 39.2190452774397,
+        "actual_LST_Celsius_retrospective": 39.0778964628951,
+        "prediction_error_predicted_minus_actual_Celsius": 0.141148814544579,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2117_33511",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 39.7076202181147,
+        "actual_LST_Celsius_retrospective": 39.8273077688889,
+        "prediction_error_predicted_minus_actual_Celsius": -0.119687550774188,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2117_33512",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.289553540258,
+        "actual_LST_Celsius_retrospective": 41.9111386551469,
+        "prediction_error_predicted_minus_actual_Celsius": -0.621585114888859,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2117_33513",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.8600255618604,
+        "actual_LST_Celsius_retrospective": 42.637830024049,
+        "prediction_error_predicted_minus_actual_Celsius": -1.77780446218857,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2117_33514",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.7476225418788,
+        "actual_LST_Celsius_retrospective": 42.3476606477778,
+        "prediction_error_predicted_minus_actual_Celsius": -1.60003810589898,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2117_33515",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.6856786460417,
+        "actual_LST_Celsius_retrospective": 43.6064992822728,
+        "prediction_error_predicted_minus_actual_Celsius": -1.92082063623107,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2117_33516",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.6477208181179,
+        "actual_LST_Celsius_retrospective": 44.482129080007,
+        "prediction_error_predicted_minus_actual_Celsius": -3.83440826188911,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2117_33517",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.3475189008423,
+        "actual_LST_Celsius_retrospective": 44.49353183,
+        "prediction_error_predicted_minus_actual_Celsius": -4.14601292915771,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2117_33518",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 39.3368992624575,
+        "actual_LST_Celsius_retrospective": 43.6060917491189,
+        "prediction_error_predicted_minus_actual_Celsius": -4.26919248666137,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2117_33519",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.0280405253368,
+        "actual_LST_Celsius_retrospective": 43.4241801832937,
+        "prediction_error_predicted_minus_actual_Celsius": -2.39613965795694,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2117_33520",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.0735316718985,
+        "actual_LST_Celsius_retrospective": 44.1020729744445,
+        "prediction_error_predicted_minus_actual_Celsius": -2.02854130254598,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2117_33521",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.264608292495,
+        "actual_LST_Celsius_retrospective": 43.048323470042,
+        "prediction_error_predicted_minus_actual_Celsius": -1.78371517754696,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2117_33522",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.7532130198172,
+        "actual_LST_Celsius_retrospective": 42.0161101127273,
+        "prediction_error_predicted_minus_actual_Celsius": -1.26289709291007,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2117_33523",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.6487416495765,
+        "actual_LST_Celsius_retrospective": 42.2456214566667,
+        "prediction_error_predicted_minus_actual_Celsius": -0.596879807090204,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2117_33524",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.8640042480164,
+        "actual_LST_Celsius_retrospective": 43.0809954388392,
+        "prediction_error_predicted_minus_actual_Celsius": -1.21699119082274,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2117_33525",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.4360930747144,
+        "actual_LST_Celsius_retrospective": 43.069376561063,
+        "prediction_error_predicted_minus_actual_Celsius": -1.63328348634855,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2117_33526",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.5784641616521,
+        "actual_LST_Celsius_retrospective": 42.7874322355556,
+        "prediction_error_predicted_minus_actual_Celsius": -1.20896807390344,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2117_33527",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.5929774917054,
+        "actual_LST_Celsius_retrospective": 42.9759869327902,
+        "prediction_error_predicted_minus_actual_Celsius": -1.38300944108486,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2117_33528",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.5156250711091,
+        "actual_LST_Celsius_retrospective": 42.7859713132518,
+        "prediction_error_predicted_minus_actual_Celsius": -1.2703462421427,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2117_33529",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.7296994179967,
+        "actual_LST_Celsius_retrospective": 42.76616952,
+        "prediction_error_predicted_minus_actual_Celsius": -2.03647010200331,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2118_33510",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.3014170301289,
+        "actual_LST_Celsius_retrospective": 41.2590886238397,
+        "prediction_error_predicted_minus_actual_Celsius": 0.042328406289208,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2118_33511",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.0056425083981,
+        "actual_LST_Celsius_retrospective": 40.6185428462808,
+        "prediction_error_predicted_minus_actual_Celsius": -0.612900337882643,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2118_33512",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.3355460144993,
+        "actual_LST_Celsius_retrospective": 40.8681350198606,
+        "prediction_error_predicted_minus_actual_Celsius": -0.532589005361338,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2118_33513",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.8237379189913,
+        "actual_LST_Celsius_retrospective": 43.3221209385505,
+        "prediction_error_predicted_minus_actual_Celsius": -1.49838301955927,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2118_33514",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.2665819150518,
+        "actual_LST_Celsius_retrospective": 43.464497099508,
+        "prediction_error_predicted_minus_actual_Celsius": -2.19791518445619,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2118_33515",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.6675106999778,
+        "actual_LST_Celsius_retrospective": 44.1572766106969,
+        "prediction_error_predicted_minus_actual_Celsius": -2.48976591071904,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2118_33516",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.8133847313793,
+        "actual_LST_Celsius_retrospective": 44.8408329727875,
+        "prediction_error_predicted_minus_actual_Celsius": -4.02744824140815,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2118_33517",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.6765817906601,
+        "actual_LST_Celsius_retrospective": 44.8449752777352,
+        "prediction_error_predicted_minus_actual_Celsius": -4.16839348707515,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2118_33518",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.083935047005,
+        "actual_LST_Celsius_retrospective": 44.2029125369617,
+        "prediction_error_predicted_minus_actual_Celsius": -4.1189774899567,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2118_33519",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.55864577825,
+        "actual_LST_Celsius_retrospective": 42.8725262590383,
+        "prediction_error_predicted_minus_actual_Celsius": -1.31388048078838,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2118_33520",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.7885782732588,
+        "actual_LST_Celsius_retrospective": 41.9440186028148,
+        "prediction_error_predicted_minus_actual_Celsius": -1.15544032955594,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2118_33521",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.3616641701419,
+        "actual_LST_Celsius_retrospective": 41.0820447154216,
+        "prediction_error_predicted_minus_actual_Celsius": -0.720380545279724,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2118_33522",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.0868095039379,
+        "actual_LST_Celsius_retrospective": 40.6397493545784,
+        "prediction_error_predicted_minus_actual_Celsius": -0.55293985064052,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2118_33523",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.214529420024,
+        "actual_LST_Celsius_retrospective": 41.0448864299639,
+        "prediction_error_predicted_minus_actual_Celsius": -0.83035700993986,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2118_33524",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.2820087780529,
+        "actual_LST_Celsius_retrospective": 42.6548996155958,
+        "prediction_error_predicted_minus_actual_Celsius": -1.37289083754289,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2118_33525",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.5662048325555,
+        "actual_LST_Celsius_retrospective": 42.6324442960488,
+        "prediction_error_predicted_minus_actual_Celsius": -1.06623946349333,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2118_33526",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.3740192403745,
+        "actual_LST_Celsius_retrospective": 42.6791934016788,
+        "prediction_error_predicted_minus_actual_Celsius": -1.30517416130427,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2118_33527",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.6639141815717,
+        "actual_LST_Celsius_retrospective": 42.7251131302718,
+        "prediction_error_predicted_minus_actual_Celsius": -1.0611989487001,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2118_33528",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.4537647488805,
+        "actual_LST_Celsius_retrospective": 42.7581857488781,
+        "prediction_error_predicted_minus_actual_Celsius": -1.30442099999751,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2118_33529",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.5055139763051,
+        "actual_LST_Celsius_retrospective": 43.0121065710854,
+        "prediction_error_predicted_minus_actual_Celsius": -1.50659259478029,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2119_33510",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.4913037880033,
+        "actual_LST_Celsius_retrospective": 41.0201046672073,
+        "prediction_error_predicted_minus_actual_Celsius": -0.528800879203942,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2119_33511",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 39.7467982745752,
+        "actual_LST_Celsius_retrospective": 40.7161679655556,
+        "prediction_error_predicted_minus_actual_Celsius": -0.969369690980365,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2119_33512",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.7888824459116,
+        "actual_LST_Celsius_retrospective": 41.6585767058162,
+        "prediction_error_predicted_minus_actual_Celsius": -0.869694259904549,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2119_33513",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.8071479167283,
+        "actual_LST_Celsius_retrospective": 44.1182608361203,
+        "prediction_error_predicted_minus_actual_Celsius": -1.31111291939193,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2119_33514",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.182373643694,
+        "actual_LST_Celsius_retrospective": 44.3715318488889,
+        "prediction_error_predicted_minus_actual_Celsius": -2.18915820519487,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2119_33515",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.2839650561369,
+        "actual_LST_Celsius_retrospective": 43.7282445637889,
+        "prediction_error_predicted_minus_actual_Celsius": -2.44427950765204,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2119_33516",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.8355488374442,
+        "actual_LST_Celsius_retrospective": 44.0706976721077,
+        "prediction_error_predicted_minus_actual_Celsius": -2.23514883466348,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2119_33517",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.9225469129756,
+        "actual_LST_Celsius_retrospective": 44.45762028,
+        "prediction_error_predicted_minus_actual_Celsius": -2.53507336702445,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2119_33518",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.4811474428788,
+        "actual_LST_Celsius_retrospective": 43.6515356409787,
+        "prediction_error_predicted_minus_actual_Celsius": -3.17038819809986,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2119_33519",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.7087131049074,
+        "actual_LST_Celsius_retrospective": 41.616788693387,
+        "prediction_error_predicted_minus_actual_Celsius": -0.908075588479591,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2119_33520",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.1092385672329,
+        "actual_LST_Celsius_retrospective": 41.0354462811111,
+        "prediction_error_predicted_minus_actual_Celsius": 0.0737922861217513,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2119_33521",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 39.4923085528936,
+        "actual_LST_Celsius_retrospective": 39.9841841638798,
+        "prediction_error_predicted_minus_actual_Celsius": -0.49187561098622,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2119_33522",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.4358062147007,
+        "actual_LST_Celsius_retrospective": 40.0408712072143,
+        "prediction_error_predicted_minus_actual_Celsius": 0.394935007486467,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2119_33523",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.9496297765581,
+        "actual_LST_Celsius_retrospective": 41.0300821988889,
+        "prediction_error_predicted_minus_actual_Celsius": -0.0804524223308078,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2119_33524",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.9923457753521,
+        "actual_LST_Celsius_retrospective": 41.5645256025376,
+        "prediction_error_predicted_minus_actual_Celsius": -0.572179827185465,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2119_33525",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.829664907786,
+        "actual_LST_Celsius_retrospective": 41.4409667481301,
+        "prediction_error_predicted_minus_actual_Celsius": -0.611301840344083,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2119_33526",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.2532558887908,
+        "actual_LST_Celsius_retrospective": 42.2853730044445,
+        "prediction_error_predicted_minus_actual_Celsius": -1.03211711565369,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2119_33527",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.1723224970964,
+        "actual_LST_Celsius_retrospective": 42.2258031580217,
+        "prediction_error_predicted_minus_actual_Celsius": -1.05348066092529,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2119_33528",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.1510020690942,
+        "actual_LST_Celsius_retrospective": 42.3964699979658,
+        "prediction_error_predicted_minus_actual_Celsius": -1.24546792887157,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2119_33529",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.5185445305027,
+        "actual_LST_Celsius_retrospective": 43.2186364333333,
+        "prediction_error_predicted_minus_actual_Celsius": -1.70009190283061,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2120_33510",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.5818760434474,
+        "actual_LST_Celsius_retrospective": 41.9257065388314,
+        "prediction_error_predicted_minus_actual_Celsius": -1.34383049538394,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2120_33511",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.7271888539719,
+        "actual_LST_Celsius_retrospective": 41.9277937239971,
+        "prediction_error_predicted_minus_actual_Celsius": -1.20060487002518,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2120_33512",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.2316638624636,
+        "actual_LST_Celsius_retrospective": 42.1613286684115,
+        "prediction_error_predicted_minus_actual_Celsius": -0.929664805947866,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2120_33513",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.2693377893723,
+        "actual_LST_Celsius_retrospective": 43.6103144114416,
+        "prediction_error_predicted_minus_actual_Celsius": -1.34097662206928,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2120_33514",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.8858482415041,
+        "actual_LST_Celsius_retrospective": 43.7603802995567,
+        "prediction_error_predicted_minus_actual_Celsius": -1.87453205805259,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2120_33515",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.7966803133375,
+        "actual_LST_Celsius_retrospective": 43.5054871584535,
+        "prediction_error_predicted_minus_actual_Celsius": -1.70880684511601,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2120_33516",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.4307078330374,
+        "actual_LST_Celsius_retrospective": 43.5365877917985,
+        "prediction_error_predicted_minus_actual_Celsius": -2.10587995876107,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2120_33517",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.1386579856426,
+        "actual_LST_Celsius_retrospective": 43.5395292594622,
+        "prediction_error_predicted_minus_actual_Celsius": -2.40087127381963,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2120_33518",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.9414878470745,
+        "actual_LST_Celsius_retrospective": 43.5613259806368,
+        "prediction_error_predicted_minus_actual_Celsius": -1.61983813356229,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2120_33519",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.9735652840753,
+        "actual_LST_Celsius_retrospective": 42.0469015390973,
+        "prediction_error_predicted_minus_actual_Celsius": -1.07333625502198,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2120_33520",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 39.8445506343085,
+        "actual_LST_Celsius_retrospective": 40.0129163297166,
+        "prediction_error_predicted_minus_actual_Celsius": -0.16836569540812,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2120_33521",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 39.5133890994148,
+        "actual_LST_Celsius_retrospective": 38.9173478365291,
+        "prediction_error_predicted_minus_actual_Celsius": 0.596041262885784,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2120_33522",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 39.5022519400099,
+        "actual_LST_Celsius_retrospective": 39.0373289493562,
+        "prediction_error_predicted_minus_actual_Celsius": 0.464922990653726,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2120_33523",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 39.8215744292834,
+        "actual_LST_Celsius_retrospective": 39.5140034009593,
+        "prediction_error_predicted_minus_actual_Celsius": 0.307571028324084,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2120_33524",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.059360650875,
+        "actual_LST_Celsius_retrospective": 40.2577175626242,
+        "prediction_error_predicted_minus_actual_Celsius": -0.198356911749194,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2120_33525",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.2613231393162,
+        "actual_LST_Celsius_retrospective": 41.5933991717145,
+        "prediction_error_predicted_minus_actual_Celsius": -0.332076032398319,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2120_33526",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.4264330822084,
+        "actual_LST_Celsius_retrospective": 42.5758177752544,
+        "prediction_error_predicted_minus_actual_Celsius": -1.14938469304602,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2120_33527",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.7506528037805,
+        "actual_LST_Celsius_retrospective": 42.9996799958643,
+        "prediction_error_predicted_minus_actual_Celsius": -1.2490271920838,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2120_33528",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.8762977141873,
+        "actual_LST_Celsius_retrospective": 43.3043681348915,
+        "prediction_error_predicted_minus_actual_Celsius": -1.42807042070427,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2120_33529",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.9316948219207,
+        "actual_LST_Celsius_retrospective": 43.5872498860756,
+        "prediction_error_predicted_minus_actual_Celsius": -1.65555506415487,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2121_33510",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.1116175069259,
+        "actual_LST_Celsius_retrospective": 42.9300355350296,
+        "prediction_error_predicted_minus_actual_Celsius": -1.81841802810368,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2121_33511",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.0936309686913,
+        "actual_LST_Celsius_retrospective": 42.9153130318655,
+        "prediction_error_predicted_minus_actual_Celsius": -1.82168206317424,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2121_33512",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.7451568460458,
+        "actual_LST_Celsius_retrospective": 42.4516900009468,
+        "prediction_error_predicted_minus_actual_Celsius": -0.706533154900995,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2121_33513",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.3854339592266,
+        "actual_LST_Celsius_retrospective": 42.7822861776331,
+        "prediction_error_predicted_minus_actual_Celsius": -1.3968522184065,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2121_33514",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.0520422804444,
+        "actual_LST_Celsius_retrospective": 43.0769300173102,
+        "prediction_error_predicted_minus_actual_Celsius": -2.02488773686587,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2121_33515",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.9115178384806,
+        "actual_LST_Celsius_retrospective": 42.9519141942012,
+        "prediction_error_predicted_minus_actual_Celsius": -2.04039635572062,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2121_33516",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.3674431714725,
+        "actual_LST_Celsius_retrospective": 42.8858070938462,
+        "prediction_error_predicted_minus_actual_Celsius": -1.51836392237363,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2121_33517",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.2205728687332,
+        "actual_LST_Celsius_retrospective": 43.3405599474621,
+        "prediction_error_predicted_minus_actual_Celsius": -2.11998707872883,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2121_33518",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.46975752226,
+        "actual_LST_Celsius_retrospective": 44.3300793693491,
+        "prediction_error_predicted_minus_actual_Celsius": -1.86032184708916,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2121_33519",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.0050842326119,
+        "actual_LST_Celsius_retrospective": 43.9154282156213,
+        "prediction_error_predicted_minus_actual_Celsius": -1.91034398300945,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2121_33520",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.5605672983615,
+        "actual_LST_Celsius_retrospective": 41.2818862543167,
+        "prediction_error_predicted_minus_actual_Celsius": -0.721318955955219,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2121_33521",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 38.6115857873879,
+        "actual_LST_Celsius_retrospective": 38.7535422636686,
+        "prediction_error_predicted_minus_actual_Celsius": -0.141956476280768,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2121_33522",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 38.8486376635343,
+        "actual_LST_Celsius_retrospective": 37.7706336853254,
+        "prediction_error_predicted_minus_actual_Celsius": 1.07800397820883,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2121_33523",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 38.6850934881637,
+        "actual_LST_Celsius_retrospective": 38.0098166968981,
+        "prediction_error_predicted_minus_actual_Celsius": 0.675276791265617,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2121_33524",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 39.6703725339946,
+        "actual_LST_Celsius_retrospective": 39.5672356527811,
+        "prediction_error_predicted_minus_actual_Celsius": 0.10313688121348,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2121_33525",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.2489863530785,
+        "actual_LST_Celsius_retrospective": 40.9190631576331,
+        "prediction_error_predicted_minus_actual_Celsius": 0.329923195445396,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2121_33526",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.8038760778248,
+        "actual_LST_Celsius_retrospective": 41.4427815753796,
+        "prediction_error_predicted_minus_actual_Celsius": -0.638905497554802,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2121_33527",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.7387928289823,
+        "actual_LST_Celsius_retrospective": 42.2599418152663,
+        "prediction_error_predicted_minus_actual_Celsius": -0.521148986284039,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2121_33528",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.3975648271159,
+        "actual_LST_Celsius_retrospective": 42.8254569718343,
+        "prediction_error_predicted_minus_actual_Celsius": -1.42789214471841,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2121_33529",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.8585990747669,
+        "actual_LST_Celsius_retrospective": 43.0085140096096,
+        "prediction_error_predicted_minus_actual_Celsius": -1.14991493484271,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2122_33510",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.5685266847407,
+        "actual_LST_Celsius_retrospective": 44.1399186516696,
+        "prediction_error_predicted_minus_actual_Celsius": -2.57139196692892,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2122_33511",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.1253808840866,
+        "actual_LST_Celsius_retrospective": 43.2476040207849,
+        "prediction_error_predicted_minus_actual_Celsius": -2.12222313669827,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2122_33512",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.9793625816098,
+        "actual_LST_Celsius_retrospective": 42.7719856533777,
+        "prediction_error_predicted_minus_actual_Celsius": -1.79262307176788,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2122_33513",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.3476889322738,
+        "actual_LST_Celsius_retrospective": 43.1029940319426,
+        "prediction_error_predicted_minus_actual_Celsius": -1.75530509966879,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2122_33514",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.1425301801047,
+        "actual_LST_Celsius_retrospective": 44.4722289190407,
+        "prediction_error_predicted_minus_actual_Celsius": -2.329698738936,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2122_33515",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.5607183625473,
+        "actual_LST_Celsius_retrospective": 43.8782911740007,
+        "prediction_error_predicted_minus_actual_Celsius": -2.31757281145345,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2122_33516",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.813873770872,
+        "actual_LST_Celsius_retrospective": 42.6812735321106,
+        "prediction_error_predicted_minus_actual_Celsius": -1.86739976123857,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2122_33517",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.655896984453,
+        "actual_LST_Celsius_retrospective": 43.0982333175509,
+        "prediction_error_predicted_minus_actual_Celsius": -1.44233633309792,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2122_33518",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.5160387461123,
+        "actual_LST_Celsius_retrospective": 43.2440169670214,
+        "prediction_error_predicted_minus_actual_Celsius": -1.72797822090911,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2122_33519",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.8773148232425,
+        "actual_LST_Celsius_retrospective": 44.4002097876024,
+        "prediction_error_predicted_minus_actual_Celsius": -2.52289496435986,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2122_33520",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.4476676952809,
+        "actual_LST_Celsius_retrospective": 44.2591019582994,
+        "prediction_error_predicted_minus_actual_Celsius": -2.81143426301853,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2122_33521",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.0523403092276,
+        "actual_LST_Celsius_retrospective": 41.7611202956878,
+        "prediction_error_predicted_minus_actual_Celsius": -1.70877998646025,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2122_33522",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 38.4014464861396,
+        "actual_LST_Celsius_retrospective": 38.3716635534757,
+        "prediction_error_predicted_minus_actual_Celsius": 0.0297829326638634,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2122_33523",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 39.4387645748627,
+        "actual_LST_Celsius_retrospective": 39.277697992093,
+        "prediction_error_predicted_minus_actual_Celsius": 0.161066582769614,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2122_33524",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.0025652764279,
+        "actual_LST_Celsius_retrospective": 41.0934447235072,
+        "prediction_error_predicted_minus_actual_Celsius": -1.09087944707926,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2122_33525",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 39.3854313851418,
+        "actual_LST_Celsius_retrospective": 39.7242447727546,
+        "prediction_error_predicted_minus_actual_Celsius": -0.338813387612817,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2122_33526",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 38.670897900411,
+        "actual_LST_Celsius_retrospective": 38.673454901955,
+        "prediction_error_predicted_minus_actual_Celsius": -0.00255700154399818,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2122_33527",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 39.1795680428003,
+        "actual_LST_Celsius_retrospective": 39.1755000259853,
+        "prediction_error_predicted_minus_actual_Celsius": 0.00406801681497626,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2122_33528",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.9239070849151,
+        "actual_LST_Celsius_retrospective": 41.7347834765489,
+        "prediction_error_predicted_minus_actual_Celsius": -0.810876391633769,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2122_33529",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.2577120560185,
+        "actual_LST_Celsius_retrospective": 42.5856855691861,
+        "prediction_error_predicted_minus_actual_Celsius": -1.32797351316761,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2123_33510",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.6079042424945,
+        "actual_LST_Celsius_retrospective": 45.6853522573965,
+        "prediction_error_predicted_minus_actual_Celsius": -3.077448014902,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2123_33511",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.1832839268164,
+        "actual_LST_Celsius_retrospective": 44.6589752794577,
+        "prediction_error_predicted_minus_actual_Celsius": -3.47569135264133,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2123_33512",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.4409678961677,
+        "actual_LST_Celsius_retrospective": 43.529465587574,
+        "prediction_error_predicted_minus_actual_Celsius": -2.0884976914063,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2123_33513",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.764040254315,
+        "actual_LST_Celsius_retrospective": 44.2571493157397,
+        "prediction_error_predicted_minus_actual_Celsius": -2.49310906142469,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2123_33514",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 43.2101647408751,
+        "actual_LST_Celsius_retrospective": 45.0454772206942,
+        "prediction_error_predicted_minus_actual_Celsius": -1.83531247981909,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2123_33515",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.3108621764165,
+        "actual_LST_Celsius_retrospective": 43.7610058076923,
+        "prediction_error_predicted_minus_actual_Celsius": -2.45014363127586,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2123_33516",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.4562852993926,
+        "actual_LST_Celsius_retrospective": 43.3696371640237,
+        "prediction_error_predicted_minus_actual_Celsius": -1.91335186463112,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2123_33517",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.6594752441079,
+        "actual_LST_Celsius_retrospective": 43.5185898546855,
+        "prediction_error_predicted_minus_actual_Celsius": -1.85911461057758,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2123_33518",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.754760293426,
+        "actual_LST_Celsius_retrospective": 43.191442087929,
+        "prediction_error_predicted_minus_actual_Celsius": -1.43668179450306,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2123_33519",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.4054601343313,
+        "actual_LST_Celsius_retrospective": 44.8779012459172,
+        "prediction_error_predicted_minus_actual_Celsius": -2.47244111158585,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2123_33520",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.5886907203704,
+        "actual_LST_Celsius_retrospective": 45.802894882538,
+        "prediction_error_predicted_minus_actual_Celsius": -3.21420416216755,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2123_33521",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.2927807208643,
+        "actual_LST_Celsius_retrospective": 44.4686180372781,
+        "prediction_error_predicted_minus_actual_Celsius": -2.17583731641388,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2123_33522",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 39.4894332779729,
+        "actual_LST_Celsius_retrospective": 40.7560832078107,
+        "prediction_error_predicted_minus_actual_Celsius": -1.26664992983776,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2123_33523",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 39.8985601552332,
+        "actual_LST_Celsius_retrospective": 40.3019525247289,
+        "prediction_error_predicted_minus_actual_Celsius": -0.403392369495627,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2123_33524",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.7334666216854,
+        "actual_LST_Celsius_retrospective": 41.7710412260355,
+        "prediction_error_predicted_minus_actual_Celsius": -1.03757460435016,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2123_33525",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 39.2421156800147,
+        "actual_LST_Celsius_retrospective": 40.0238238775148,
+        "prediction_error_predicted_minus_actual_Celsius": -0.781708197500109,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2123_33526",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 38.8735816035289,
+        "actual_LST_Celsius_retrospective": 39.5106104583081,
+        "prediction_error_predicted_minus_actual_Celsius": -0.637028854779189,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2123_33527",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 38.5514327672165,
+        "actual_LST_Celsius_retrospective": 39.7636903080474,
+        "prediction_error_predicted_minus_actual_Celsius": -1.21225754083083,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2123_33528",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.9962047661777,
+        "actual_LST_Celsius_retrospective": 41.9754633299409,
+        "prediction_error_predicted_minus_actual_Celsius": -0.979258563763167,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2123_33529",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 39.9030355636508,
+        "actual_LST_Celsius_retrospective": 42.5969886030803,
+        "prediction_error_predicted_minus_actual_Celsius": -2.69395303942949,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2124_33510",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.382573994917,
+        "actual_LST_Celsius_retrospective": 45.6522519285684,
+        "prediction_error_predicted_minus_actual_Celsius": -3.2696779336514,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2124_33511",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.6488392864693,
+        "actual_LST_Celsius_retrospective": 44.9324928847311,
+        "prediction_error_predicted_minus_actual_Celsius": -3.28365359826188,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2124_33512",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.5107784179572,
+        "actual_LST_Celsius_retrospective": 44.1892328919216,
+        "prediction_error_predicted_minus_actual_Celsius": -2.67845447396437,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2124_33513",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.6370839313775,
+        "actual_LST_Celsius_retrospective": 44.6922070369548,
+        "prediction_error_predicted_minus_actual_Celsius": -3.05512310557734,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2124_33514",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.4273612103184,
+        "actual_LST_Celsius_retrospective": 44.3538774925146,
+        "prediction_error_predicted_minus_actual_Celsius": -1.92651628219621,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2124_33515",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.3352215646843,
+        "actual_LST_Celsius_retrospective": 43.8907369780119,
+        "prediction_error_predicted_minus_actual_Celsius": -1.55551541332765,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2124_33516",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.254899663905,
+        "actual_LST_Celsius_retrospective": 44.6533598099965,
+        "prediction_error_predicted_minus_actual_Celsius": -2.39846014609148,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2124_33517",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.5886187727116,
+        "actual_LST_Celsius_retrospective": 44.3869013783358,
+        "prediction_error_predicted_minus_actual_Celsius": -2.79828260562417,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2124_33518",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.9085219574444,
+        "actual_LST_Celsius_retrospective": 44.0845615626182,
+        "prediction_error_predicted_minus_actual_Celsius": -2.17603960517371,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2124_33519",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.6104697907779,
+        "actual_LST_Celsius_retrospective": 45.5657342693665,
+        "prediction_error_predicted_minus_actual_Celsius": -2.95526447858862,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2124_33520",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 42.2529817549514,
+        "actual_LST_Celsius_retrospective": 44.6866165230596,
+        "prediction_error_predicted_minus_actual_Celsius": -2.43363476810821,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2124_33521",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 41.2742895773827,
+        "actual_LST_Celsius_retrospective": 42.3974486644942,
+        "prediction_error_predicted_minus_actual_Celsius": -1.12315908711158,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2124_33522",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 38.8798599751814,
+        "actual_LST_Celsius_retrospective": 39.9640852142947,
+        "prediction_error_predicted_minus_actual_Celsius": -1.08422523911329,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2124_33523",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 39.4437250522467,
+        "actual_LST_Celsius_retrospective": 39.5060756314608,
+        "prediction_error_predicted_minus_actual_Celsius": -0.0623505792141117,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2124_33524",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 39.2517917282217,
+        "actual_LST_Celsius_retrospective": 40.8026713574099,
+        "prediction_error_predicted_minus_actual_Celsius": -1.55087962918816,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2124_33525",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 39.5662419225571,
+        "actual_LST_Celsius_retrospective": 41.0764802420231,
+        "prediction_error_predicted_minus_actual_Celsius": -1.51023831946599,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2124_33526",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 40.1510401307603,
+        "actual_LST_Celsius_retrospective": 41.4452977241497,
+        "prediction_error_predicted_minus_actual_Celsius": -1.29425759338945,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2124_33527",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 39.0177605921393,
+        "actual_LST_Celsius_retrospective": 41.2964909035492,
+        "prediction_error_predicted_minus_actual_Celsius": -2.27873031140993,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2124_33528",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 39.482186668634,
+        "actual_LST_Celsius_retrospective": 41.9657480726637,
+        "prediction_error_predicted_minus_actual_Celsius": -2.48356140402966,
+        "availability_status": "available"
+      },
+      {
+        "grid_id": "G100_2124_33529",
+        "region_name": "Clement Town",
+        "predicted_LST_Celsius": 39.6187529890277,
+        "actual_LST_Celsius_retrospective": 42.474736540625,
+        "prediction_error_predicted_minus_actual_Celsius": -2.85598355159735,
+        "availability_status": "available"
+      }
+    ]
+  },
+  "metadata": {
+    "grid_join_key": "grid_id",
+    "geometry_included": false,
+    "test_data_included": false
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "status": "success",
+  "data": [
+    {
+      "region_name": "FRI",
+      "year": 2018,
+      "contributing_acquisitions": 10,
+      "mean_acquisition_grid_count": 303.1,
+      "mean_spatial_coverage_pct": 75.775,
+      "LST_Celsius_mean_equal_acquisition": 24.48967408367889,
+      "LST_Celsius_median_acquisition_mean": 20.74731022983743
+    },
+    {
+      "region_name": "FRI",
+      "year": 2019,
+      "contributing_acquisitions": 8,
+      "mean_acquisition_grid_count": 243.25,
+      "mean_spatial_coverage_pct": 60.8125,
+      "LST_Celsius_mean_equal_acquisition": 28.240882007331365,
+      "LST_Celsius_median_acquisition_mean": 25.805105807913446
+    },
+    {
+      "region_name": "FRI",
+      "year": 2020,
+      "contributing_acquisitions": 6,
+      "mean_acquisition_grid_count": 321.5,
+      "mean_spatial_coverage_pct": 80.375,
+      "LST_Celsius_mean_equal_acquisition": 26.525785616085304,
+      "LST_Celsius_median_acquisition_mean": 27.35684612629646
+    },
+    {
+      "region_name": "FRI",
+      "year": 2021,
+      "contributing_acquisitions": 11,
+      "mean_acquisition_grid_count": 280.90909090909093,
+      "mean_spatial_coverage_pct": 70.22727272727273,
+      "LST_Celsius_mean_equal_acquisition": 24.884362012626728,
+      "LST_Celsius_median_acquisition_mean": 24.413026029002403
+    },
+    {
+      "region_name": "FRI",
+      "year": 2022,
+      "contributing_acquisitions": 18,
+      "mean_acquisition_grid_count": 296.55555555555554,
+      "mean_spatial_coverage_pct": 74.13888888888889,
+      "LST_Celsius_mean_equal_acquisition": 26.642165280417196,
+      "LST_Celsius_median_acquisition_mean": 25.835254991668634
+    },
+    {
+      "region_name": "FRI",
+      "year": 2023,
+      "contributing_acquisitions": 16,
+      "mean_acquisition_grid_count": 308.25,
+      "mean_spatial_coverage_pct": 77.0625,
+      "LST_Celsius_mean_equal_acquisition": 26.19676803829823,
+      "LST_Celsius_median_acquisition_mean": 25.8915798351727
+    },
+    {
+      "region_name": "FRI",
+      "year": 2024,
+      "contributing_acquisitions": 16,
+      "mean_acquisition_grid_count": 289.3125,
+      "mean_spatial_coverage_pct": 72.328125,
+      "LST_Celsius_mean_equal_acquisition": 25.77789766980612,
+      "LST_Celsius_median_acquisition_mean": 23.768678332345768
+    },
+    {
+      "region_name": "FRI",
+      "year": 2025,
+      "contributing_acquisitions": 13,
+      "mean_acquisition_grid_count": 373.9230769230769,
+      "mean_spatial_coverage_pct": 93.48076923076923,
+      "LST_Celsius_mean_equal_acquisition": 24.11373826711353,
+      "LST_Celsius_median_acquisition_mean": 22.590053265277746
+    },
+    {
+      "region_name": "FRI",
+      "year": 2026,
+      "contributing_acquisitions": 7,
+      "mean_acquisition_grid_count": 252.42857142857142,
+      "mean_spatial_coverage_pct": 63.107142857142854,
+      "LST_Celsius_mean_equal_acquisition": 29.1071732916256,
+      "LST_Celsius_median_acquisition_mean": 27.280388884553986
+    }
+  ],
+  "metadata": {
+    "count": 9,
+    "dataset": "historical Landsat LST",
+    "frequency": "yearly",
+    "temperature_unit": "\u00b0C",
+    "cutoff_exclusive_utc": "2026-05-25T00:00:00Z"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "date": "2025-04-23",
+  "rows": 2400,
+  "unique_grid_ids": 2400,
+  "valid_rows_80pct": 2399,
+  "granule_counts": [
+    2
+  ],
+  "reference_comparison": {
+    "NDVI": {
+      "expected": 0.3498865693389711,
+      "actual": 0.3408083220123372,
+      "delta": -0.009078247326633926
+    },
+    "NDBI": {
+      "expected": -0.030915704748988037,
+      "actual": -0.031149812935989896,
+      "delta": -0.00023410818700185868
+    },
+    "NDWI": {
+      "expected": -0.3889401243433828,
+      "actual": -0.3732472440745205,
+      "delta": 0.01569288026886234
+    }
+  },
+  "source_file": "data\\interim\\reference\\s2_reference_v4\\reference_v4_20250423.csv",
+  "review_flag": false
+}

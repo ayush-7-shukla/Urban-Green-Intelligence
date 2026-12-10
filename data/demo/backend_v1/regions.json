@@ -1,0 +1,154 @@
+{
+  "status": "success",
+  "data": [
+    {
+      "region_name": "Clement Town",
+      "region_slug": "clement_town",
+      "region_id": 5,
+      "grid_cell_count": 400,
+      "center_latitude": 30.26538602786721,
+      "center_longitude": 78.00140704160599,
+      "center_bbox_wgs84": [
+        77.9912830854097,
+        30.256598583926216,
+        78.01152929114328,
+        30.27417314967528
+      ],
+      "geometry_bbox_wgs84": [
+        77.99088136740188,
+        30.256585497244316,
+        78.01225843436815,
+        30.275050151800883
+      ],
+      "nominal_study_area_km2": 4.0,
+      "authoritative_region_area_km2": 4.004022949259495,
+      "region_geojson": "geometry/regions/clement_town.geojson",
+      "geometry_export_status": "exported_authoritative"
+    },
+    {
+      "region_name": "Clock Tower",
+      "region_slug": "clock_tower",
+      "region_id": 2,
+      "grid_cell_count": 400,
+      "center_latitude": 30.324032357019004,
+      "center_longitude": 78.04224154746176,
+      "center_bbox_wgs84": [
+        78.03211429036999,
+        30.3152473559475,
+        78.05236709261153,
+        30.332817032814656
+      ],
+      "geometry_bbox_wgs84": [
+        78.03113246851899,
+        30.31517991142873,
+        78.05251676262849,
+        30.333643990693044
+      ],
+      "nominal_study_area_km2": 4.0,
+      "authoritative_region_area_km2": 4.004049342791875,
+      "region_geojson": "geometry/regions/clock_tower.geojson",
+      "geometry_export_status": "exported_authoritative"
+    },
+    {
+      "region_name": "FRI",
+      "region_slug": "fri",
+      "region_id": 1,
+      "grid_cell_count": 400,
+      "center_latitude": 30.34303039037378,
+      "center_longitude": 78.00527920906904,
+      "center_bbox_wgs84": [
+        77.9951469656146,
+        30.334242787078065,
+        78.01540973918017,
+        30.351817669984122
+      ],
+      "geometry_bbox_wgs84": [
+        77.99440629106736,
+        30.33353138746629,
+        78.01580077478032,
+        30.351996403512018
+      ],
+      "nominal_study_area_km2": 4.0,
+      "authoritative_region_area_km2": 4.004020402211522,
+      "region_geojson": "geometry/regions/fri.geojson",
+      "geometry_export_status": "exported_authoritative"
+    },
+    {
+      "region_name": "ISBT",
+      "region_slug": "isbt",
+      "region_id": 3,
+      "grid_cell_count": 400,
+      "center_latitude": 30.28874528955402,
+      "center_longitude": 77.99757869754397,
+      "center_bbox_wgs84": [
+        77.9874518628605,
+        30.27995746052984,
+        78.0077038235911,
+        30.2975327962379
+      ],
+      "geometry_bbox_wgs84": [
+        77.98728340619839,
+        30.279122134871734,
+        78.0086663267773,
+        30.297587650940457
+      ],
+      "nominal_study_area_km2": 4.0,
+      "authoritative_region_area_km2": 4.004018658552135,
+      "region_geojson": "geometry/regions/isbt.geojson",
+      "geometry_export_status": "exported_authoritative"
+    },
+    {
+      "region_name": "Rajpur",
+      "region_slug": "rajpur",
+      "region_id": 4,
+      "grid_cell_count": 400,
+      "center_latitude": 30.369865398149212,
+      "center_longitude": 78.07518294168278,
+      "center_bbox_wgs84": [
+        78.06505318772565,
+        30.36108238684012,
+        78.0853109795555,
+        30.37864808167037
+      ],
+      "geometry_bbox_wgs84": [
+        78.06488954600151,
+        30.360917905845632,
+        78.0862737064229,
+        30.379373089454226
+      ],
+      "nominal_study_area_km2": 4.0,
+      "authoritative_region_area_km2": 4.0040711778624996,
+      "region_geojson": "geometry/regions/rajpur.geojson",
+      "geometry_export_status": "exported_authoritative"
+    },
+    {
+      "region_name": "Rispana",
+      "region_slug": "rispana",
+      "region_id": 6,
+      "grid_cell_count": 400,
+      "center_latitude": 30.294620297423325,
+      "center_longitude": 78.05767464505938,
+      "center_bbox_wgs84": [
+        78.04755184140096,
+        30.285836496831518,
+        78.06779573920441,
+        30.303403772449794
+      ],
+      "geometry_bbox_wgs84": [
+        78.04655731884077,
+        30.2854558834672,
+        78.06792686632116,
+        30.303912761419813
+      ],
+      "nominal_study_area_km2": 4.0,
+      "authoritative_region_area_km2": 4.004062619626668,
+      "region_geojson": "geometry/regions/rispana.geojson",
+      "geometry_export_status": "exported_authoritative"
+    }
+  ],
+  "metadata": {
+    "count": 6,
+    "coordinate_order": "WGS84 longitude, latitude",
+    "measurement_crs": "EPSG:32644"
+  }
+}

@@ -1,0 +1,7 @@
+model_name,bias_pred_minus_actual_Celsius
+historical_climatology,-0.6115647849142309
+linear_regression,-2.404430430268805
+persistence,-8.547626016381797
+random_forest,-2.310036372706883
+ridge_regression,-2.4598766953099505
+xgboost,-1.9328448790086223

@@ -1,0 +1,4 @@
+year,candidate_rows,sentinel_available_at_after_issue,previous_LST_available_at_after_issue,rainfall_data_available_at_after_issue,weather_forecast_available_at_after_issue,previous_LST_after_issue,sentinel_acquisition_after_issue,forecast_valid_after_target,target_issue_horizon_mismatch,invalid_rainfall_window
+2024,65165,0,0,0,0,0,0,0,0,0
+2025,71832,0,0,0,0,0,0,0,0,0
+2026,74991,0,0,0,0,0,0,0,0,0

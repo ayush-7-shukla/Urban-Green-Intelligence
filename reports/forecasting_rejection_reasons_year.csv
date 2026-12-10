@@ -1,0 +1,12 @@
+year,reason,rows
+2024,archived_forecast_run_unavailable,29063
+2024,missing_forecast_air_temperature,29063
+2024,missing_forecast_solar_radiation,29063
+2024,missing_forecast_precipitation,29063
+2024,missing_forecast_cloud_cover,29063
+2024,missing_or_stale_previous_LST,8700
+2024,missing_or_stale_sentinel_indices,22
+2025,missing_or_stale_previous_LST,13338
+2025,missing_or_stale_sentinel_indices,15
+2026,missing_or_stale_previous_LST,14724
+2026,missing_or_stale_sentinel_indices,22

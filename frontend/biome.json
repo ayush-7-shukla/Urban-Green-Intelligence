@@ -1,0 +1,16 @@
+{
+  "$schema": "https://biomejs.dev/schemas/2.6.10/schema.json",
+  "linter": {
+    "enabled": true,
+    "rules": {
+      "preset": "none",
+      "correctness": {
+        "noUnusedImports": "error",
+        "noUnreachable": "error"
+      }
+    }
+  },
+  "formatter": {
+    "enabled": false
+  }
+}

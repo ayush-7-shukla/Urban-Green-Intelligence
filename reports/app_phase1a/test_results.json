@@ -1,0 +1,12 @@
+{
+  "command": ".venv/Scripts/python.exe -m pytest tests -q",
+  "passed": 82,
+  "failed": 0,
+  "skipped": 0,
+  "runtime_seconds": 23.13,
+  "exit_code": 0,
+  "earth_engine_accessed": false,
+  "local_geometry_integration": "PASS",
+  "scope": "Full project suite; Phase 1A includes fixture regressions and a test against the existing authoritative GeoJSON files. No Earth Engine requests were made.",
+  "summary_line": "82 passed in 23.13s"
+}

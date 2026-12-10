@@ -1,0 +1,7 @@
+{
+  "checks": 128,
+  "passed": 128,
+  "failed": [],
+  "test_rows_or_targets_parsed": false,
+  "locked_test_verification": "byte-level SHA-256 only"
+}

@@ -1,0 +1,36 @@
+{
+  "dataset_version": "1.0.0",
+  "mode": "Archived validation forecast demonstration",
+  "test_data_included": false,
+  "prediction_dataset": "forecasting/archived_validation_predictions.parquet",
+  "geometry": {
+    "regions": "geometry/study_regions.geojson",
+    "grid": "geometry/grid_100m.geojson",
+    "status": "geometry_export_complete"
+  },
+  "recommended_combination": {
+    "region": "Clement Town",
+    "target_acquisition_time_utc": "2026-05-17T05:17:34.218000+00:00",
+    "horizon_hours": 24,
+    "model": "ridge_regression",
+    "available_grid_cells": 400,
+    "coverage_pct": 100.0
+  },
+  "coverage_rows": 120468,
+  "models": [
+    "historical_climatology",
+    "persistence",
+    "linear_regression",
+    "ridge_regression",
+    "random_forest",
+    "xgboost"
+  ],
+  "model_analytics": "models/model_registry.json",
+  "caveats": {
+    "training": 21,
+    "validation": 7,
+    "live_forecast": false,
+    "final_test_used": false,
+    "test_date_cutoff": "exclusive before test date"
+  }
+}

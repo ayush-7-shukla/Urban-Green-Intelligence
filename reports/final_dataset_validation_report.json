@@ -1,0 +1,451 @@
+{
+  "counts": {
+    "60day_source_rows": 147706,
+    "final_60day_rows": 147706,
+    "32day_source_rows": 130509,
+    "fallback_source_rows": 35178
+  },
+  "quality": {
+    "rows": 147706,
+    "columns": 54,
+    "missing_by_column": {
+      "grid_id": 0,
+      "region_id": 0,
+      "region_name": 0,
+      "latitude": 0,
+      "longitude": 0,
+      "forecast_issue_time": 0,
+      "target_time": 0,
+      "forecast_horizon_hours": 0,
+      "month": 0,
+      "target_LST_Celsius": 0,
+      "target_source_image_ids": 0,
+      "target_valid_fraction": 0,
+      "target_satellite_acquisition_time": 0,
+      "NDVI": 0,
+      "NDBI": 0,
+      "NDWI": 0,
+      "sentinel_observation_time": 0,
+      "sentinel_available_at": 0,
+      "satellite_index_age_days": 0,
+      "previous_7day_rainfall": 0,
+      "rainfall_window_start_time": 0,
+      "rainfall_window_end_time": 0,
+      "rainfall_data_available_at": 0,
+      "elevation_m": 0,
+      "forecast_air_temperature": 0,
+      "forecast_solar_radiation": 0,
+      "forecast_precipitation": 0,
+      "forecast_cloud_cover": 0,
+      "weather_forecast_error": 147706,
+      "weather_model": 0,
+      "weather_forecast_initialization_time": 0,
+      "weather_forecast_available_at": 0,
+      "weather_forecast_valid_time": 0,
+      "weather_forecast_lead_hours": 0,
+      "weather_data_retrieved_at": 0,
+      "weather_location_latitude": 0,
+      "weather_location_longitude": 0,
+      "quality_pass": 0,
+      "rejection_reason": 147706,
+      "previous_LST_Celsius": 0,
+      "previous_LST_observation_time": 0,
+      "previous_LST_available_at": 0,
+      "LST_age_days": 0,
+      "target_year": 0,
+      "target_month": 0,
+      "target_season": 0,
+      "target_acquisition_time": 0,
+      "lagged_7day_rainfall_mm": 0,
+      "target_issue_interval_hours": 0,
+      "record_id": 0,
+      "previous_LST_age_limit_days": 0,
+      "target_label_available_at_estimated": 0,
+      "temporal_split": 0,
+      "year_split": 0
+    },
+    "missing_required_predictors_and_target": 0,
+    "infinite_by_numeric_column": {
+      "region_id": 0,
+      "latitude": 0,
+      "longitude": 0,
+      "forecast_horizon_hours": 0,
+      "month": 0,
+      "target_LST_Celsius": 0,
+      "target_valid_fraction": 0,
+      "NDVI": 0,
+      "NDBI": 0,
+      "NDWI": 0,
+      "satellite_index_age_days": 0,
+      "previous_7day_rainfall": 0,
+      "elevation_m": 0,
+      "forecast_air_temperature": 0,
+      "forecast_solar_radiation": 0,
+      "forecast_precipitation": 0,
+      "forecast_cloud_cover": 0,
+      "weather_forecast_lead_hours": 0,
+      "weather_location_latitude": 0,
+      "weather_location_longitude": 0,
+      "quality_pass": 0,
+      "previous_LST_Celsius": 0,
+      "LST_age_days": 0,
+      "target_year": 0,
+      "target_month": 0,
+      "lagged_7day_rainfall_mm": 0,
+      "target_issue_interval_hours": 0,
+      "previous_LST_age_limit_days": 0
+    },
+    "duplicate_forecasting_keys": 0,
+    "invalid_value_counts": {
+      "ndvi_outside_minus1_1": 0,
+      "ndbi_outside_minus1_1": 0,
+      "ndwi_outside_minus1_1": 0,
+      "negative_rainfall": 0,
+      "negative_forecast_precipitation": 0,
+      "negative_solar_radiation": 0,
+      "cloud_cover_outside_0_100": 0,
+      "bad_horizon": 0,
+      "bad_month": 0,
+      "bad_latitude": 0,
+      "bad_longitude": 0,
+      "bad_lst_age": 0
+    },
+    "temporal_leakage": {
+      "sentinel_acquisition_after_issue": 0,
+      "sentinel_estimated_availability_after_issue": 0,
+      "previous_lst_acquisition_after_issue": 0,
+      "previous_lst_estimated_availability_after_issue": 0,
+      "weather_initialization_after_issue": 0,
+      "weather_estimated_availability_after_issue": 0,
+      "weather_valid_after_target": 0,
+      "weather_valid_target_hour_mismatch_over_1h": 0,
+      "forecast_horizon_mismatch": 0,
+      "weather_lead_mismatch": 0,
+      "rainfall_availability_after_issue": 0,
+      "invalid_rainfall_window": 0,
+      "negative_satellite_index_age": 0,
+      "satellite_age_over_45_days": 0,
+      "previous_lst_age_mismatch": 0,
+      "target_in_predictor_allowlist": 0
+    }
+  },
+  "split_manifest": [
+    {
+      "split": "train",
+      "rows": 94829,
+      "target_dates": 21,
+      "regions": 6,
+      "horizons": [
+        24,
+        48,
+        72
+      ],
+      "first_target": "2024-11-03T05:18:24.748000+00:00",
+      "last_target": "2026-01-09T05:18:33.058000+00:00",
+      "earliest_issue": "2024-10-31T05:18:24.748000+00:00",
+      "latest_issue": "2026-01-08T05:18:33.058000+00:00",
+      "latest_estimated_label_available_at": "2026-01-16T00:33:07+00:00",
+      "records_by_target": 94829
+    },
+    {
+      "split": "validation",
+      "rows": 20078,
+      "target_dates": 7,
+      "regions": 6,
+      "horizons": [
+        24,
+        48,
+        72
+      ],
+      "first_target": "2026-01-25T05:18:33.033000+00:00",
+      "last_target": "2026-05-17T05:17:34.218000+00:00",
+      "earliest_issue": "2026-01-22T05:18:33.033000+00:00",
+      "latest_issue": "2026-05-16T05:17:34.218000+00:00",
+      "latest_estimated_label_available_at": "2026-05-22T03:53:57+00:00",
+      "records_by_target": 20078
+    },
+    {
+      "split": "test",
+      "rows": 32799,
+      "target_dates": 7,
+      "regions": 6,
+      "horizons": [
+        24,
+        48,
+        72
+      ],
+      "first_target": "2026-05-25T05:17:45.997000+00:00",
+      "last_target": "2026-11-25T05:18:36.057000+00:00",
+      "earliest_issue": "2026-05-22T05:17:45.997000+00:00",
+      "latest_issue": "2026-11-24T05:18:36.057000+00:00",
+      "latest_estimated_label_available_at": "2026-12-08T20:56:07+00:00",
+      "records_by_target": 32799
+    }
+  ],
+  "purged_target_dates": [],
+  "rejection_reason_incidences": {
+    "missing_or_stale_previous_LST": 36762,
+    "archived_forecast_run_unavailable": 29063,
+    "missing_forecast_air_temperature": 29063,
+    "missing_forecast_solar_radiation": 29063,
+    "missing_forecast_precipitation": 29063,
+    "missing_forecast_cloud_cover": 29063,
+    "missing_or_stale_sentinel_indices": 59
+  },
+  "target_month_season": [
+    {
+      "target_month": 1,
+      "target_season": "winter",
+      "rows": 20328,
+      "target_dates": 5
+    },
+    {
+      "target_month": 2,
+      "target_season": "winter",
+      "rows": 6333,
+      "target_dates": 2
+    },
+    {
+      "target_month": 3,
+      "target_season": "spring",
+      "rows": 15645,
+      "target_dates": 4
+    },
+    {
+      "target_month": 4,
+      "target_season": "spring",
+      "rows": 15387,
+      "target_dates": 3
+    },
+    {
+      "target_month": 5,
+      "target_season": "spring",
+      "rows": 19148,
+      "target_dates": 3
+    },
+    {
+      "target_month": 6,
+      "target_season": "summer",
+      "rows": 7200,
+      "target_dates": 1
+    },
+    {
+      "target_month": 10,
+      "target_season": "autumn",
+      "rows": 1454,
+      "target_dates": 1
+    },
+    {
+      "target_month": 11,
+      "target_season": "autumn",
+      "rows": 39219,
+      "target_dates": 11
+    },
+    {
+      "target_month": 12,
+      "target_season": "winter",
+      "rows": 22992,
+      "target_dates": 5
+    }
+  ],
+  "horizon_coverage": [
+    {
+      "forecast_horizon_hours": 24,
+      "rows": 50644,
+      "target_dates": 35,
+      "regions": 6
+    },
+    {
+      "forecast_horizon_hours": 48,
+      "rows": 48532,
+      "target_dates": 33,
+      "regions": 6
+    },
+    {
+      "forecast_horizon_hours": 72,
+      "rows": 48530,
+      "target_dates": 33,
+      "regions": 6
+    }
+  ],
+  "region_coverage": [
+    {
+      "region_name": "Clement Town",
+      "rows": 32504,
+      "grid_ids": 400,
+      "target_dates": 29
+    },
+    {
+      "region_name": "Clock Tower",
+      "rows": 26265,
+      "grid_ids": 400,
+      "target_dates": 28
+    },
+    {
+      "region_name": "FRI",
+      "rows": 26725,
+      "grid_ids": 400,
+      "target_dates": 31
+    },
+    {
+      "region_name": "ISBT",
+      "rows": 31090,
+      "grid_ids": 400,
+      "target_dates": 28
+    },
+    {
+      "region_name": "Rajpur",
+      "rows": 4259,
+      "grid_ids": 400,
+      "target_dates": 16
+    },
+    {
+      "region_name": "Rispana",
+      "rows": 26863,
+      "grid_ids": 400,
+      "target_dates": 28
+    }
+  ],
+  "label_availability_missing": 0,
+  "feature_allowlist_13": [
+    "NDVI",
+    "NDBI",
+    "NDWI",
+    "elevation_m",
+    "previous_LST_Celsius",
+    "LST_age_days",
+    "forecast_air_temperature",
+    "forecast_solar_radiation",
+    "forecast_precipitation",
+    "forecast_cloud_cover",
+    "lagged_7day_rainfall_mm",
+    "forecast_horizon_hours",
+    "weather_forecast_lead_hours"
+  ],
+  "feature_allowlist_15": [
+    "NDVI",
+    "NDBI",
+    "NDWI",
+    "elevation_m",
+    "previous_LST_Celsius",
+    "LST_age_days",
+    "satellite_index_age_days",
+    "forecast_air_temperature",
+    "forecast_solar_radiation",
+    "forecast_precipitation",
+    "forecast_cloud_cover",
+    "lagged_7day_rainfall_mm",
+    "month",
+    "forecast_horizon_hours",
+    "weather_forecast_lead_hours"
+  ],
+  "target": "target_LST_Celsius",
+  "outlier_diagnostics": {
+    "NDVI": {
+      "lower_fence": -0.22905590276887566,
+      "upper_fence": 0.8284971915341444,
+      "outside_fence_count": 2133
+    },
+    "NDBI": {
+      "lower_fence": -0.24696321961892104,
+      "upper_fence": 0.2022465585494862,
+      "outside_fence_count": 11322
+    },
+    "NDWI": {
+      "lower_fence": -0.7918919034141312,
+      "upper_fence": 0.1372187568825804,
+      "outside_fence_count": 512
+    },
+    "elevation_m": {
+      "lower_fence": 512.9374742447155,
+      "upper_fence": 759.8939382743117,
+      "outside_fence_count": 1811
+    },
+    "previous_LST_Celsius": {
+      "lower_fence": 6.1628811768467155,
+      "upper_fence": 42.447088247798895,
+      "outside_fence_count": 1026
+    },
+    "LST_age_days": {
+      "lower_fence": -8.500168148148143,
+      "upper_fence": 51.499973981481475,
+      "outside_fence_count": 3489
+    },
+    "satellite_index_age_days": {
+      "lower_fence": -3.0162269386574074,
+      "upper_fence": 12.985583940972223,
+      "outside_fence_count": 6037
+    },
+    "forecast_air_temperature": {
+      "lower_fence": 4.9,
+      "upper_fence": 37.699999999999996,
+      "outside_fence_count": 0
+    },
+    "forecast_solar_radiation": {
+      "lower_fence": 45.5,
+      "upper_fence": 1033.5,
+      "outside_fence_count": 0
+    },
+    "forecast_precipitation": {
+      "lower_fence": 0.0,
+      "upper_fence": 0.0,
+      "outside_fence_count": 0
+    },
+    "forecast_cloud_cover": {
+      "lower_fence": 0.0,
+      "upper_fence": 0.0,
+      "outside_fence_count": 19606
+    },
+    "lagged_7day_rainfall_mm": {
+      "lower_fence": -1.6500000000000001,
+      "upper_fence": 2.75,
+      "outside_fence_count": 26215
+    },
+    "forecast_horizon_hours": {
+      "lower_fence": -48.0,
+      "upper_fence": 144.0,
+      "outside_fence_count": 0
+    },
+    "weather_forecast_lead_hours": {
+      "lower_fence": -37.0,
+      "upper_fence": 155.0,
+      "outside_fence_count": 0
+    },
+    "target_LST_Celsius": {
+      "lower_fence": -2.1114586622363483,
+      "upper_fence": 54.1346330761459,
+      "outside_fence_count": 0
+    }
+  },
+  "automated_tests": {
+    "passed": 26,
+    "failed": 0,
+    "command": ".venv/Scripts/python.exe -m pytest -q --basetemp=.pytest_tmp -p no:cacheprovider"
+  },
+  "export_verification": {
+    "manifest_files_verified": 44,
+    "status": "PASS",
+    "errors": []
+  },
+  "source_value_review": {
+    "target_LST_Celsius_min": 12.21075990991325,
+    "target_LST_Celsius_max": 48.90857961881658,
+    "minimum_target_source": {
+      "image_id": "1_LC08_146039_20260109",
+      "grid_id": "G100_2105_33511",
+      "valid_fraction": 0.9749990729836856,
+      "LST_uncertainty_K": 1.489978308026031
+    },
+    "maximum_target_source": {
+      "image_id": "2_LC09_146039_20260525",
+      "grid_id": "G100_2154_33582",
+      "valid_fraction": 1.0,
+      "LST_uncertainty_K": 1.6264427427775845
+    },
+    "elevation_grid_rows": 2400,
+    "elevation_missing": 0,
+    "elevation_m_min": 587.6767895878526,
+    "elevation_m_max": 883.201665459812,
+    "extremes_removed": 0
+  }
+}

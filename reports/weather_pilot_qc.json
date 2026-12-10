@@ -1,0 +1,58 @@
+{
+  "model": [
+    "era5"
+  ],
+  "rows": 15264,
+  "regions": [
+    "Clement Town",
+    "Clock Tower",
+    "FRI",
+    "ISBT",
+    "Rajpur",
+    "Rispana"
+  ],
+  "start_utc": "2025-03-17 00:00:00+00:00",
+  "end_utc": "2025-06-30 23:00:00+00:00",
+  "hours_per_region": {
+    "Clement Town": 2544,
+    "Clock Tower": 2544,
+    "FRI": 2544,
+    "ISBT": 2544,
+    "Rajpur": 2544,
+    "Rispana": 2544
+  },
+  "missing_by_variable": {
+    "temperature_2m": 0,
+    "shortwave_radiation": 0,
+    "precipitation": 0,
+    "cloud_cover": 0
+  },
+  "min_max": {
+    "temperature_2m": [
+      9.9,
+      36.8
+    ],
+    "shortwave_radiation": [
+      0.0,
+      1013.0
+    ],
+    "precipitation": [
+      0.0,
+      5.6
+    ],
+    "cloud_cover": [
+      0.0,
+      100.0
+    ]
+  },
+  "requested_locations": 6,
+  "effective_model_grid_points": 1,
+  "effective_grid_coordinates": [
+    {
+      "weather_grid_latitude": 30.25,
+      "weather_grid_longitude": 78.0
+    }
+  ],
+  "expected_rows": 15264,
+  "quality_checks_passed": true
+}

@@ -1,0 +1,6 @@
+model_name,training_runtime_seconds,model_size_bytes,worker_limit
+persistence,0.00028360000578686595,0,1
+historical_climatology,3.4577190000127302,331339,1
+linear_regression,0.5551536999992095,2050,1
+random_forest,136.83305739999923,269827009,1
+xgboost,4.956969200007734,1957090,1

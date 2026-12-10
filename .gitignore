@@ -1,0 +1,59 @@
+# Local Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.pytest_tmp/
+.cache/
+.mplconfig/
+*.log
+*.tmp
+*.bak
+Thumbs.db
+.DS_Store
+
+# Frontend dependencies and generated production output
+frontend/node_modules/
+node_modules/
+frontend/dist/
+
+# Local secrets and authentication material
+.env
+.env.*
+!.env.example
+!.env.*.example
+*credentials*
+*token*
+*secret*
+service-account*.json
+google-credentials*.json
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Local database and checkpoint state
+*.sqlite
+*.sqlite3
+*.db
+checkpoints/**
+logs/**
+
+# Large/regenerable scientific sources and ML matrices. The complete files
+# remain in the separate verified local recovery backup.
+data/raw/**
+data/interim/**
+data/processed/**
+data/final/**
+data/predictions/**
+models/**/*.joblib
+models/**/*.pkl
+models/**/*.pickle
+models/**/*.model
+models/**/*.ubj
+models/**/*.onnx
+models/**/xgboost.json
+
+# Keep explicit empty placeholders where a generated folder is documented.
+!data/**/.gitkeep

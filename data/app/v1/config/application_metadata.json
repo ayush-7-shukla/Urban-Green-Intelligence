@@ -1,0 +1,34 @@
+{
+  "app_data_version": "1.0.0",
+  "application_mode": "Archived validation forecast demonstration",
+  "target": "clear-sky daytime Landsat land surface temperature",
+  "live_forecasts": false,
+  "test_included": false,
+  "limited_independent_acquisitions": {
+    "training": 21,
+    "validation": 7
+  },
+  "spatial_rows_correlated": true,
+  "multiple_horizons_share_targets": true,
+  "summer_monsoon_coverage_limited": true,
+  "weather_inputs_coarse_grid": true,
+  "previous_satellite_inputs_may_be_stale": true,
+  "source_availability_timestamps_estimated": true,
+  "spatial_coverage_varies_by_acquisition": true,
+  "final_test_evaluation_pending": true,
+  "historical_climatology_outperforms_ML_on_validation": true,
+  "human_heat_health_risk_validated": false,
+  "causal_vegetation_cooling_established": false,
+  "geometry_export_status": "geometry_export_complete",
+  "recommended_demo_combination": {
+    "region": "Clement Town",
+    "target_acquisition_time_utc": "2026-05-17T05:17:34.218000+00:00",
+    "horizon_hours": 24,
+    "model": "ridge_regression",
+    "available_grid_cells": 400,
+    "coverage_pct": 100.0
+  },
+  "strongest_overall_validation_method": "historical_climatology",
+  "recommended_experimental_ML_model": "ridge_regression",
+  "lowest_row_level_ML_validation_MAE": "xgboost"
+}

@@ -1,0 +1,64 @@
+{
+  "original_13_features": [
+    "NDVI",
+    "NDBI",
+    "NDWI",
+    "elevation_m",
+    "previous_LST_Celsius",
+    "LST_age_days",
+    "forecast_air_temperature",
+    "forecast_solar_radiation",
+    "forecast_precipitation",
+    "forecast_cloud_cover",
+    "lagged_7day_rainfall_mm",
+    "forecast_horizon_hours",
+    "weather_forecast_lead_hours"
+  ],
+  "candidate_15_features": [
+    "NDVI",
+    "NDBI",
+    "NDWI",
+    "elevation_m",
+    "previous_LST_Celsius",
+    "LST_age_days",
+    "satellite_index_age_days",
+    "forecast_air_temperature",
+    "forecast_solar_radiation",
+    "forecast_precipitation",
+    "forecast_cloud_cover",
+    "lagged_7day_rainfall_mm",
+    "month",
+    "forecast_horizon_hours",
+    "weather_forecast_lead_hours"
+  ],
+  "effective_13_features": [
+    "NDVI",
+    "NDBI",
+    "NDWI",
+    "elevation_m",
+    "previous_LST_Celsius",
+    "LST_age_days",
+    "satellite_index_age_days",
+    "forecast_air_temperature",
+    "forecast_solar_radiation",
+    "forecast_cloud_cover",
+    "lagged_7day_rainfall_mm",
+    "month",
+    "forecast_horizon_hours"
+  ],
+  "target": "target_LST_Celsius",
+  "identifier_columns_excluded": [
+    "record_id",
+    "grid_id",
+    "region_id",
+    "region_name",
+    "latitude",
+    "longitude"
+  ],
+  "excluded_constant": [
+    "forecast_precipitation"
+  ],
+  "excluded_redundant": [
+    "weather_forecast_lead_hours"
+  ]
+}

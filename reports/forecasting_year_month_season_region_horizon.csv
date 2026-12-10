@@ -1,0 +1,364 @@
+year,month,season,region_name,forecast_horizon_hours,candidate_rows,accepted_rows,accepted_unique_grid_ids,independent_target_times
+2024,3,spring,Clement Town,24,400,0,0,1
+2024,3,spring,Clock Tower,24,400,0,0,1
+2024,3,spring,FRI,24,400,0,0,1
+2024,3,spring,ISBT,24,400,0,0,1
+2024,3,spring,Rajpur,24,90,0,0,1
+2024,3,spring,Rispana,24,400,0,0,1
+2024,4,spring,Clement Town,24,800,0,0,2
+2024,4,spring,Clement Town,48,800,0,0,2
+2024,4,spring,Clement Town,72,800,0,0,2
+2024,4,spring,Clock Tower,24,810,0,0,3
+2024,4,spring,Clock Tower,48,810,0,0,3
+2024,4,spring,Clock Tower,72,810,0,0,3
+2024,4,spring,FRI,24,969,0,0,3
+2024,4,spring,FRI,48,969,0,0,3
+2024,4,spring,FRI,72,969,0,0,3
+2024,4,spring,ISBT,24,800,0,0,2
+2024,4,spring,ISBT,48,800,0,0,2
+2024,4,spring,ISBT,72,800,0,0,2
+2024,4,spring,Rajpur,24,12,0,0,3
+2024,4,spring,Rajpur,48,12,0,0,3
+2024,4,spring,Rajpur,72,12,0,0,3
+2024,4,spring,Rispana,24,800,0,0,2
+2024,4,spring,Rispana,48,800,0,0,2
+2024,4,spring,Rispana,72,800,0,0,2
+2024,5,spring,Clement Town,24,400,0,0,1
+2024,5,spring,Clement Town,48,400,0,0,1
+2024,5,spring,Clement Town,72,400,0,0,1
+2024,5,spring,Clock Tower,24,400,0,0,1
+2024,5,spring,Clock Tower,48,400,0,0,1
+2024,5,spring,Clock Tower,72,400,0,0,1
+2024,5,spring,FRI,24,400,0,0,1
+2024,5,spring,FRI,48,400,0,0,1
+2024,5,spring,FRI,72,400,0,0,1
+2024,5,spring,ISBT,24,400,0,0,1
+2024,5,spring,ISBT,48,400,0,0,1
+2024,5,spring,ISBT,72,400,0,0,1
+2024,5,spring,Rajpur,24,400,0,0,1
+2024,5,spring,Rajpur,48,400,0,0,1
+2024,5,spring,Rajpur,72,400,0,0,1
+2024,5,spring,Rispana,24,400,0,0,1
+2024,5,spring,Rispana,48,400,0,0,1
+2024,5,spring,Rispana,72,400,0,0,1
+2024,6,summer,Clement Town,24,400,0,0,1
+2024,6,summer,Clement Town,48,400,0,0,1
+2024,6,summer,Clement Town,72,400,0,0,1
+2024,6,summer,Clock Tower,24,400,0,0,1
+2024,6,summer,Clock Tower,48,400,0,0,1
+2024,6,summer,Clock Tower,72,400,0,0,1
+2024,6,summer,FRI,24,400,0,0,1
+2024,6,summer,FRI,48,400,0,0,1
+2024,6,summer,FRI,72,400,0,0,1
+2024,6,summer,ISBT,24,400,0,0,1
+2024,6,summer,ISBT,48,400,0,0,1
+2024,6,summer,ISBT,72,400,0,0,1
+2024,6,summer,Rajpur,24,400,0,0,1
+2024,6,summer,Rajpur,48,400,0,0,1
+2024,6,summer,Rajpur,72,400,0,0,1
+2024,6,summer,Rispana,24,400,0,0,1
+2024,6,summer,Rispana,48,400,0,0,1
+2024,6,summer,Rispana,72,400,0,0,1
+2024,10,autumn,Clement Town,24,398,0,0,1
+2024,10,autumn,Clement Town,48,398,0,0,1
+2024,10,autumn,Clement Town,72,398,0,0,1
+2024,10,autumn,ISBT,24,264,0,0,1
+2024,10,autumn,ISBT,48,264,0,0,1
+2024,10,autumn,ISBT,72,264,0,0,1
+2024,10,autumn,Rispana,24,227,0,0,1
+2024,10,autumn,Rispana,48,227,0,0,1
+2024,10,autumn,Rispana,72,227,0,0,1
+2024,11,autumn,Clement Town,24,1598,1596,400,4
+2024,11,autumn,Clement Town,48,1598,1596,400,4
+2024,11,autumn,Clement Town,72,1598,1595,400,4
+2024,11,autumn,Clock Tower,24,1261,800,400,4
+2024,11,autumn,Clock Tower,48,1261,800,400,4
+2024,11,autumn,Clock Tower,72,1261,800,400,4
+2024,11,autumn,FRI,24,1182,782,398,3
+2024,11,autumn,FRI,48,1182,782,398,3
+2024,11,autumn,FRI,72,1182,782,398,3
+2024,11,autumn,ISBT,24,1589,1328,400,4
+2024,11,autumn,ISBT,48,1589,1328,400,4
+2024,11,autumn,ISBT,72,1589,1328,400,4
+2024,11,autumn,Rajpur,24,19,1,1,2
+2024,11,autumn,Rajpur,48,19,1,1,2
+2024,11,autumn,Rajpur,72,19,1,1,2
+2024,11,autumn,Rispana,24,1597,1254,400,4
+2024,11,autumn,Rispana,48,1597,1254,400,4
+2024,11,autumn,Rispana,72,1597,1254,400,4
+2024,12,winter,Clement Town,24,800,800,400,2
+2024,12,winter,Clement Town,48,800,800,400,2
+2024,12,winter,Clement Town,72,800,800,400,2
+2024,12,winter,Clock Tower,24,800,800,400,2
+2024,12,winter,Clock Tower,48,800,800,400,2
+2024,12,winter,Clock Tower,72,800,800,400,2
+2024,12,winter,FRI,24,685,685,386,3
+2024,12,winter,FRI,48,685,685,386,3
+2024,12,winter,FRI,72,685,685,386,3
+2024,12,winter,ISBT,24,800,800,400,2
+2024,12,winter,ISBT,48,800,800,400,2
+2024,12,winter,ISBT,72,800,800,400,2
+2024,12,winter,Rajpur,24,14,14,12,2
+2024,12,winter,Rajpur,48,14,14,12,2
+2024,12,winter,Rajpur,72,14,14,12,2
+2024,12,winter,Rispana,24,800,800,400,2
+2024,12,winter,Rispana,48,800,800,400,2
+2024,12,winter,Rispana,72,800,800,400,2
+2025,1,winter,Clement Town,24,800,800,400,2
+2025,1,winter,Clement Town,48,800,800,400,2
+2025,1,winter,Clement Town,72,800,800,400,2
+2025,1,winter,Clock Tower,24,800,800,400,2
+2025,1,winter,Clock Tower,48,800,800,400,2
+2025,1,winter,Clock Tower,72,800,800,400,2
+2025,1,winter,FRI,24,800,794,398,2
+2025,1,winter,FRI,48,800,794,398,2
+2025,1,winter,FRI,72,800,794,398,2
+2025,1,winter,ISBT,24,800,800,400,2
+2025,1,winter,ISBT,48,800,800,400,2
+2025,1,winter,ISBT,72,800,800,400,2
+2025,1,winter,Rajpur,24,504,257,240,2
+2025,1,winter,Rajpur,48,504,257,240,2
+2025,1,winter,Rajpur,72,504,257,240,2
+2025,1,winter,Rispana,24,800,800,400,2
+2025,1,winter,Rispana,48,800,800,400,2
+2025,1,winter,Rispana,72,800,800,400,2
+2025,2,winter,Clement Town,24,400,400,400,1
+2025,2,winter,Clement Town,48,400,400,400,1
+2025,2,winter,Clement Town,72,400,400,400,1
+2025,2,winter,Clock Tower,24,400,400,400,1
+2025,2,winter,Clock Tower,48,400,400,400,1
+2025,2,winter,Clock Tower,72,400,400,400,1
+2025,2,winter,FRI,24,371,371,371,1
+2025,2,winter,FRI,48,371,371,371,1
+2025,2,winter,FRI,72,371,371,371,1
+2025,2,winter,ISBT,24,400,400,400,1
+2025,2,winter,ISBT,48,400,400,400,1
+2025,2,winter,ISBT,72,400,400,400,1
+2025,2,winter,Rispana,24,400,400,400,1
+2025,2,winter,Rispana,48,400,400,400,1
+2025,2,winter,Rispana,72,400,400,400,1
+2025,3,spring,Clement Town,24,800,800,400,2
+2025,3,spring,Clement Town,48,800,800,400,2
+2025,3,spring,Clement Town,72,800,800,400,2
+2025,3,spring,Clock Tower,24,800,800,400,2
+2025,3,spring,Clock Tower,48,800,800,400,2
+2025,3,spring,Clock Tower,72,800,800,400,2
+2025,3,spring,FRI,24,744,744,379,2
+2025,3,spring,FRI,48,744,744,379,2
+2025,3,spring,FRI,72,744,744,379,2
+2025,3,spring,ISBT,24,800,800,400,2
+2025,3,spring,ISBT,48,800,800,400,2
+2025,3,spring,ISBT,72,800,800,400,2
+2025,3,spring,Rajpur,24,10,10,10,1
+2025,3,spring,Rajpur,48,10,10,10,1
+2025,3,spring,Rajpur,72,10,10,10,1
+2025,3,spring,Rispana,24,800,800,400,2
+2025,3,spring,Rispana,48,800,800,400,2
+2025,3,spring,Rispana,72,800,800,400,2
+2025,4,spring,Clement Town,24,400,400,400,1
+2025,4,spring,Clement Town,48,400,400,400,1
+2025,4,spring,Clement Town,72,400,400,400,1
+2025,4,spring,Clock Tower,24,390,390,390,1
+2025,4,spring,Clock Tower,48,390,390,390,1
+2025,4,spring,Clock Tower,72,390,390,390,1
+2025,4,spring,FRI,24,379,379,379,1
+2025,4,spring,FRI,48,379,379,379,1
+2025,4,spring,FRI,72,379,379,379,1
+2025,4,spring,ISBT,24,400,400,400,1
+2025,4,spring,ISBT,48,400,400,400,1
+2025,4,spring,ISBT,72,400,400,400,1
+2025,4,spring,Rajpur,24,95,0,0,1
+2025,4,spring,Rajpur,48,95,0,0,1
+2025,4,spring,Rajpur,72,95,0,0,1
+2025,4,spring,Rispana,24,400,400,400,1
+2025,4,spring,Rispana,48,400,400,400,1
+2025,4,spring,Rispana,72,400,400,400,1
+2025,5,spring,Clement Town,24,400,400,400,1
+2025,5,spring,Clement Town,48,400,400,400,1
+2025,5,spring,Clement Town,72,400,400,400,1
+2025,5,spring,Clock Tower,24,388,388,388,1
+2025,5,spring,Clock Tower,48,388,388,388,1
+2025,5,spring,Clock Tower,72,388,388,388,1
+2025,5,spring,FRI,24,332,332,332,1
+2025,5,spring,FRI,48,332,332,332,1
+2025,5,spring,FRI,72,332,332,332,1
+2025,5,spring,ISBT,24,400,400,400,1
+2025,5,spring,ISBT,48,400,400,400,1
+2025,5,spring,ISBT,72,400,400,400,1
+2025,5,spring,Rispana,24,400,400,400,1
+2025,5,spring,Rispana,48,400,400,400,1
+2025,5,spring,Rispana,72,400,400,400,1
+2025,10,autumn,FRI,24,305,0,0,1
+2025,10,autumn,FRI,48,305,0,0,1
+2025,10,autumn,FRI,72,305,0,0,1
+2025,10,autumn,Rajpur,24,22,0,0,1
+2025,10,autumn,Rajpur,48,22,0,0,1
+2025,10,autumn,Rajpur,72,22,0,0,1
+2025,11,autumn,Clement Town,24,1198,398,398,3
+2025,11,autumn,Clement Town,48,1198,398,398,3
+2025,11,autumn,Clement Town,72,1198,398,398,3
+2025,11,autumn,Clock Tower,24,845,45,45,3
+2025,11,autumn,Clock Tower,48,845,45,45,3
+2025,11,autumn,Clock Tower,72,845,45,45,3
+2025,11,autumn,FRI,24,1165,993,384,3
+2025,11,autumn,FRI,48,1165,689,384,3
+2025,11,autumn,FRI,72,1165,689,384,3
+2025,11,autumn,ISBT,24,1200,400,400,3
+2025,11,autumn,ISBT,48,1200,400,400,3
+2025,11,autumn,ISBT,72,1200,400,400,3
+2025,11,autumn,Rajpur,24,231,42,22,3
+2025,11,autumn,Rajpur,48,231,25,22,3
+2025,11,autumn,Rajpur,72,231,25,22,3
+2025,11,autumn,Rispana,24,800,0,0,2
+2025,11,autumn,Rispana,48,800,0,0,2
+2025,11,autumn,Rispana,72,800,0,0,2
+2025,12,winter,Clement Town,24,673,673,400,2
+2025,12,winter,Clement Town,48,673,673,400,2
+2025,12,winter,Clement Town,72,673,673,400,2
+2025,12,winter,Clock Tower,24,788,788,400,2
+2025,12,winter,Clock Tower,48,788,788,400,2
+2025,12,winter,Clock Tower,72,788,788,400,2
+2025,12,winter,FRI,24,765,765,392,2
+2025,12,winter,FRI,48,765,765,392,2
+2025,12,winter,FRI,72,765,765,392,2
+2025,12,winter,ISBT,24,800,800,400,2
+2025,12,winter,ISBT,48,800,800,400,2
+2025,12,winter,ISBT,72,800,800,400,2
+2025,12,winter,Rajpur,24,5,5,3,2
+2025,12,winter,Rajpur,48,5,5,3,2
+2025,12,winter,Rajpur,72,5,5,3,2
+2025,12,winter,Rispana,24,734,734,400,2
+2025,12,winter,Rispana,48,734,734,400,2
+2025,12,winter,Rispana,72,734,734,400,2
+2026,1,winter,Clement Town,24,839,839,400,3
+2026,1,winter,Clement Town,48,839,839,400,3
+2026,1,winter,Clement Town,72,839,839,400,3
+2026,1,winter,Clock Tower,24,400,400,400,1
+2026,1,winter,Clock Tower,48,400,400,400,1
+2026,1,winter,Clock Tower,72,400,400,400,1
+2026,1,winter,FRI,24,386,384,384,1
+2026,1,winter,FRI,48,386,384,384,1
+2026,1,winter,FRI,72,386,384,384,1
+2026,1,winter,ISBT,24,502,502,400,2
+2026,1,winter,ISBT,48,502,502,400,2
+2026,1,winter,ISBT,72,502,502,400,2
+2026,1,winter,Rispana,24,400,400,400,1
+2026,1,winter,Rispana,48,400,400,400,1
+2026,1,winter,Rispana,72,400,400,400,1
+2026,2,winter,Clock Tower,24,95,95,95,1
+2026,2,winter,Clock Tower,48,95,95,95,1
+2026,2,winter,Clock Tower,72,95,95,95,1
+2026,2,winter,FRI,24,13,13,13,1
+2026,2,winter,FRI,48,13,13,13,1
+2026,2,winter,FRI,72,13,13,13,1
+2026,2,winter,Rispana,24,32,32,32,1
+2026,2,winter,Rispana,48,32,32,32,1
+2026,2,winter,Rispana,72,32,32,32,1
+2026,3,spring,Clement Town,24,400,400,400,1
+2026,3,spring,Clement Town,48,400,400,400,1
+2026,3,spring,Clement Town,72,400,400,400,1
+2026,3,spring,Clock Tower,24,272,215,192,2
+2026,3,spring,Clock Tower,48,272,215,192,2
+2026,3,spring,Clock Tower,72,272,215,192,2
+2026,3,spring,FRI,24,223,25,13,2
+2026,3,spring,FRI,48,223,25,13,2
+2026,3,spring,FRI,72,223,25,13,2
+2026,3,spring,ISBT,24,400,400,400,1
+2026,3,spring,ISBT,48,400,400,400,1
+2026,3,spring,ISBT,72,400,400,400,1
+2026,3,spring,Rajpur,24,210,0,0,1
+2026,3,spring,Rajpur,48,210,0,0,1
+2026,3,spring,Rajpur,72,210,0,0,1
+2026,3,spring,Rispana,24,221,221,220,2
+2026,3,spring,Rispana,48,221,221,220,2
+2026,3,spring,Rispana,72,221,221,220,2
+2026,4,spring,Clement Town,24,800,798,399,2
+2026,4,spring,Clement Town,48,800,798,399,2
+2026,4,spring,Clement Town,72,800,798,399,2
+2026,4,spring,Clock Tower,24,788,500,250,2
+2026,4,spring,Clock Tower,48,788,500,250,2
+2026,4,spring,Clock Tower,72,788,500,250,2
+2026,4,spring,FRI,24,761,410,211,2
+2026,4,spring,FRI,48,761,410,211,2
+2026,4,spring,FRI,72,761,410,211,2
+2026,4,spring,ISBT,24,800,800,400,2
+2026,4,spring,ISBT,48,800,800,400,2
+2026,4,spring,ISBT,72,800,800,400,2
+2026,4,spring,Rajpur,24,400,210,210,1
+2026,4,spring,Rajpur,48,400,210,210,1
+2026,4,spring,Rajpur,72,400,210,210,1
+2026,4,spring,Rispana,24,800,442,221,2
+2026,4,spring,Rispana,48,800,442,221,2
+2026,4,spring,Rispana,72,800,442,221,2
+2026,5,spring,Clement Town,24,800,800,400,2
+2026,5,spring,Clement Town,48,800,800,400,2
+2026,5,spring,Clement Town,72,800,799,400,2
+2026,5,spring,Clock Tower,24,800,800,400,2
+2026,5,spring,Clock Tower,48,800,800,400,2
+2026,5,spring,Clock Tower,72,800,800,400,2
+2026,5,spring,FRI,24,784,784,400,2
+2026,5,spring,FRI,48,784,784,400,2
+2026,5,spring,FRI,72,784,784,400,2
+2026,5,spring,ISBT,24,800,800,400,2
+2026,5,spring,ISBT,48,800,800,400,2
+2026,5,spring,ISBT,72,800,800,400,2
+2026,5,spring,Rajpur,24,479,479,400,2
+2026,5,spring,Rajpur,48,479,479,400,2
+2026,5,spring,Rajpur,72,479,479,400,2
+2026,5,spring,Rispana,24,800,800,400,2
+2026,5,spring,Rispana,48,800,800,400,2
+2026,5,spring,Rispana,72,800,800,400,2
+2026,6,summer,Clement Town,24,400,400,400,1
+2026,6,summer,Clement Town,48,400,400,400,1
+2026,6,summer,Clement Town,72,400,400,400,1
+2026,6,summer,Clock Tower,24,400,400,400,1
+2026,6,summer,Clock Tower,48,400,400,400,1
+2026,6,summer,Clock Tower,72,400,400,400,1
+2026,6,summer,FRI,24,400,400,400,1
+2026,6,summer,FRI,48,400,400,400,1
+2026,6,summer,FRI,72,400,400,400,1
+2026,6,summer,ISBT,24,400,400,400,1
+2026,6,summer,ISBT,48,400,400,400,1
+2026,6,summer,ISBT,72,400,400,400,1
+2026,6,summer,Rajpur,24,400,400,400,1
+2026,6,summer,Rajpur,48,400,400,400,1
+2026,6,summer,Rajpur,72,400,400,400,1
+2026,6,summer,Rispana,24,400,400,400,1
+2026,6,summer,Rispana,48,400,400,400,1
+2026,6,summer,Rispana,72,400,400,400,1
+2026,10,autumn,Clement Town,24,800,400,400,2
+2026,10,autumn,Clement Town,48,800,0,0,2
+2026,10,autumn,Clement Town,72,800,0,0,2
+2026,10,autumn,Clock Tower,24,629,229,229,2
+2026,10,autumn,Clock Tower,48,629,0,0,2
+2026,10,autumn,Clock Tower,72,629,0,0,2
+2026,10,autumn,FRI,24,425,25,25,2
+2026,10,autumn,FRI,48,425,0,0,2
+2026,10,autumn,FRI,72,425,0,0,2
+2026,10,autumn,ISBT,24,800,400,400,2
+2026,10,autumn,ISBT,48,800,0,0,2
+2026,10,autumn,ISBT,72,800,0,0,2
+2026,10,autumn,Rajpur,24,51,0,0,1
+2026,10,autumn,Rajpur,48,51,0,0,1
+2026,10,autumn,Rajpur,72,51,0,0,1
+2026,10,autumn,Rispana,24,800,400,400,2
+2026,10,autumn,Rispana,48,800,0,0,2
+2026,10,autumn,Rispana,72,800,0,0,2
+2026,11,autumn,Clement Town,24,1198,1198,400,3
+2026,11,autumn,Clement Town,48,1198,1198,400,3
+2026,11,autumn,Clement Town,72,1198,1198,400,3
+2026,11,autumn,Clock Tower,24,1155,1155,400,4
+2026,11,autumn,Clock Tower,48,1155,1009,400,4
+2026,11,autumn,Clock Tower,72,1155,1009,400,4
+2026,11,autumn,FRI,24,1369,1369,395,4
+2026,11,autumn,FRI,48,1369,1178,395,4
+2026,11,autumn,FRI,72,1369,1178,395,4
+2026,11,autumn,ISBT,24,1200,1200,400,3
+2026,11,autumn,ISBT,48,1200,1200,400,3
+2026,11,autumn,ISBT,72,1200,1200,400,3
+2026,11,autumn,Rajpur,24,27,13,13,1
+2026,11,autumn,Rajpur,48,27,13,13,1
+2026,11,autumn,Rajpur,72,27,13,13,1
+2026,11,autumn,Rispana,24,938,938,400,3
+2026,11,autumn,Rispana,48,938,938,400,3
+2026,11,autumn,Rispana,72,938,938,400,3

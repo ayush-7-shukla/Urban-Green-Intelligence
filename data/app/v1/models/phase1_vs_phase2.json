@@ -1,0 +1,89 @@
+{
+  "results": [
+    {
+      "model_name": "linear_regression",
+      "phase1_MAE_Celsius": 2.6614017453476837,
+      "phase2_MAE_Celsius": 2.53415665534405,
+      "absolute_MAE_improvement_Celsius": 0.1272450900036337,
+      "percentage_MAE_improvement": 4.781130478555784,
+      "phase2_RMSE_Celsius": 2.879117318423334,
+      "phase2_R2": 0.7908267614210132,
+      "phase1_RMSE_Celsius": 3.0453713309453128,
+      "phase1_R2": 0.7659719538998901,
+      "phase2_bias_Celsius": -2.404430430268805,
+      "phase2_acquisition_balanced_MAE_Celsius": 2.0986696837751215,
+      "climatology_skill": -0.5123075958408756
+    },
+    {
+      "model_name": "ridge_regression",
+      "phase1_MAE_Celsius": null,
+      "phase2_MAE_Celsius": 2.592086548889786,
+      "absolute_MAE_improvement_Celsius": null,
+      "percentage_MAE_improvement": null,
+      "phase2_RMSE_Celsius": 2.93472262809857,
+      "phase2_R2": 0.782669080166811,
+      "phase1_RMSE_Celsius": null,
+      "phase1_R2": null,
+      "phase2_bias_Celsius": -2.4598766953099505,
+      "phase2_acquisition_balanced_MAE_Celsius": 2.138664681299277,
+      "climatology_skill": -0.5468783939210662
+    },
+    {
+      "model_name": "random_forest",
+      "phase1_MAE_Celsius": 3.7252248694514334,
+      "phase2_MAE_Celsius": 2.9659203342209928,
+      "absolute_MAE_improvement_Celsius": 0.7593045352304406,
+      "percentage_MAE_improvement": 20.382783908082676,
+      "phase2_RMSE_Celsius": 3.677606083051818,
+      "phase2_R2": 0.6587145173685338,
+      "phase1_RMSE_Celsius": 4.543587669732168,
+      "phase1_R2": 0.47906297999910796,
+      "phase2_bias_Celsius": -2.310036372706883,
+      "phase2_acquisition_balanced_MAE_Celsius": 2.3542730257369215,
+      "climatology_skill": -0.7699710239469617
+    },
+    {
+      "model_name": "xgboost",
+      "phase1_MAE_Celsius": 2.455235522259788,
+      "phase2_MAE_Celsius": 2.4552355222597884,
+      "absolute_MAE_improvement_Celsius": -4.440892098500626e-16,
+      "percentage_MAE_improvement": -1.808743828540428e-14,
+      "phase2_RMSE_Celsius": 3.100322514833532,
+      "phase2_R2": 0.7574500747358919,
+      "phase1_RMSE_Celsius": 3.100322514833532,
+      "phase1_R2": 0.7574500747358919,
+      "phase2_bias_Celsius": -1.9328448790086223,
+      "phase2_acquisition_balanced_MAE_Celsius": 2.3723540309858184,
+      "climatology_skill": -0.4652098646157736
+    },
+    {
+      "model_name": "persistence",
+      "phase1_MAE_Celsius": 8.54980810154546,
+      "phase2_MAE_Celsius": 8.549808101545459,
+      "absolute_MAE_improvement_Celsius": 1.7763568394002505e-15,
+      "percentage_MAE_improvement": 2.0776569699607138e-14,
+      "phase2_RMSE_Celsius": 9.592357533240959,
+      "phase2_R2": -1.3218711333625528,
+      "phase1_RMSE_Celsius": 9.59235753324096,
+      "phase1_R2": -1.3218711333625528,
+      "phase2_bias_Celsius": -8.547626016381797,
+      "phase2_acquisition_balanced_MAE_Celsius": 7.257950820023784,
+      "climatology_skill": -4.102265366145495
+    },
+    {
+      "model_name": "historical_climatology",
+      "phase1_MAE_Celsius": 1.6756886378891749,
+      "phase2_MAE_Celsius": 1.675688637889175,
+      "absolute_MAE_improvement_Celsius": -2.220446049250313e-16,
+      "percentage_MAE_improvement": -1.3250946500701683e-14,
+      "phase2_RMSE_Celsius": 1.913285688428852,
+      "phase2_R2": 0.9076265758373366,
+      "phase1_RMSE_Celsius": 1.913285688428852,
+      "phase1_R2": 0.9076265758373366,
+      "phase2_bias_Celsius": -0.6115647849142309,
+      "phase2_acquisition_balanced_MAE_Celsius": 1.5436163753597694,
+      "climatology_skill": 0.0
+    }
+  ],
+  "interpretation": "Positive MAE improvement means Phase 2 error decreased. R² is not percentage accuracy."
+}

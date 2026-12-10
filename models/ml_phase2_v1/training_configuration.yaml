@@ -1,0 +1,160 @@
+config:
+  phase: ml_phase2_direct_model_optimization
+  dataset_version: 1.0.0
+  random_seed: 42
+  cpu_workers: 1
+  execution_mode: sequential
+  tuning_budget_minutes: 90
+  soft_execution_budget_hours: 3
+  memory:
+    minimum_free_ram_gb_before_fit: 0.25
+    free_ram_gb_at_initial_preflight: 0.63
+    behavior: sequential_fit_and_release_model_after_each_fold
+  input_paths:
+    train_features: data/final/splits/UGI_Train.parquet
+    validation_features: data/final/splits/UGI_Validation.parquet
+    train_metadata: data/final/metadata/UGI_Train_Metadata.csv
+    validation_metadata: data/final/metadata/UGI_Validation_Metadata.csv
+    dataset_manifest: data/final/DATASET_MANIFEST.json
+  test_lock: &id001
+    enabled: true
+    parse_test_features: false
+    parse_test_targets: false
+    predict_test: false
+    evaluate_test: false
+    integrity_mode: streaming_sha256_only
+  temporal_validation:
+    method: expanding_window_by_target_acquisition
+    acquisition_block_boundaries:
+    - - 9
+      - 13
+    - - 13
+      - 17
+    - - 17
+      - 21
+    label_availability_buffer_hours: 24
+    sensitivity_buffers_hours:
+    - 24
+    - 48
+    - 72
+    external_validation_for_search: false
+  features:
+    F13:
+      encoding: verified_month_integer
+      names:
+      - NDVI
+      - NDBI
+      - NDWI
+      - elevation_m
+      - previous_LST_Celsius
+      - LST_age_days
+      - satellite_index_age_days
+      - forecast_air_temperature
+      - forecast_solar_radiation
+      - forecast_cloud_cover
+      - lagged_7day_rainfall_mm
+      - month
+      - forecast_horizon_hours
+    F14:
+      encoding: target_local_month_sin_cos
+      names:
+      - NDVI
+      - NDBI
+      - NDWI
+      - elevation_m
+      - previous_LST_Celsius
+      - LST_age_days
+      - satellite_index_age_days
+      - forecast_air_temperature
+      - forecast_solar_radiation
+      - forecast_cloud_cover
+      - lagged_7day_rainfall_mm
+      - month_sin
+      - month_cos
+      - forecast_horizon_hours
+  training_weights:
+    W0: ordinary_row_weighted
+    W1: inverse_rows_per_acquisition_mean_normalized_to_one
+  selection:
+    primary_metric: acquisition_balanced_MAE_across_OOF_predictions_Celsius
+    tie_tolerance_Celsius: 0.02
+    tie_break: F13_then_W0_then_lower_model_complexity_then_lower_MAE
+  linear_regression_configurations: 4
+  ridge:
+    alpha_values:
+    - 0.01
+    - 0.1
+    - 1
+    - 10
+    - 100
+    - 1000
+    maximum_configurations: 24
+  random_forest:
+    hyperparameter_candidates: 8
+    feature_weight_sensitivity_candidates: 3
+    n_jobs: 1
+  xgboost:
+    hyperparameter_candidates: 15
+    feature_weight_sensitivity_candidates: 3
+    tree_method: hist
+    device: cpu
+  output_paths:
+    reports: reports/ml_phase2
+    predictions: data/predictions/ml_phase2/validation
+    models: models/ml_phase2_v1
+    demo: data/demo/ml_phase2
+  shap_enabled: false
+selected_configurations:
+  linear_regression:
+    experiment_id: LINEAR_REGRESSION-4a45606c3d
+    feature_configuration: F13
+    weight_configuration: W1
+    hyperparameters: {}
+    oof_acquisition_balanced_MAE_Celsius: 2.2634926837442717
+    selection_stage: primary
+  ridge_regression:
+    experiment_id: RIDGE_REGRESSION-d43df370e8
+    feature_configuration: F13
+    weight_configuration: W1
+    hyperparameters:
+      alpha: 1000.0
+    oof_acquisition_balanced_MAE_Celsius: 2.1539002714311626
+    selection_stage: primary
+  random_forest:
+    experiment_id: RANDOM_FOREST-0250e64176
+    feature_configuration: F13
+    weight_configuration: W0
+    hyperparameters:
+      max_depth: 8
+      max_features: 0.5
+      min_samples_leaf: 50
+      min_samples_split: 100
+      n_estimators: 100
+    oof_acquisition_balanced_MAE_Celsius: 2.515380229402865
+    selection_stage: primary
+  xgboost:
+    experiment_id: XGBOOST-41da632a58
+    feature_configuration: F13
+    weight_configuration: W0
+    hyperparameters:
+      colsample_bytree: 0.8
+      learning_rate: 0.05
+      max_depth: 5
+      min_child_weight: 1
+      n_estimators: 300
+      phase1_reference: true
+      reg_alpha: 0
+      reg_lambda: 1
+      subsample: 0.8
+    oof_acquisition_balanced_MAE_Celsius: 2.402287630648822
+    selection_stage: primary
+dataset_checksums_verified: 44
+training_rows: 94829
+purged_training_acquisitions: []
+training_runtime_seconds:
+  linear_regression: 0.243984199987608
+  ridge_regression: 0.0702469999960158
+  random_forest: 17.275734299997566
+  xgboost: 4.771244500007015
+cpu_workers: 1
+test_lock: *id001

@@ -1,0 +1,32 @@
+{
+  "linear_regression": {
+    "file_path": "models/ml_phase1_v1/linear_regression.joblib",
+    "sha256": "7a4f18eeda90750c15c365c222272ac72968ec3963265c87fa2efbcc72c8715d",
+    "size_bytes": 2050,
+    "reload_prediction_match": true,
+    "max_absolute_reload_delta": 0.0
+  },
+  "random_forest": {
+    "file_path": "models/ml_phase1_v1/random_forest.joblib",
+    "sha256": "f1b4df22cf0147d2f934b814c061619552d236c14d347a8450cd1cecbad8aaf7",
+    "size_bytes": 269827009,
+    "reload_prediction_match": true,
+    "max_absolute_reload_delta": 0.0
+  },
+  "xgboost": {
+    "joblib": {
+      "file_path": "models/ml_phase1_v1/xgboost.joblib",
+      "sha256": "533f3cf8a4ec3738aef6fd4cc6b1e9a10b5ac5bd839024cd03437e8db4ba7d63",
+      "size_bytes": 835930,
+      "reload_prediction_match": true,
+      "max_absolute_reload_delta": 0.0
+    },
+    "native": {
+      "file_path": "models/ml_phase1_v1/xgboost.json",
+      "sha256": "c49a2f43e40c8a790bdf0675e9db9248fe3613ef350cd6818b59e8f05876cb10",
+      "size_bytes": 1121160,
+      "reload_prediction_match": true,
+      "max_absolute_reload_delta": 0.0
+    }
+  }
+}

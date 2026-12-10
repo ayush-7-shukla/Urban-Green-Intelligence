@@ -1,0 +1,7 @@
+assumed_landsat_generation_buffer_hours,boundary,clearance_hours_positive_means_pass,affected_rows_requiring_purge,affected_target_acquisition_times,affected_target_times_utc,next_split_earliest_issue_utc
+24,train_to_validation,148.7572313888889,0,0,,2026-01-22T05:18:33.033000+00:00
+24,validation_to_test,1.396943611111111,0,0,,2026-05-22T05:17:45.997000+00:00
+48,train_to_validation,124.75723138888888,0,0,,2026-01-22T05:18:33.033000+00:00
+48,validation_to_test,-22.603056388888888,6188,1,2026-05-17 05:17:34.218000+00:00,2026-05-22T05:17:45.997000+00:00
+72,train_to_validation,100.75723138888888,0,0,,2026-01-22T05:18:33.033000+00:00
+72,validation_to_test,-46.60305638888889,6188,1,2026-05-17 05:17:34.218000+00:00,2026-05-22T05:17:45.997000+00:00

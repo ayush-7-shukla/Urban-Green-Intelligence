@@ -1,0 +1,67 @@
+{
+  "startup_ms": 156.493,
+  "runtime": "Windows Python 3.12 CPU local TestClient; six calls per endpoint, first cold and median of remaining five warm",
+  "memory": "not measured; no memory profiling dependency installed",
+  "measurements": {
+    "health": {
+      "cold_ms": 6.767,
+      "warm_median_ms": 5.044,
+      "warm_max_ms": 8.11,
+      "response_bytes": 198
+    },
+    "project_summary": {
+      "cold_ms": 6.84,
+      "warm_median_ms": 5.757,
+      "warm_max_ms": 8.345,
+      "response_bytes": 4235
+    },
+    "geometry_400_cells": {
+      "cold_ms": 22.573,
+      "warm_median_ms": 22.005,
+      "warm_max_ms": 27.783,
+      "response_bytes": 246392
+    },
+    "forecast_availability": {
+      "cold_ms": 12.011,
+      "warm_median_ms": 10.006,
+      "warm_max_ms": 11.518,
+      "response_bytes": 2189
+    },
+    "forecast_map_400": {
+      "cold_ms": 68.198,
+      "warm_median_ms": 44.768,
+      "warm_max_ms": 141.761,
+      "response_bytes": 102172
+    },
+    "forecast_summary_400": {
+      "cold_ms": 25.993,
+      "warm_median_ms": 19.814,
+      "warm_max_ms": 23.628,
+      "response_bytes": 1235
+    },
+    "vegetation_map": {
+      "cold_ms": 48.818,
+      "warm_median_ms": 27.32,
+      "warm_max_ms": 31.424,
+      "response_bytes": 64554
+    },
+    "historical_yearly": {
+      "cold_ms": 18.026,
+      "warm_median_ms": 11.49,
+      "warm_max_ms": 13.168,
+      "response_bytes": 2513
+    },
+    "model_comparison": {
+      "cold_ms": 11.296,
+      "warm_median_ms": 9.564,
+      "warm_max_ms": 10.418,
+      "response_bytes": 5008
+    },
+    "inference_ridge": {
+      "cold_ms": 5430.384,
+      "warm_median_ms": 17.528,
+      "warm_max_ms": 26.433,
+      "response_bytes": 492
+    }
+  }
+}

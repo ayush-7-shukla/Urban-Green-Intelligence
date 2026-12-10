@@ -1,0 +1,32 @@
+{
+  "status": "complete",
+  "elapsed_seconds": 82.06,
+  "selected_ml_model_by_internal_oof": "ridge_regression",
+  "best_overall_validation_method": "historical_climatology",
+  "training_rows": 94829,
+  "validation_rows": 20078,
+  "folds": 3,
+  "test_evaluation_performed": false,
+  "reload_checks": {
+    "linear_regression": {
+      "match": true,
+      "max_absolute_delta": 0.0,
+      "checked_validation_rows": 20078
+    },
+    "ridge_regression": {
+      "match": true,
+      "max_absolute_delta": 0.0,
+      "checked_validation_rows": 20078
+    },
+    "random_forest": {
+      "match": true,
+      "max_absolute_delta": 0.0,
+      "checked_validation_rows": 20078
+    },
+    "xgboost": {
+      "match": true,
+      "max_absolute_delta": 0.0,
+      "checked_validation_rows": 20078
+    }
+  }
+}

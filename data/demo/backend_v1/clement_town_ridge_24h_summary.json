@@ -1,0 +1,41 @@
+{
+  "status": "success",
+  "data": {
+    "application_mode": "Archived validation forecast demonstration",
+    "region": "Clement Town",
+    "model_id": "ridge_regression",
+    "forecast_horizon_hours": 24,
+    "forecast_issue_time_utc": "2026-05-16T05:17:34.218000+00:00",
+    "target_acquisition_time_utc": "2026-05-17T05:17:34.218000+00:00",
+    "coverage": {
+      "expected_grid_cells": 400,
+      "available_grid_cells": 400,
+      "missing_grid_cells": 0,
+      "coverage_pct": 100.0
+    },
+    "metrics": {
+      "mean_predicted_LST_Celsius": 40.793389025233004,
+      "minimum_predicted_LST_Celsius": 36.6151771582708,
+      "maximum_predicted_LST_Celsius": 43.7989330655669,
+      "median_predicted_LST_Celsius": 41.29543489619775,
+      "standard_deviation_predicted_LST_Celsius": 1.6099629347846518,
+      "predicted_LST_percentiles_Celsius": {
+        "p10": 38.01949399991541,
+        "p90": 42.35597573637771
+      },
+      "retrospective_evaluation": {
+        "paired_observation_count": 400,
+        "mean_actual_LST_Celsius": 41.8526584067232,
+        "MAE_Celsius": 1.5033464878640812,
+        "RMSE_Celsius": 1.7116973736924974,
+        "mean_signed_error_predicted_minus_actual_Celsius": -1.0592693814901937,
+        "status": "retrospective_validation_outcome"
+      }
+    },
+    "metric_cohort": "selected available cells only; not overall model validation metrics"
+  },
+  "metadata": {
+    "scope": "selected available cells",
+    "retrospective_actual_is_not_forecast_input": true
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "total_seconds": 28.862043900007848,
+  "app_data_file_count": 80,
+  "app_data_total_bytes": 40758168,
+  "forecast_parquet_bytes": 4484360,
+  "mean_region_geojson_bytes": null,
+  "prediction_parquet_load_seconds": 0.04079109999292996,
+  "recommended_region_date_horizon_model_filter_seconds": 0.019471599996904843,
+  "filtered_rows": 400,
+  "memory": {
+    "available_gb_after": null,
+    "note": "psutil not installed; no new dependency added"
+  },
+  "geometry_status": "exported",
+  "disk_free_gb_after": 119.01
+}

@@ -1,0 +1,199 @@
+{
+  "selected": {
+    "model": "XGBoost",
+    "feature_set": "surface_plus_history",
+    "features": [
+      "ndvi_mean",
+      "ndvi_std",
+      "veg_pct",
+      "built_up_pct",
+      "open_land_pct",
+      "water_pct",
+      "road_density_km_km2",
+      "pop_density_per_km2",
+      "elevation_m",
+      "slope_deg",
+      "ndvi_pctile",
+      "built_pctile",
+      "ndvi_nbr_mean",
+      "built_nbr_mean",
+      "veg_nbr_mean",
+      "open_nbr_mean",
+      "ndvi_minus_nbr",
+      "ndvi_change",
+      "built_up_change",
+      "veg_pct_change",
+      "ndvi_trend",
+      "ndvi_hist_mean",
+      "lst_pct_prev",
+      "lst_pct_hist_mean"
+    ],
+    "params": {
+      "colsample_bytree": 0.5157145928433671,
+      "gamma": 1.2728208225275608,
+      "learning_rate": 0.04124639312129423,
+      "max_depth": 6,
+      "min_child_weight": 5,
+      "n_estimators": 556,
+      "reg_alpha": 0.09890082147809359,
+      "reg_lambda": 3.66292324568885,
+      "subsample": 0.6812244898939077
+    },
+    "cv_f1_macro": 0.7490610427906732,
+    "cv_f1_std": 0.018387208120002746
+  },
+  "future_year_holdout": {
+    "year": 2025,
+    "n": 1568,
+    "accuracy": 0.6505102040816326,
+    "precision_macro": 0.6626430583262769,
+    "recall_macro": 0.6728865899948517,
+    "f1_macro": 0.6670761590486696,
+    "f1_weighted": 0.6483173248411906,
+    "kappa_quadratic": 0.8048164515594057,
+    "within_one_class": 0.9808673469387755,
+    "recall_very_high": 0.8625,
+    "f1_per_class": {
+      "Low": 0.5654450261780105,
+      "Medium": 0.546031746031746,
+      "High": 0.7337662337662337,
+      "Very High": 0.8230616302186878
+    }
+  },
+  "leave_one_year_out": {
+    "per_year": [
+      {
+        "year": 2020,
+        "accuracy": 0.7288242730720607,
+        "f1_macro": 0.7509829114535873,
+        "kappa_quadratic": 0.8605563550597477
+      },
+      {
+        "year": 2021,
+        "accuracy": 0.7200255102040817,
+        "f1_macro": 0.734724787061171,
+        "kappa_quadratic": 0.8591761741008802
+      },
+      {
+        "year": 2022,
+        "accuracy": 0.7402022756005057,
+        "f1_macro": 0.7407423701938188,
+        "kappa_quadratic": 0.8659294908623514
+      },
+      {
+        "year": 2023,
+        "accuracy": 0.7279693486590039,
+        "f1_macro": 0.7431046293560701,
+        "kappa_quadratic": 0.8640091242665398
+      },
+      {
+        "year": 2024,
+        "accuracy": 0.6838377334191886,
+        "f1_macro": 0.6970079539369786,
+        "kappa_quadratic": 0.8430440235472791
+      },
+      {
+        "year": 2025,
+        "accuracy": 0.6505102040816326,
+        "f1_macro": 0.6670761590486696,
+        "kappa_quadratic": 0.8048164515594057
+      }
+    ],
+    "f1_macro_mean": 0.7222731351750492,
+    "f1_macro_min": 0.6670761590486696,
+    "f1_macro_max": 0.7509829114535873
+  },
+  "spatial_out_of_fold_all_years": {
+    "n": 9419,
+    "accuracy": 0.7264040768659094,
+    "precision_macro": 0.7352983523002722,
+    "recall_macro": 0.7429040772365212,
+    "f1_macro": 0.7387915801487436,
+    "f1_weighted": 0.7252989001098414,
+    "kappa_quadratic": 0.8628051491571184,
+    "within_one_class": 0.9951162543794458,
+    "recall_very_high": 0.8579387186629527,
+    "f1_per_class": {
+      "Low": 0.7195325542570952,
+      "Medium": 0.6257958886665453,
+      "High": 0.7728813559322034,
+      "Very High": 0.8369565217391305
+    }
+  },
+  "confusion_matrix_holdout": [
+    [
+      216,
+      178,
+      4,
+      0
+    ],
+    [
+      124,
+      258,
+      89,
+      0
+    ],
+    [
+      26,
+      38,
+      339,
+      56
+    ],
+    [
+      0,
+      0,
+      33,
+      207
+    ]
+  ],
+  "label_scheme": {
+    "quantiles": [
+      0.25,
+      0.55,
+      0.85
+    ],
+    "labels": [
+      "Low",
+      "Medium",
+      "High",
+      "Very High"
+    ]
+  },
+  "train_years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "model_path": "/home/claude/ugi/outputs/models/heat_risk_model.joblib",
+  "regression": {
+    "cross_section_c_per_0_1_ndvi_mean": -2.1567782908450397,
+    "fixed_effects_c_per_0_1_ndvi": {
+      "coef": -0.3740917736546434,
+      "ci_low": -0.5838236523036571,
+      "ci_high": -0.19806249043831597
+    },
+    "open_land_to_vegetation_c_per_10pp": {
+      "coef": -0.8518029289695729,
+      "ci_low": -1.0499579088047761,
+      "ci_high": -0.7087126672221474,
+      "r_squared": 0.8770325725535713
+    },
+    "xgboost_lst_regressor": {
+      "r2_spatial_cv": 0.8607520677065226,
+      "rmse_c_spatial_cv": 2.277448452847019,
+      "n": 10977
+    }
+  },
+  "anomaly_vs_synthetic_truth": {
+    "injected_events": 28,
+    "flagged": 25,
+    "true_positives": 25,
+    "recall": 0.8928571428571429,
+    "precision": 1.0,
+    "missed_mean_veg_loss_frac": 0.4653333333333334,
+    "detected_mean_veg_loss_frac": 0.50988
+  },
+  "data_is_synthetic": true
+}

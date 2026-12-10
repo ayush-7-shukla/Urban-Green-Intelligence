@@ -1,0 +1,18 @@
+*{box-sizing:border-box}body{margin:0;font:14px/1.4 Arial,sans-serif;color:#1d2b24;background:#f4f7f5}
+.app{display:grid;grid-template-rows:auto auto 1fr;height:100vh}
+header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding:8px 16px;background:#1f4e3d;color:#fff}
+header h1{font-size:17px;margin:0 auto 0 0}header select,header label{font-size:13px}header select{padding:3px}
+.banner{background:#fff2cc;color:#7a5b00;padding:5px 16px;font-size:12px}
+main{display:grid;grid-template-columns:1fr 410px;min-height:0}#map{height:100%;min-height:300px}
+aside{overflow:auto;background:#fff;border-left:1px solid #dde5e0;padding:12px}
+.tabs{display:flex;gap:4px;margin-bottom:10px}.tabs button{flex:1;padding:7px;border:1px solid #cdd8d2;background:#f4f7f5;cursor:pointer;border-radius:4px}
+.tabs .on{background:#1f4e3d;color:#fff}.kpis{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}
+.kpi{border:1px solid #dde5e0;border-radius:6px;padding:8px}.kpi b{display:block;font-size:20px}.kpi small{color:#59675f}
+.up{color:#c0392b}.down{color:#1e8449}h3{font-size:14px;margin:12px 0 6px}.muted{color:#59675f;font-size:12px}
+.row{display:flex;gap:8px;align-items:center;padding:7px;border-bottom:1px solid #eef2ef;cursor:pointer}.row:hover{background:#f1f6f3}
+.chip{padding:1px 7px;border-radius:9px;font-size:11px;color:#fff;white-space:nowrap}.bar{height:8px;border-radius:4px;background:#dde5e0;flex:1}.bar i{display:block;height:100%;border-radius:4px}
+.card{border:2px solid #1f4e3d;border-radius:6px;padding:10px;margin-bottom:12px}.card h2{font-size:15px;margin:0 0 6px;display:flex;justify-content:space-between}
+.card button{border:0;background:none;font-size:18px;cursor:pointer}.err{background:#fdecea;color:#912018;padding:14px;margin:16px;border-radius:6px}
+.legend{position:absolute;z-index:500;bottom:22px;left:10px;background:#fff;padding:7px 9px;border-radius:5px;box-shadow:0 1px 5px #0004;font-size:12px}
+.legend i{display:inline-block;width:22px;height:11px}.mapwrap{position:relative;min-height:0}
+@media(max-width:900px){main{grid-template-columns:1fr;grid-template-rows:55vh auto}aside{border-left:0}}

@@ -1,0 +1,11 @@
+method,year,coef,unit,ci_low,ci_high,r_squared,n_obs,controls
+cross_section_ols,2019.0,-2.2091346683861115,degC per +0.1 NDVI,,,0.872204212827825,1558,elevation_m
+cross_section_ols,2020.0,-2.3599349892712405,degC per +0.1 NDVI,,,0.8315330507211853,1582,elevation_m
+cross_section_ols,2021.0,-2.162485667824614,degC per +0.1 NDVI,,,0.8316425134256316,1568,elevation_m
+cross_section_ols,2022.0,-1.8710902389083277,degC per +0.1 NDVI,,,0.8757321940069033,1582,elevation_m
+cross_section_ols,2023.0,-2.2744546722391923,degC per +0.1 NDVI,,,0.8235022488943039,1566,elevation_m
+cross_section_ols,2024.0,-2.368288315186901,degC per +0.1 NDVI,,,0.8609118022861533,1553,elevation_m
+cross_section_ols,2025.0,-1.8520594840988025,degC per +0.1 NDVI,,,0.8815635049500377,1568,elevation_m
+two_way_fixed_effects,,-0.37409177365464336,degC per +0.1 NDVI,-0.583823652303657,-0.19806249043831575,0.00467078498377238,10977,none
+two_way_fixed_effects,,-0.1942032287806016,degC per +0.1 NDVI,-0.40625371487341555,0.015206430594394553,0.010217918428673589,10977,built_up_pct
+land_cover_composition_ols,,-0.8518029289695651,degC per 10 percentage points of open land turned into vegetation,-1.0499579088047601,-0.7087126672221747,0.8770325725535713,10977,"elevation, road density, log population, year effects"

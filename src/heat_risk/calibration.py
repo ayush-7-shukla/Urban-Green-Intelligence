@@ -284,6 +284,7 @@ def write_calibration_artifacts(result: dict) -> None:
     OUTPUT_ROOT.mkdir(parents=True, exist_ok=True)
     REPORT_ROOT.mkdir(parents=True, exist_ok=True)
     result["thresholds"].to_csv(OUTPUT_ROOT / "seasonal_thresholds.csv", index=False, float_format="%.10f")
+    result["thresholds"].to_csv(REPORT_ROOT / "seasonal_thresholds.csv", index=False, float_format="%.10f")
     (OUTPUT_ROOT / "seasonal_thresholds.json").write_text(
         json.dumps(result["artifact"]["thresholds"], indent=2, allow_nan=False) + "\n", encoding="utf-8"
     )

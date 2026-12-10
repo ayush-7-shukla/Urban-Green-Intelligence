@@ -11,7 +11,7 @@ from .config import settings
 from .store import DataStore
 from .dependencies import get_store
 from .utils.serialization import envelope
-from .routers import health, project, geometry, forecasts, vegetation, historical, models, inference
+from .routers import health, project, geometry, forecasts, vegetation, historical, models, inference, heat_risk
 
 logging.basicConfig(level=getattr(logging,settings.logging_level.upper(),logging.INFO),format="%(asctime)s %(levelname)s %(name)s %(message)s")
 log=logging.getLogger(__name__)
@@ -39,7 +39,8 @@ app=FastAPI(title="Urban Green Intelligence API",version=settings.api_version,
     ("Health","Server liveness and offline data readiness."),("Project","Project overview and regions."),
     ("Geometry","Immutable authoritative WGS84 GeoJSON."),("Forecasting","Archived validation forecast selections."),
     ("Vegetation","Accepted Sentinel-2 indices."),("Historical analysis","Acquisition-balanced Landsat and vegetation summaries."),
-    ("Model analytics","Saved validation metrics and diagnostics."),("Archived inference","CPU inference on approved archived validation features.")]])
+    ("Model analytics","Saved validation metrics and diagnostics."),("Archived inference","CPU inference on approved archived validation features."),
+    ("Heat Risk","Relative surface heat categories using frozen historical seasonal thresholds; not a validated health-risk prediction.")]])
 app.add_middleware(CORSMiddleware,allow_origins=list(settings.allowed_origins),allow_credentials=False,
                    allow_methods=["GET","POST"],allow_headers=["Content-Type","If-None-Match"],expose_headers=["ETag","Cache-Control"])
 
@@ -74,6 +75,6 @@ def root_health(request:Request): return health.health(request)
 def root_regions(store:DataStore=Depends(get_store)):
     return envelope(store.regions,{"count":len(store.regions),"coordinate_order":"WGS84 longitude, latitude","measurement_crs":"EPSG:32644"})
 
-for router in [health.router,project.router,geometry.router,forecasts.router,vegetation.router,historical.router,models.router,inference.router]:
+for router in [health.router,project.router,geometry.router,forecasts.router,vegetation.router,historical.router,models.router,inference.router,heat_risk.router]:
     app.include_router(router,prefix=settings.api_prefix)
 

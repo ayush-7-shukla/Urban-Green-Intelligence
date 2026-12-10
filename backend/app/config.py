@@ -25,6 +25,8 @@ class Settings:
     def manifest_path(self) -> Path: return self.app_data_root / "APP_DATA_MANIFEST.json"
     @property
     def model_root(self) -> Path: return self.project_root / "models" / "ml_phase2_v1"
+    @property
+    def heat_risk_root(self) -> Path: return self.project_root / "data" / "app" / "heat_risk_v1"
 
 
 def get_settings() -> Settings:

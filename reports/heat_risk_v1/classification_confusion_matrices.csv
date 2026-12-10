@@ -1,0 +1,919 @@
+model_name,observed_category,predicted_category,count,scope,forecast_horizon_hours,region_name,target_acquisition_time_utc
+historical_climatology,low,low,5037,overall,,,
+historical_climatology,low,moderate,120,overall,,,
+historical_climatology,low,high,0,overall,,,
+historical_climatology,moderate,low,486,overall,,,
+historical_climatology,moderate,moderate,9188,overall,,,
+historical_climatology,moderate,high,135,overall,,,
+historical_climatology,high,low,0,overall,,,
+historical_climatology,high,moderate,3759,overall,,,
+historical_climatology,high,high,1353,overall,,,
+linear_regression,low,low,4960,overall,,,
+linear_regression,low,moderate,197,overall,,,
+linear_regression,low,high,0,overall,,,
+linear_regression,moderate,low,615,overall,,,
+linear_regression,moderate,moderate,9194,overall,,,
+linear_regression,moderate,high,0,overall,,,
+linear_regression,high,low,0,overall,,,
+linear_regression,high,moderate,4388,overall,,,
+linear_regression,high,high,724,overall,,,
+persistence,low,low,5157,overall,,,
+persistence,low,moderate,0,overall,,,
+persistence,low,high,0,overall,,,
+persistence,moderate,low,8178,overall,,,
+persistence,moderate,moderate,1628,overall,,,
+persistence,moderate,high,3,overall,,,
+persistence,high,low,1053,overall,,,
+persistence,high,moderate,3318,overall,,,
+persistence,high,high,741,overall,,,
+random_forest,low,low,4958,overall,,,
+random_forest,low,moderate,199,overall,,,
+random_forest,low,high,0,overall,,,
+random_forest,moderate,low,4216,overall,,,
+random_forest,moderate,moderate,5467,overall,,,
+random_forest,moderate,high,126,overall,,,
+random_forest,high,low,126,overall,,,
+random_forest,high,moderate,3016,overall,,,
+random_forest,high,high,1970,overall,,,
+ridge_regression,low,low,4958,overall,,,
+ridge_regression,low,moderate,199,overall,,,
+ridge_regression,low,high,0,overall,,,
+ridge_regression,moderate,low,647,overall,,,
+ridge_regression,moderate,moderate,9161,overall,,,
+ridge_regression,moderate,high,1,overall,,,
+ridge_regression,high,low,0,overall,,,
+ridge_regression,high,moderate,4386,overall,,,
+ridge_regression,high,high,726,overall,,,
+xgboost,low,low,4968,overall,,,
+xgboost,low,moderate,189,overall,,,
+xgboost,low,high,0,overall,,,
+xgboost,moderate,low,2586,overall,,,
+xgboost,moderate,moderate,6700,overall,,,
+xgboost,moderate,high,523,overall,,,
+xgboost,high,low,0,overall,,,
+xgboost,high,moderate,1238,overall,,,
+xgboost,high,high,3874,overall,,,
+historical_climatology,low,low,1679,horizon,24.0,,
+historical_climatology,low,moderate,40,horizon,24.0,,
+historical_climatology,low,high,0,horizon,24.0,,
+historical_climatology,moderate,low,162,horizon,24.0,,
+historical_climatology,moderate,moderate,3063,horizon,24.0,,
+historical_climatology,moderate,high,45,horizon,24.0,,
+historical_climatology,high,low,0,horizon,24.0,,
+historical_climatology,high,moderate,1253,horizon,24.0,,
+historical_climatology,high,high,451,horizon,24.0,,
+historical_climatology,low,low,1679,horizon,48.0,,
+historical_climatology,low,moderate,40,horizon,48.0,,
+historical_climatology,low,high,0,horizon,48.0,,
+historical_climatology,moderate,low,162,horizon,48.0,,
+historical_climatology,moderate,moderate,3063,horizon,48.0,,
+historical_climatology,moderate,high,45,horizon,48.0,,
+historical_climatology,high,low,0,horizon,48.0,,
+historical_climatology,high,moderate,1253,horizon,48.0,,
+historical_climatology,high,high,451,horizon,48.0,,
+historical_climatology,low,low,1679,horizon,72.0,,
+historical_climatology,low,moderate,40,horizon,72.0,,
+historical_climatology,low,high,0,horizon,72.0,,
+historical_climatology,moderate,low,162,horizon,72.0,,
+historical_climatology,moderate,moderate,3062,horizon,72.0,,
+historical_climatology,moderate,high,45,horizon,72.0,,
+historical_climatology,high,low,0,horizon,72.0,,
+historical_climatology,high,moderate,1253,horizon,72.0,,
+historical_climatology,high,high,451,horizon,72.0,,
+linear_regression,low,low,1655,horizon,24.0,,
+linear_regression,low,moderate,64,horizon,24.0,,
+linear_regression,low,high,0,horizon,24.0,,
+linear_regression,moderate,low,242,horizon,24.0,,
+linear_regression,moderate,moderate,3028,horizon,24.0,,
+linear_regression,moderate,high,0,horizon,24.0,,
+linear_regression,high,low,0,horizon,24.0,,
+linear_regression,high,moderate,1454,horizon,24.0,,
+linear_regression,high,high,250,horizon,24.0,,
+linear_regression,low,low,1641,horizon,48.0,,
+linear_regression,low,moderate,78,horizon,48.0,,
+linear_regression,low,high,0,horizon,48.0,,
+linear_regression,moderate,low,215,horizon,48.0,,
+linear_regression,moderate,moderate,3055,horizon,48.0,,
+linear_regression,moderate,high,0,horizon,48.0,,
+linear_regression,high,low,0,horizon,48.0,,
+linear_regression,high,moderate,1279,horizon,48.0,,
+linear_regression,high,high,425,horizon,48.0,,
+linear_regression,low,low,1664,horizon,72.0,,
+linear_regression,low,moderate,55,horizon,72.0,,
+linear_regression,low,high,0,horizon,72.0,,
+linear_regression,moderate,low,158,horizon,72.0,,
+linear_regression,moderate,moderate,3111,horizon,72.0,,
+linear_regression,moderate,high,0,horizon,72.0,,
+linear_regression,high,low,0,horizon,72.0,,
+linear_regression,high,moderate,1655,horizon,72.0,,
+linear_regression,high,high,49,horizon,72.0,,
+persistence,low,low,1719,horizon,24.0,,
+persistence,low,moderate,0,horizon,24.0,,
+persistence,low,high,0,horizon,24.0,,
+persistence,moderate,low,2726,horizon,24.0,,
+persistence,moderate,moderate,543,horizon,24.0,,
+persistence,moderate,high,1,horizon,24.0,,
+persistence,high,low,351,horizon,24.0,,
+persistence,high,moderate,1106,horizon,24.0,,
+persistence,high,high,247,horizon,24.0,,
+persistence,low,low,1719,horizon,48.0,,
+persistence,low,moderate,0,horizon,48.0,,
+persistence,low,high,0,horizon,48.0,,
+persistence,moderate,low,2726,horizon,48.0,,
+persistence,moderate,moderate,543,horizon,48.0,,
+persistence,moderate,high,1,horizon,48.0,,
+persistence,high,low,351,horizon,48.0,,
+persistence,high,moderate,1106,horizon,48.0,,
+persistence,high,high,247,horizon,48.0,,
+persistence,low,low,1719,horizon,72.0,,
+persistence,low,moderate,0,horizon,72.0,,
+persistence,low,high,0,horizon,72.0,,
+persistence,moderate,low,2726,horizon,72.0,,
+persistence,moderate,moderate,542,horizon,72.0,,
+persistence,moderate,high,1,horizon,72.0,,
+persistence,high,low,351,horizon,72.0,,
+persistence,high,moderate,1106,horizon,72.0,,
+persistence,high,high,247,horizon,72.0,,
+random_forest,low,low,1651,horizon,24.0,,
+random_forest,low,moderate,68,horizon,24.0,,
+random_forest,low,high,0,horizon,24.0,,
+random_forest,moderate,low,1456,horizon,24.0,,
+random_forest,moderate,moderate,1814,horizon,24.0,,
+random_forest,moderate,high,0,horizon,24.0,,
+random_forest,high,low,63,horizon,24.0,,
+random_forest,high,moderate,1632,horizon,24.0,,
+random_forest,high,high,9,horizon,24.0,,
+random_forest,low,low,1651,horizon,48.0,,
+random_forest,low,moderate,68,horizon,48.0,,
+random_forest,low,high,0,horizon,48.0,,
+random_forest,moderate,low,1450,horizon,48.0,,
+random_forest,moderate,moderate,1764,horizon,48.0,,
+random_forest,moderate,high,56,horizon,48.0,,
+random_forest,high,low,63,horizon,48.0,,
+random_forest,high,moderate,770,horizon,48.0,,
+random_forest,high,high,871,horizon,48.0,,
+random_forest,low,low,1656,horizon,72.0,,
+random_forest,low,moderate,63,horizon,72.0,,
+random_forest,low,high,0,horizon,72.0,,
+random_forest,moderate,low,1310,horizon,72.0,,
+random_forest,moderate,moderate,1889,horizon,72.0,,
+random_forest,moderate,high,70,horizon,72.0,,
+random_forest,high,low,0,horizon,72.0,,
+random_forest,high,moderate,614,horizon,72.0,,
+random_forest,high,high,1090,horizon,72.0,,
+ridge_regression,low,low,1654,horizon,24.0,,
+ridge_regression,low,moderate,65,horizon,24.0,,
+ridge_regression,low,high,0,horizon,24.0,,
+ridge_regression,moderate,low,241,horizon,24.0,,
+ridge_regression,moderate,moderate,3029,horizon,24.0,,
+ridge_regression,moderate,high,0,horizon,24.0,,
+ridge_regression,high,low,0,horizon,24.0,,
+ridge_regression,high,moderate,1465,horizon,24.0,,
+ridge_regression,high,high,239,horizon,24.0,,
+ridge_regression,low,low,1640,horizon,48.0,,
+ridge_regression,low,moderate,79,horizon,48.0,,
+ridge_regression,low,high,0,horizon,48.0,,
+ridge_regression,moderate,low,233,horizon,48.0,,
+ridge_regression,moderate,moderate,3036,horizon,48.0,,
+ridge_regression,moderate,high,1,horizon,48.0,,
+ridge_regression,high,low,0,horizon,48.0,,
+ridge_regression,high,moderate,1258,horizon,48.0,,
+ridge_regression,high,high,446,horizon,48.0,,
+ridge_regression,low,low,1664,horizon,72.0,,
+ridge_regression,low,moderate,55,horizon,72.0,,
+ridge_regression,low,high,0,horizon,72.0,,
+ridge_regression,moderate,low,173,horizon,72.0,,
+ridge_regression,moderate,moderate,3096,horizon,72.0,,
+ridge_regression,moderate,high,0,horizon,72.0,,
+ridge_regression,high,low,0,horizon,72.0,,
+ridge_regression,high,moderate,1663,horizon,72.0,,
+ridge_regression,high,high,41,horizon,72.0,,
+xgboost,low,low,1656,horizon,24.0,,
+xgboost,low,moderate,63,horizon,24.0,,
+xgboost,low,high,0,horizon,24.0,,
+xgboost,moderate,low,842,horizon,24.0,,
+xgboost,moderate,moderate,2269,horizon,24.0,,
+xgboost,moderate,high,159,horizon,24.0,,
+xgboost,high,low,0,horizon,24.0,,
+xgboost,high,moderate,417,horizon,24.0,,
+xgboost,high,high,1287,horizon,24.0,,
+xgboost,low,low,1656,horizon,48.0,,
+xgboost,low,moderate,63,horizon,48.0,,
+xgboost,low,high,0,horizon,48.0,,
+xgboost,moderate,low,830,horizon,48.0,,
+xgboost,moderate,moderate,2262,horizon,48.0,,
+xgboost,moderate,high,178,horizon,48.0,,
+xgboost,high,low,0,horizon,48.0,,
+xgboost,high,moderate,393,horizon,48.0,,
+xgboost,high,high,1311,horizon,48.0,,
+xgboost,low,low,1656,horizon,72.0,,
+xgboost,low,moderate,63,horizon,72.0,,
+xgboost,low,high,0,horizon,72.0,,
+xgboost,moderate,low,914,horizon,72.0,,
+xgboost,moderate,moderate,2169,horizon,72.0,,
+xgboost,moderate,high,186,horizon,72.0,,
+xgboost,high,low,0,horizon,72.0,,
+xgboost,high,moderate,428,horizon,72.0,,
+xgboost,high,high,1276,horizon,72.0,,
+historical_climatology,low,low,1746,region,,Clement Town,
+historical_climatology,low,moderate,96,region,,Clement Town,
+historical_climatology,low,high,0,region,,Clement Town,
+historical_climatology,moderate,low,72,region,,Clement Town,
+historical_climatology,moderate,moderate,2510,region,,Clement Town,
+historical_climatology,moderate,high,0,region,,Clement Town,
+historical_climatology,high,low,0,region,,Clement Town,
+historical_climatology,high,moderate,576,region,,Clement Town,
+historical_climatology,high,high,0,region,,Clement Town,
+historical_climatology,low,low,645,region,,Clock Tower,
+historical_climatology,low,moderate,0,region,,Clock Tower,
+historical_climatology,low,high,0,region,,Clock Tower,
+historical_climatology,moderate,low,0,region,,Clock Tower,
+historical_climatology,moderate,moderate,1128,region,,Clock Tower,
+historical_climatology,moderate,high,69,region,,Clock Tower,
+historical_climatology,high,low,0,region,,Clock Tower,
+historical_climatology,high,moderate,942,region,,Clock Tower,
+historical_climatology,high,high,846,region,,Clock Tower,
+historical_climatology,low,low,675,region,,FRI,
+historical_climatology,low,moderate,24,region,,FRI,
+historical_climatology,low,high,0,region,,FRI,
+historical_climatology,moderate,low,360,region,,FRI,
+historical_climatology,moderate,moderate,1230,region,,FRI,
+historical_climatology,moderate,high,30,region,,FRI,
+historical_climatology,high,low,0,region,,FRI,
+historical_climatology,high,moderate,156,region,,FRI,
+historical_climatology,high,high,21,region,,FRI,
+historical_climatology,low,low,1200,region,,ISBT,
+historical_climatology,low,moderate,0,region,,ISBT,
+historical_climatology,low,high,0,region,,ISBT,
+historical_climatology,moderate,low,30,region,,ISBT,
+historical_climatology,moderate,moderate,2241,region,,ISBT,
+historical_climatology,moderate,high,12,region,,ISBT,
+historical_climatology,high,low,0,region,,ISBT,
+historical_climatology,high,moderate,1050,region,,ISBT,
+historical_climatology,high,high,267,region,,ISBT,
+historical_climatology,low,low,108,region,,Rajpur,
+historical_climatology,low,moderate,0,region,,Rajpur,
+historical_climatology,low,high,0,region,,Rajpur,
+historical_climatology,moderate,low,24,region,,Rajpur,
+historical_climatology,moderate,moderate,708,region,,Rajpur,
+historical_climatology,moderate,high,24,region,,Rajpur,
+historical_climatology,high,low,0,region,,Rajpur,
+historical_climatology,high,moderate,3,region,,Rajpur,
+historical_climatology,high,high,0,region,,Rajpur,
+historical_climatology,low,low,663,region,,Rispana,
+historical_climatology,low,moderate,0,region,,Rispana,
+historical_climatology,low,high,0,region,,Rispana,
+historical_climatology,moderate,low,0,region,,Rispana,
+historical_climatology,moderate,moderate,1371,region,,Rispana,
+historical_climatology,moderate,high,0,region,,Rispana,
+historical_climatology,high,low,0,region,,Rispana,
+historical_climatology,high,moderate,1032,region,,Rispana,
+historical_climatology,high,high,219,region,,Rispana,
+linear_regression,low,low,1767,region,,Clement Town,
+linear_regression,low,moderate,75,region,,Clement Town,
+linear_regression,low,high,0,region,,Clement Town,
+linear_regression,moderate,low,178,region,,Clement Town,
+linear_regression,moderate,moderate,2404,region,,Clement Town,
+linear_regression,moderate,high,0,region,,Clement Town,
+linear_regression,high,low,0,region,,Clement Town,
+linear_regression,high,moderate,536,region,,Clement Town,
+linear_regression,high,high,40,region,,Clement Town,
+linear_regression,low,low,645,region,,Clock Tower,
+linear_regression,low,moderate,0,region,,Clock Tower,
+linear_regression,low,high,0,region,,Clock Tower,
+linear_regression,moderate,low,28,region,,Clock Tower,
+linear_regression,moderate,moderate,1169,region,,Clock Tower,
+linear_regression,moderate,high,0,region,,Clock Tower,
+linear_regression,high,low,0,region,,Clock Tower,
+linear_regression,high,moderate,1563,region,,Clock Tower,
+linear_regression,high,high,225,region,,Clock Tower,
+linear_regression,low,low,588,region,,FRI,
+linear_regression,low,moderate,111,region,,FRI,
+linear_regression,low,high,0,region,,FRI,
+linear_regression,moderate,low,230,region,,FRI,
+linear_regression,moderate,moderate,1390,region,,FRI,
+linear_regression,moderate,high,0,region,,FRI,
+linear_regression,high,low,0,region,,FRI,
+linear_regression,high,moderate,176,region,,FRI,
+linear_regression,high,high,1,region,,FRI,
+linear_regression,low,low,1200,region,,ISBT,
+linear_regression,low,moderate,0,region,,ISBT,
+linear_regression,low,high,0,region,,ISBT,
+linear_regression,moderate,low,116,region,,ISBT,
+linear_regression,moderate,moderate,2167,region,,ISBT,
+linear_regression,moderate,high,0,region,,ISBT,
+linear_regression,high,low,0,region,,ISBT,
+linear_regression,high,moderate,1062,region,,ISBT,
+linear_regression,high,high,255,region,,ISBT,
+linear_regression,low,low,97,region,,Rajpur,
+linear_regression,low,moderate,11,region,,Rajpur,
+linear_regression,low,high,0,region,,Rajpur,
+linear_regression,moderate,low,35,region,,Rajpur,
+linear_regression,moderate,moderate,721,region,,Rajpur,
+linear_regression,moderate,high,0,region,,Rajpur,
+linear_regression,high,low,0,region,,Rajpur,
+linear_regression,high,moderate,3,region,,Rajpur,
+linear_regression,high,high,0,region,,Rajpur,
+linear_regression,low,low,663,region,,Rispana,
+linear_regression,low,moderate,0,region,,Rispana,
+linear_regression,low,high,0,region,,Rispana,
+linear_regression,moderate,low,28,region,,Rispana,
+linear_regression,moderate,moderate,1343,region,,Rispana,
+linear_regression,moderate,high,0,region,,Rispana,
+linear_regression,high,low,0,region,,Rispana,
+linear_regression,high,moderate,1048,region,,Rispana,
+linear_regression,high,high,203,region,,Rispana,
+persistence,low,low,1842,region,,Clement Town,
+persistence,low,moderate,0,region,,Clement Town,
+persistence,low,high,0,region,,Clement Town,
+persistence,moderate,low,2097,region,,Clement Town,
+persistence,moderate,moderate,485,region,,Clement Town,
+persistence,moderate,high,0,region,,Clement Town,
+persistence,high,low,3,region,,Clement Town,
+persistence,high,moderate,570,region,,Clement Town,
+persistence,high,high,3,region,,Clement Town,
+persistence,low,low,645,region,,Clock Tower,
+persistence,low,moderate,0,region,,Clock Tower,
+persistence,low,high,0,region,,Clock Tower,
+persistence,moderate,low,1098,region,,Clock Tower,
+persistence,moderate,moderate,99,region,,Clock Tower,
+persistence,moderate,high,0,region,,Clock Tower,
+persistence,high,low,687,region,,Clock Tower,
+persistence,high,moderate,630,region,,Clock Tower,
+persistence,high,high,471,region,,Clock Tower,
+persistence,low,low,699,region,,FRI,
+persistence,low,moderate,0,region,,FRI,
+persistence,low,high,0,region,,FRI,
+persistence,moderate,low,948,region,,FRI,
+persistence,moderate,moderate,669,region,,FRI,
+persistence,moderate,high,3,region,,FRI,
+persistence,high,low,36,region,,FRI,
+persistence,high,moderate,129,region,,FRI,
+persistence,high,high,12,region,,FRI,
+persistence,low,low,1200,region,,ISBT,
+persistence,low,moderate,0,region,,ISBT,
+persistence,low,high,0,region,,ISBT,
+persistence,moderate,low,2217,region,,ISBT,
+persistence,moderate,moderate,66,region,,ISBT,
+persistence,moderate,high,0,region,,ISBT,
+persistence,high,low,183,region,,ISBT,
+persistence,high,moderate,951,region,,ISBT,
+persistence,high,high,183,region,,ISBT,
+persistence,low,low,108,region,,Rajpur,
+persistence,low,moderate,0,region,,Rajpur,
+persistence,low,high,0,region,,Rajpur,
+persistence,moderate,low,540,region,,Rajpur,
+persistence,moderate,moderate,216,region,,Rajpur,
+persistence,moderate,high,0,region,,Rajpur,
+persistence,high,low,0,region,,Rajpur,
+persistence,high,moderate,3,region,,Rajpur,
+persistence,high,high,0,region,,Rajpur,
+persistence,low,low,663,region,,Rispana,
+persistence,low,moderate,0,region,,Rispana,
+persistence,low,high,0,region,,Rispana,
+persistence,moderate,low,1278,region,,Rispana,
+persistence,moderate,moderate,93,region,,Rispana,
+persistence,moderate,high,0,region,,Rispana,
+persistence,high,low,144,region,,Rispana,
+persistence,high,moderate,1035,region,,Rispana,
+persistence,high,high,72,region,,Rispana,
+random_forest,low,low,1772,region,,Clement Town,
+random_forest,low,moderate,70,region,,Clement Town,
+random_forest,low,high,0,region,,Clement Town,
+random_forest,moderate,low,1186,region,,Clement Town,
+random_forest,moderate,moderate,1377,region,,Clement Town,
+random_forest,moderate,high,19,region,,Clement Town,
+random_forest,high,low,2,region,,Clement Town,
+random_forest,high,moderate,469,region,,Clement Town,
+random_forest,high,high,105,region,,Clement Town,
+random_forest,low,low,645,region,,Clock Tower,
+random_forest,low,moderate,0,region,,Clock Tower,
+random_forest,low,high,0,region,,Clock Tower,
+random_forest,moderate,low,401,region,,Clock Tower,
+random_forest,moderate,moderate,787,region,,Clock Tower,
+random_forest,moderate,high,9,region,,Clock Tower,
+random_forest,high,low,28,region,,Clock Tower,
+random_forest,high,moderate,1003,region,,Clock Tower,
+random_forest,high,high,757,region,,Clock Tower,
+random_forest,low,low,585,region,,FRI,
+random_forest,low,moderate,114,region,,FRI,
+random_forest,low,high,0,region,,FRI,
+random_forest,moderate,low,541,region,,FRI,
+random_forest,moderate,moderate,1031,region,,FRI,
+random_forest,moderate,high,48,region,,FRI,
+random_forest,high,low,0,region,,FRI,
+random_forest,high,moderate,84,region,,FRI,
+random_forest,high,high,93,region,,FRI,
+random_forest,low,low,1200,region,,ISBT,
+random_forest,low,moderate,0,region,,ISBT,
+random_forest,low,high,0,region,,ISBT,
+random_forest,moderate,low,1055,region,,ISBT,
+random_forest,moderate,moderate,1226,region,,ISBT,
+random_forest,moderate,high,2,region,,ISBT,
+random_forest,high,low,80,region,,ISBT,
+random_forest,high,moderate,930,region,,ISBT,
+random_forest,high,high,307,region,,ISBT,
+random_forest,low,low,93,region,,Rajpur,
+random_forest,low,moderate,15,region,,Rajpur,
+random_forest,low,high,0,region,,Rajpur,
+random_forest,moderate,low,434,region,,Rajpur,
+random_forest,moderate,moderate,300,region,,Rajpur,
+random_forest,moderate,high,22,region,,Rajpur,
+random_forest,high,low,0,region,,Rajpur,
+random_forest,high,moderate,1,region,,Rajpur,
+random_forest,high,high,2,region,,Rajpur,
+random_forest,low,low,663,region,,Rispana,
+random_forest,low,moderate,0,region,,Rispana,
+random_forest,low,high,0,region,,Rispana,
+random_forest,moderate,low,599,region,,Rispana,
+random_forest,moderate,moderate,746,region,,Rispana,
+random_forest,moderate,high,26,region,,Rispana,
+random_forest,high,low,16,region,,Rispana,
+random_forest,high,moderate,529,region,,Rispana,
+random_forest,high,high,706,region,,Rispana,
+ridge_regression,low,low,1766,region,,Clement Town,
+ridge_regression,low,moderate,76,region,,Clement Town,
+ridge_regression,low,high,0,region,,Clement Town,
+ridge_regression,moderate,low,182,region,,Clement Town,
+ridge_regression,moderate,moderate,2400,region,,Clement Town,
+ridge_regression,moderate,high,0,region,,Clement Town,
+ridge_regression,high,low,0,region,,Clement Town,
+ridge_regression,high,moderate,539,region,,Clement Town,
+ridge_regression,high,high,37,region,,Clement Town,
+ridge_regression,low,low,645,region,,Clock Tower,
+ridge_regression,low,moderate,0,region,,Clock Tower,
+ridge_regression,low,high,0,region,,Clock Tower,
+ridge_regression,moderate,low,31,region,,Clock Tower,
+ridge_regression,moderate,moderate,1166,region,,Clock Tower,
+ridge_regression,moderate,high,0,region,,Clock Tower,
+ridge_regression,high,low,0,region,,Clock Tower,
+ridge_regression,high,moderate,1564,region,,Clock Tower,
+ridge_regression,high,high,224,region,,Clock Tower,
+ridge_regression,low,low,587,region,,FRI,
+ridge_regression,low,moderate,112,region,,FRI,
+ridge_regression,low,high,0,region,,FRI,
+ridge_regression,moderate,low,240,region,,FRI,
+ridge_regression,moderate,moderate,1380,region,,FRI,
+ridge_regression,moderate,high,0,region,,FRI,
+ridge_regression,high,low,0,region,,FRI,
+ridge_regression,high,moderate,174,region,,FRI,
+ridge_regression,high,high,3,region,,FRI,
+ridge_regression,low,low,1200,region,,ISBT,
+ridge_regression,low,moderate,0,region,,ISBT,
+ridge_regression,low,high,0,region,,ISBT,
+ridge_regression,moderate,low,124,region,,ISBT,
+ridge_regression,moderate,moderate,2158,region,,ISBT,
+ridge_regression,moderate,high,1,region,,ISBT,
+ridge_regression,high,low,0,region,,ISBT,
+ridge_regression,high,moderate,1060,region,,ISBT,
+ridge_regression,high,high,257,region,,ISBT,
+ridge_regression,low,low,97,region,,Rajpur,
+ridge_regression,low,moderate,11,region,,Rajpur,
+ridge_regression,low,high,0,region,,Rajpur,
+ridge_regression,moderate,low,45,region,,Rajpur,
+ridge_regression,moderate,moderate,711,region,,Rajpur,
+ridge_regression,moderate,high,0,region,,Rajpur,
+ridge_regression,high,low,0,region,,Rajpur,
+ridge_regression,high,moderate,3,region,,Rajpur,
+ridge_regression,high,high,0,region,,Rajpur,
+ridge_regression,low,low,663,region,,Rispana,
+ridge_regression,low,moderate,0,region,,Rispana,
+ridge_regression,low,high,0,region,,Rispana,
+ridge_regression,moderate,low,25,region,,Rispana,
+ridge_regression,moderate,moderate,1346,region,,Rispana,
+ridge_regression,moderate,high,0,region,,Rispana,
+ridge_regression,high,low,0,region,,Rispana,
+ridge_regression,high,moderate,1046,region,,Rispana,
+ridge_regression,high,high,205,region,,Rispana,
+xgboost,low,low,1782,region,,Clement Town,
+xgboost,low,moderate,60,region,,Clement Town,
+xgboost,low,high,0,region,,Clement Town,
+xgboost,moderate,low,962,region,,Clement Town,
+xgboost,moderate,moderate,1476,region,,Clement Town,
+xgboost,moderate,high,144,region,,Clement Town,
+xgboost,high,low,0,region,,Clement Town,
+xgboost,high,moderate,101,region,,Clement Town,
+xgboost,high,high,475,region,,Clement Town,
+xgboost,low,low,645,region,,Clock Tower,
+xgboost,low,moderate,0,region,,Clock Tower,
+xgboost,low,high,0,region,,Clock Tower,
+xgboost,moderate,low,109,region,,Clock Tower,
+xgboost,moderate,moderate,1053,region,,Clock Tower,
+xgboost,moderate,high,35,region,,Clock Tower,
+xgboost,high,low,0,region,,Clock Tower,
+xgboost,high,moderate,711,region,,Clock Tower,
+xgboost,high,high,1077,region,,Clock Tower,
+xgboost,low,low,585,region,,FRI,
+xgboost,low,moderate,114,region,,FRI,
+xgboost,low,high,0,region,,FRI,
+xgboost,moderate,low,461,region,,FRI,
+xgboost,moderate,moderate,1069,region,,FRI,
+xgboost,moderate,high,90,region,,FRI,
+xgboost,high,low,0,region,,FRI,
+xgboost,high,moderate,46,region,,FRI,
+xgboost,high,high,131,region,,FRI,
+xgboost,low,low,1200,region,,ISBT,
+xgboost,low,moderate,0,region,,ISBT,
+xgboost,low,high,0,region,,ISBT,
+xgboost,moderate,low,634,region,,ISBT,
+xgboost,moderate,moderate,1624,region,,ISBT,
+xgboost,moderate,high,25,region,,ISBT,
+xgboost,high,low,0,region,,ISBT,
+xgboost,high,moderate,219,region,,ISBT,
+xgboost,high,high,1098,region,,ISBT,
+xgboost,low,low,93,region,,Rajpur,
+xgboost,low,moderate,15,region,,Rajpur,
+xgboost,low,high,0,region,,Rajpur,
+xgboost,moderate,low,360,region,,Rajpur,
+xgboost,moderate,moderate,245,region,,Rajpur,
+xgboost,moderate,high,151,region,,Rajpur,
+xgboost,high,low,0,region,,Rajpur,
+xgboost,high,moderate,0,region,,Rajpur,
+xgboost,high,high,3,region,,Rajpur,
+xgboost,low,low,663,region,,Rispana,
+xgboost,low,moderate,0,region,,Rispana,
+xgboost,low,high,0,region,,Rispana,
+xgboost,moderate,low,60,region,,Rispana,
+xgboost,moderate,moderate,1233,region,,Rispana,
+xgboost,moderate,high,78,region,,Rispana,
+xgboost,high,low,0,region,,Rispana,
+xgboost,high,moderate,161,region,,Rispana,
+xgboost,high,high,1090,region,,Rispana,
+historical_climatology,low,low,186,target_acquisition,,,2026-01-25T05:18:33.033000Z
+historical_climatology,low,moderate,0,target_acquisition,,,2026-01-25T05:18:33.033000Z
+historical_climatology,low,high,0,target_acquisition,,,2026-01-25T05:18:33.033000Z
+historical_climatology,moderate,low,12,target_acquisition,,,2026-01-25T05:18:33.033000Z
+historical_climatology,moderate,moderate,9,target_acquisition,,,2026-01-25T05:18:33.033000Z
+historical_climatology,moderate,high,0,target_acquisition,,,2026-01-25T05:18:33.033000Z
+historical_climatology,high,low,0,target_acquisition,,,2026-01-25T05:18:33.033000Z
+historical_climatology,high,moderate,0,target_acquisition,,,2026-01-25T05:18:33.033000Z
+historical_climatology,high,high,0,target_acquisition,,,2026-01-25T05:18:33.033000Z
+historical_climatology,low,low,0,target_acquisition,,,2026-02-26T05:18:27.071000Z
+historical_climatology,low,moderate,0,target_acquisition,,,2026-02-26T05:18:27.071000Z
+historical_climatology,low,high,0,target_acquisition,,,2026-02-26T05:18:27.071000Z
+historical_climatology,moderate,low,0,target_acquisition,,,2026-02-26T05:18:27.071000Z
+historical_climatology,moderate,moderate,12,target_acquisition,,,2026-02-26T05:18:27.071000Z
+historical_climatology,moderate,high,0,target_acquisition,,,2026-02-26T05:18:27.071000Z
+historical_climatology,high,low,0,target_acquisition,,,2026-02-26T05:18:27.071000Z
+historical_climatology,high,moderate,186,target_acquisition,,,2026-02-26T05:18:27.071000Z
+historical_climatology,high,high,222,target_acquisition,,,2026-02-26T05:18:27.071000Z
+historical_climatology,low,low,3675,target_acquisition,,,2026-03-06T05:18:33.697000Z
+historical_climatology,low,moderate,0,target_acquisition,,,2026-03-06T05:18:33.697000Z
+historical_climatology,low,high,0,target_acquisition,,,2026-03-06T05:18:33.697000Z
+historical_climatology,moderate,low,0,target_acquisition,,,2026-03-06T05:18:33.697000Z
+historical_climatology,moderate,moderate,0,target_acquisition,,,2026-03-06T05:18:33.697000Z
+historical_climatology,moderate,high,0,target_acquisition,,,2026-03-06T05:18:33.697000Z
+historical_climatology,high,low,0,target_acquisition,,,2026-03-06T05:18:33.697000Z
+historical_climatology,high,moderate,0,target_acquisition,,,2026-03-06T05:18:33.697000Z
+historical_climatology,high,high,0,target_acquisition,,,2026-03-06T05:18:33.697000Z
+historical_climatology,low,low,108,target_acquisition,,,2026-03-22T05:18:22.777000Z
+historical_climatology,low,moderate,0,target_acquisition,,,2026-03-22T05:18:22.777000Z
+historical_climatology,low,high,0,target_acquisition,,,2026-03-22T05:18:22.777000Z
+historical_climatology,moderate,low,0,target_acquisition,,,2026-03-22T05:18:22.777000Z
+historical_climatology,moderate,moderate,0,target_acquisition,,,2026-03-22T05:18:22.777000Z
+historical_climatology,moderate,high,0,target_acquisition,,,2026-03-22T05:18:22.777000Z
+historical_climatology,high,low,0,target_acquisition,,,2026-03-22T05:18:22.777000Z
+historical_climatology,high,moderate,0,target_acquisition,,,2026-03-22T05:18:22.777000Z
+historical_climatology,high,high,0,target_acquisition,,,2026-03-22T05:18:22.777000Z
+historical_climatology,low,low,498,target_acquisition,,,2026-04-15T05:18:01.268000Z
+historical_climatology,low,moderate,114,target_acquisition,,,2026-04-15T05:18:01.268000Z
+historical_climatology,low,high,0,target_acquisition,,,2026-04-15T05:18:01.268000Z
+historical_climatology,moderate,low,15,target_acquisition,,,2026-04-15T05:18:01.268000Z
+historical_climatology,moderate,moderate,3654,target_acquisition,,,2026-04-15T05:18:01.268000Z
+historical_climatology,moderate,high,81,target_acquisition,,,2026-04-15T05:18:01.268000Z
+historical_climatology,high,low,0,target_acquisition,,,2026-04-15T05:18:01.268000Z
+historical_climatology,high,moderate,3,target_acquisition,,,2026-04-15T05:18:01.268000Z
+historical_climatology,high,high,42,target_acquisition,,,2026-04-15T05:18:01.268000Z
+historical_climatology,low,low,381,target_acquisition,,,2026-04-23T05:18:12.588000Z
+historical_climatology,low,moderate,6,target_acquisition,,,2026-04-23T05:18:12.588000Z
+historical_climatology,low,high,0,target_acquisition,,,2026-04-23T05:18:12.588000Z
+historical_climatology,moderate,low,258,target_acquisition,,,2026-04-23T05:18:12.588000Z
+historical_climatology,moderate,moderate,3810,target_acquisition,,,2026-04-23T05:18:12.588000Z
+historical_climatology,moderate,high,18,target_acquisition,,,2026-04-23T05:18:12.588000Z
+historical_climatology,high,low,0,target_acquisition,,,2026-04-23T05:18:12.588000Z
+historical_climatology,high,moderate,477,target_acquisition,,,2026-04-23T05:18:12.588000Z
+historical_climatology,high,high,123,target_acquisition,,,2026-04-23T05:18:12.588000Z
+historical_climatology,low,low,189,target_acquisition,,,2026-05-17T05:17:34.218000Z
+historical_climatology,low,moderate,0,target_acquisition,,,2026-05-17T05:17:34.218000Z
+historical_climatology,low,high,0,target_acquisition,,,2026-05-17T05:17:34.218000Z
+historical_climatology,moderate,low,201,target_acquisition,,,2026-05-17T05:17:34.218000Z
+historical_climatology,moderate,moderate,1703,target_acquisition,,,2026-05-17T05:17:34.218000Z
+historical_climatology,moderate,high,36,target_acquisition,,,2026-05-17T05:17:34.218000Z
+historical_climatology,high,low,0,target_acquisition,,,2026-05-17T05:17:34.218000Z
+historical_climatology,high,moderate,3093,target_acquisition,,,2026-05-17T05:17:34.218000Z
+historical_climatology,high,high,966,target_acquisition,,,2026-05-17T05:17:34.218000Z
+linear_regression,low,low,156,target_acquisition,,,2026-01-25T05:18:33.033000Z
+linear_regression,low,moderate,30,target_acquisition,,,2026-01-25T05:18:33.033000Z
+linear_regression,low,high,0,target_acquisition,,,2026-01-25T05:18:33.033000Z
+linear_regression,moderate,low,7,target_acquisition,,,2026-01-25T05:18:33.033000Z
+linear_regression,moderate,moderate,14,target_acquisition,,,2026-01-25T05:18:33.033000Z
+linear_regression,moderate,high,0,target_acquisition,,,2026-01-25T05:18:33.033000Z
+linear_regression,high,low,0,target_acquisition,,,2026-01-25T05:18:33.033000Z
+linear_regression,high,moderate,0,target_acquisition,,,2026-01-25T05:18:33.033000Z
+linear_regression,high,high,0,target_acquisition,,,2026-01-25T05:18:33.033000Z
+linear_regression,low,low,0,target_acquisition,,,2026-02-26T05:18:27.071000Z
+linear_regression,low,moderate,0,target_acquisition,,,2026-02-26T05:18:27.071000Z
+linear_regression,low,high,0,target_acquisition,,,2026-02-26T05:18:27.071000Z
+linear_regression,moderate,low,0,target_acquisition,,,2026-02-26T05:18:27.071000Z
+linear_regression,moderate,moderate,12,target_acquisition,,,2026-02-26T05:18:27.071000Z
+linear_regression,moderate,high,0,target_acquisition,,,2026-02-26T05:18:27.071000Z
+linear_regression,high,low,0,target_acquisition,,,2026-02-26T05:18:27.071000Z
+linear_regression,high,moderate,286,target_acquisition,,,2026-02-26T05:18:27.071000Z
+linear_regression,high,high,122,target_acquisition,,,2026-02-26T05:18:27.071000Z
+linear_regression,low,low,3675,target_acquisition,,,2026-03-06T05:18:33.697000Z
+linear_regression,low,moderate,0,target_acquisition,,,2026-03-06T05:18:33.697000Z
+linear_regression,low,high,0,target_acquisition,,,2026-03-06T05:18:33.697000Z
+linear_regression,moderate,low,0,target_acquisition,,,2026-03-06T05:18:33.697000Z
+linear_regression,moderate,moderate,0,target_acquisition,,,2026-03-06T05:18:33.697000Z
+linear_regression,moderate,high,0,target_acquisition,,,2026-03-06T05:18:33.697000Z
+linear_regression,high,low,0,target_acquisition,,,2026-03-06T05:18:33.697000Z
+linear_regression,high,moderate,0,target_acquisition,,,2026-03-06T05:18:33.697000Z
+linear_regression,high,high,0,target_acquisition,,,2026-03-06T05:18:33.697000Z
+linear_regression,low,low,108,target_acquisition,,,2026-03-22T05:18:22.777000Z
+linear_regression,low,moderate,0,target_acquisition,,,2026-03-22T05:18:22.777000Z
+linear_regression,low,high,0,target_acquisition,,,2026-03-22T05:18:22.777000Z
+linear_regression,moderate,low,0,target_acquisition,,,2026-03-22T05:18:22.777000Z
+linear_regression,moderate,moderate,0,target_acquisition,,,2026-03-22T05:18:22.777000Z
+linear_regression,moderate,high,0,target_acquisition,,,2026-03-22T05:18:22.777000Z
+linear_regression,high,low,0,target_acquisition,,,2026-03-22T05:18:22.777000Z
+linear_regression,high,moderate,0,target_acquisition,,,2026-03-22T05:18:22.777000Z
+linear_regression,high,high,0,target_acquisition,,,2026-03-22T05:18:22.777000Z
+linear_regression,low,low,608,target_acquisition,,,2026-04-15T05:18:01.268000Z
+linear_regression,low,moderate,4,target_acquisition,,,2026-04-15T05:18:01.268000Z
+linear_regression,low,high,0,target_acquisition,,,2026-04-15T05:18:01.268000Z
+linear_regression,moderate,low,284,target_acquisition,,,2026-04-15T05:18:01.268000Z
+linear_regression,moderate,moderate,3466,target_acquisition,,,2026-04-15T05:18:01.268000Z
+linear_regression,moderate,high,0,target_acquisition,,,2026-04-15T05:18:01.268000Z
+linear_regression,high,low,0,target_acquisition,,,2026-04-15T05:18:01.268000Z
+linear_regression,high,moderate,45,target_acquisition,,,2026-04-15T05:18:01.268000Z
+linear_regression,high,high,0,target_acquisition,,,2026-04-15T05:18:01.268000Z
+linear_regression,low,low,385,target_acquisition,,,2026-04-23T05:18:12.588000Z
+linear_regression,low,moderate,2,target_acquisition,,,2026-04-23T05:18:12.588000Z
+linear_regression,low,high,0,target_acquisition,,,2026-04-23T05:18:12.588000Z
+linear_regression,moderate,low,311,target_acquisition,,,2026-04-23T05:18:12.588000Z
+linear_regression,moderate,moderate,3775,target_acquisition,,,2026-04-23T05:18:12.588000Z
+linear_regression,moderate,high,0,target_acquisition,,,2026-04-23T05:18:12.588000Z
+linear_regression,high,low,0,target_acquisition,,,2026-04-23T05:18:12.588000Z
+linear_regression,high,moderate,600,target_acquisition,,,2026-04-23T05:18:12.588000Z
+linear_regression,high,high,0,target_acquisition,,,2026-04-23T05:18:12.588000Z
+linear_regression,low,low,28,target_acquisition,,,2026-05-17T05:17:34.218000Z
+linear_regression,low,moderate,161,target_acquisition,,,2026-05-17T05:17:34.218000Z
+linear_regression,low,high,0,target_acquisition,,,2026-05-17T05:17:34.218000Z
+linear_regression,moderate,low,13,target_acquisition,,,2026-05-17T05:17:34.218000Z
+linear_regression,moderate,moderate,1927,target_acquisition,,,2026-05-17T05:17:34.218000Z
+linear_regression,moderate,high,0,target_acquisition,,,2026-05-17T05:17:34.218000Z
+linear_regression,high,low,0,target_acquisition,,,2026-05-17T05:17:34.218000Z
+linear_regression,high,moderate,3457,target_acquisition,,,2026-05-17T05:17:34.218000Z
+linear_regression,high,high,602,target_acquisition,,,2026-05-17T05:17:34.218000Z
+persistence,low,low,186,target_acquisition,,,2026-01-25T05:18:33.033000Z
+persistence,low,moderate,0,target_acquisition,,,2026-01-25T05:18:33.033000Z
+persistence,low,high,0,target_acquisition,,,2026-01-25T05:18:33.033000Z
+persistence,moderate,low,21,target_acquisition,,,2026-01-25T05:18:33.033000Z
+persistence,moderate,moderate,0,target_acquisition,,,2026-01-25T05:18:33.033000Z
+persistence,moderate,high,0,target_acquisition,,,2026-01-25T05:18:33.033000Z
+persistence,high,low,0,target_acquisition,,,2026-01-25T05:18:33.033000Z
+persistence,high,moderate,0,target_acquisition,,,2026-01-25T05:18:33.033000Z
+persistence,high,high,0,target_acquisition,,,2026-01-25T05:18:33.033000Z
+persistence,low,low,0,target_acquisition,,,2026-02-26T05:18:27.071000Z
+persistence,low,moderate,0,target_acquisition,,,2026-02-26T05:18:27.071000Z
+persistence,low,high,0,target_acquisition,,,2026-02-26T05:18:27.071000Z
+persistence,moderate,low,12,target_acquisition,,,2026-02-26T05:18:27.071000Z
+persistence,moderate,moderate,0,target_acquisition,,,2026-02-26T05:18:27.071000Z
+persistence,moderate,high,0,target_acquisition,,,2026-02-26T05:18:27.071000Z
+persistence,high,low,408,target_acquisition,,,2026-02-26T05:18:27.071000Z
+persistence,high,moderate,0,target_acquisition,,,2026-02-26T05:18:27.071000Z
+persistence,high,high,0,target_acquisition,,,2026-02-26T05:18:27.071000Z
+persistence,low,low,3675,target_acquisition,,,2026-03-06T05:18:33.697000Z
+persistence,low,moderate,0,target_acquisition,,,2026-03-06T05:18:33.697000Z
+persistence,low,high,0,target_acquisition,,,2026-03-06T05:18:33.697000Z
+persistence,moderate,low,0,target_acquisition,,,2026-03-06T05:18:33.697000Z
+persistence,moderate,moderate,0,target_acquisition,,,2026-03-06T05:18:33.697000Z
+persistence,moderate,high,0,target_acquisition,,,2026-03-06T05:18:33.697000Z
+persistence,high,low,0,target_acquisition,,,2026-03-06T05:18:33.697000Z
+persistence,high,moderate,0,target_acquisition,,,2026-03-06T05:18:33.697000Z
+persistence,high,high,0,target_acquisition,,,2026-03-06T05:18:33.697000Z
+persistence,low,low,108,target_acquisition,,,2026-03-22T05:18:22.777000Z
+persistence,low,moderate,0,target_acquisition,,,2026-03-22T05:18:22.777000Z
+persistence,low,high,0,target_acquisition,,,2026-03-22T05:18:22.777000Z
+persistence,moderate,low,0,target_acquisition,,,2026-03-22T05:18:22.777000Z
+persistence,moderate,moderate,0,target_acquisition,,,2026-03-22T05:18:22.777000Z
+persistence,moderate,high,0,target_acquisition,,,2026-03-22T05:18:22.777000Z
+persistence,high,low,0,target_acquisition,,,2026-03-22T05:18:22.777000Z
+persistence,high,moderate,0,target_acquisition,,,2026-03-22T05:18:22.777000Z
+persistence,high,high,0,target_acquisition,,,2026-03-22T05:18:22.777000Z
+persistence,low,low,612,target_acquisition,,,2026-04-15T05:18:01.268000Z
+persistence,low,moderate,0,target_acquisition,,,2026-04-15T05:18:01.268000Z
+persistence,low,high,0,target_acquisition,,,2026-04-15T05:18:01.268000Z
+persistence,moderate,low,3750,target_acquisition,,,2026-04-15T05:18:01.268000Z
+persistence,moderate,moderate,0,target_acquisition,,,2026-04-15T05:18:01.268000Z
+persistence,moderate,high,0,target_acquisition,,,2026-04-15T05:18:01.268000Z
+persistence,high,low,45,target_acquisition,,,2026-04-15T05:18:01.268000Z
+persistence,high,moderate,0,target_acquisition,,,2026-04-15T05:18:01.268000Z
+persistence,high,high,0,target_acquisition,,,2026-04-15T05:18:01.268000Z
+persistence,low,low,387,target_acquisition,,,2026-04-23T05:18:12.588000Z
+persistence,low,moderate,0,target_acquisition,,,2026-04-23T05:18:12.588000Z
+persistence,low,high,0,target_acquisition,,,2026-04-23T05:18:12.588000Z
+persistence,moderate,low,4086,target_acquisition,,,2026-04-23T05:18:12.588000Z
+persistence,moderate,moderate,0,target_acquisition,,,2026-04-23T05:18:12.588000Z
+persistence,moderate,high,0,target_acquisition,,,2026-04-23T05:18:12.588000Z
+persistence,high,low,600,target_acquisition,,,2026-04-23T05:18:12.588000Z
+persistence,high,moderate,0,target_acquisition,,,2026-04-23T05:18:12.588000Z
+persistence,high,high,0,target_acquisition,,,2026-04-23T05:18:12.588000Z
+persistence,low,low,189,target_acquisition,,,2026-05-17T05:17:34.218000Z
+persistence,low,moderate,0,target_acquisition,,,2026-05-17T05:17:34.218000Z
+persistence,low,high,0,target_acquisition,,,2026-05-17T05:17:34.218000Z
+persistence,moderate,low,309,target_acquisition,,,2026-05-17T05:17:34.218000Z
+persistence,moderate,moderate,1628,target_acquisition,,,2026-05-17T05:17:34.218000Z
+persistence,moderate,high,3,target_acquisition,,,2026-05-17T05:17:34.218000Z
+persistence,high,low,0,target_acquisition,,,2026-05-17T05:17:34.218000Z
+persistence,high,moderate,3318,target_acquisition,,,2026-05-17T05:17:34.218000Z
+persistence,high,high,741,target_acquisition,,,2026-05-17T05:17:34.218000Z
+random_forest,low,low,186,target_acquisition,,,2026-01-25T05:18:33.033000Z
+random_forest,low,moderate,0,target_acquisition,,,2026-01-25T05:18:33.033000Z
+random_forest,low,high,0,target_acquisition,,,2026-01-25T05:18:33.033000Z
+random_forest,moderate,low,21,target_acquisition,,,2026-01-25T05:18:33.033000Z
+random_forest,moderate,moderate,0,target_acquisition,,,2026-01-25T05:18:33.033000Z
+random_forest,moderate,high,0,target_acquisition,,,2026-01-25T05:18:33.033000Z
+random_forest,high,low,0,target_acquisition,,,2026-01-25T05:18:33.033000Z
+random_forest,high,moderate,0,target_acquisition,,,2026-01-25T05:18:33.033000Z
+random_forest,high,high,0,target_acquisition,,,2026-01-25T05:18:33.033000Z
+random_forest,low,low,0,target_acquisition,,,2026-02-26T05:18:27.071000Z
+random_forest,low,moderate,0,target_acquisition,,,2026-02-26T05:18:27.071000Z
+random_forest,low,high,0,target_acquisition,,,2026-02-26T05:18:27.071000Z
+random_forest,moderate,low,0,target_acquisition,,,2026-02-26T05:18:27.071000Z
+random_forest,moderate,moderate,8,target_acquisition,,,2026-02-26T05:18:27.071000Z
+random_forest,moderate,high,4,target_acquisition,,,2026-02-26T05:18:27.071000Z
+random_forest,high,low,0,target_acquisition,,,2026-02-26T05:18:27.071000Z
+random_forest,high,moderate,272,target_acquisition,,,2026-02-26T05:18:27.071000Z
+random_forest,high,high,136,target_acquisition,,,2026-02-26T05:18:27.071000Z
+random_forest,low,low,3675,target_acquisition,,,2026-03-06T05:18:33.697000Z
+random_forest,low,moderate,0,target_acquisition,,,2026-03-06T05:18:33.697000Z
+random_forest,low,high,0,target_acquisition,,,2026-03-06T05:18:33.697000Z
+random_forest,moderate,low,0,target_acquisition,,,2026-03-06T05:18:33.697000Z
+random_forest,moderate,moderate,0,target_acquisition,,,2026-03-06T05:18:33.697000Z
+random_forest,moderate,high,0,target_acquisition,,,2026-03-06T05:18:33.697000Z
+random_forest,high,low,0,target_acquisition,,,2026-03-06T05:18:33.697000Z
+random_forest,high,moderate,0,target_acquisition,,,2026-03-06T05:18:33.697000Z
+random_forest,high,high,0,target_acquisition,,,2026-03-06T05:18:33.697000Z
+random_forest,low,low,108,target_acquisition,,,2026-03-22T05:18:22.777000Z
+random_forest,low,moderate,0,target_acquisition,,,2026-03-22T05:18:22.777000Z
+random_forest,low,high,0,target_acquisition,,,2026-03-22T05:18:22.777000Z
+random_forest,moderate,low,0,target_acquisition,,,2026-03-22T05:18:22.777000Z
+random_forest,moderate,moderate,0,target_acquisition,,,2026-03-22T05:18:22.777000Z
+random_forest,moderate,high,0,target_acquisition,,,2026-03-22T05:18:22.777000Z
+random_forest,high,low,0,target_acquisition,,,2026-03-22T05:18:22.777000Z
+random_forest,high,moderate,0,target_acquisition,,,2026-03-22T05:18:22.777000Z
+random_forest,high,high,0,target_acquisition,,,2026-03-22T05:18:22.777000Z
+random_forest,low,low,602,target_acquisition,,,2026-04-15T05:18:01.268000Z
+random_forest,low,moderate,10,target_acquisition,,,2026-04-15T05:18:01.268000Z
+random_forest,low,high,0,target_acquisition,,,2026-04-15T05:18:01.268000Z
+random_forest,moderate,low,1224,target_acquisition,,,2026-04-15T05:18:01.268000Z
+random_forest,moderate,moderate,2526,target_acquisition,,,2026-04-15T05:18:01.268000Z
+random_forest,moderate,high,0,target_acquisition,,,2026-04-15T05:18:01.268000Z
+random_forest,high,low,0,target_acquisition,,,2026-04-15T05:18:01.268000Z
+random_forest,high,moderate,45,target_acquisition,,,2026-04-15T05:18:01.268000Z
+random_forest,high,high,0,target_acquisition,,,2026-04-15T05:18:01.268000Z
+random_forest,low,low,387,target_acquisition,,,2026-04-23T05:18:12.588000Z
+random_forest,low,moderate,0,target_acquisition,,,2026-04-23T05:18:12.588000Z
+random_forest,low,high,0,target_acquisition,,,2026-04-23T05:18:12.588000Z
+random_forest,moderate,low,2971,target_acquisition,,,2026-04-23T05:18:12.588000Z
+random_forest,moderate,moderate,1115,target_acquisition,,,2026-04-23T05:18:12.588000Z
+random_forest,moderate,high,0,target_acquisition,,,2026-04-23T05:18:12.588000Z
+random_forest,high,low,126,target_acquisition,,,2026-04-23T05:18:12.588000Z
+random_forest,high,moderate,474,target_acquisition,,,2026-04-23T05:18:12.588000Z
+random_forest,high,high,0,target_acquisition,,,2026-04-23T05:18:12.588000Z
+random_forest,low,low,0,target_acquisition,,,2026-05-17T05:17:34.218000Z
+random_forest,low,moderate,189,target_acquisition,,,2026-05-17T05:17:34.218000Z
+random_forest,low,high,0,target_acquisition,,,2026-05-17T05:17:34.218000Z
+random_forest,moderate,low,0,target_acquisition,,,2026-05-17T05:17:34.218000Z
+random_forest,moderate,moderate,1818,target_acquisition,,,2026-05-17T05:17:34.218000Z
+random_forest,moderate,high,122,target_acquisition,,,2026-05-17T05:17:34.218000Z
+random_forest,high,low,0,target_acquisition,,,2026-05-17T05:17:34.218000Z
+random_forest,high,moderate,2225,target_acquisition,,,2026-05-17T05:17:34.218000Z
+random_forest,high,high,1834,target_acquisition,,,2026-05-17T05:17:34.218000Z
+ridge_regression,low,low,157,target_acquisition,,,2026-01-25T05:18:33.033000Z
+ridge_regression,low,moderate,29,target_acquisition,,,2026-01-25T05:18:33.033000Z
+ridge_regression,low,high,0,target_acquisition,,,2026-01-25T05:18:33.033000Z
+ridge_regression,moderate,low,7,target_acquisition,,,2026-01-25T05:18:33.033000Z
+ridge_regression,moderate,moderate,14,target_acquisition,,,2026-01-25T05:18:33.033000Z
+ridge_regression,moderate,high,0,target_acquisition,,,2026-01-25T05:18:33.033000Z
+ridge_regression,high,low,0,target_acquisition,,,2026-01-25T05:18:33.033000Z
+ridge_regression,high,moderate,0,target_acquisition,,,2026-01-25T05:18:33.033000Z
+ridge_regression,high,high,0,target_acquisition,,,2026-01-25T05:18:33.033000Z
+ridge_regression,low,low,0,target_acquisition,,,2026-02-26T05:18:27.071000Z
+ridge_regression,low,moderate,0,target_acquisition,,,2026-02-26T05:18:27.071000Z
+ridge_regression,low,high,0,target_acquisition,,,2026-02-26T05:18:27.071000Z
+ridge_regression,moderate,low,0,target_acquisition,,,2026-02-26T05:18:27.071000Z
+ridge_regression,moderate,moderate,12,target_acquisition,,,2026-02-26T05:18:27.071000Z
+ridge_regression,moderate,high,0,target_acquisition,,,2026-02-26T05:18:27.071000Z
+ridge_regression,high,low,0,target_acquisition,,,2026-02-26T05:18:27.071000Z
+ridge_regression,high,moderate,292,target_acquisition,,,2026-02-26T05:18:27.071000Z
+ridge_regression,high,high,116,target_acquisition,,,2026-02-26T05:18:27.071000Z
+ridge_regression,low,low,3675,target_acquisition,,,2026-03-06T05:18:33.697000Z
+ridge_regression,low,moderate,0,target_acquisition,,,2026-03-06T05:18:33.697000Z
+ridge_regression,low,high,0,target_acquisition,,,2026-03-06T05:18:33.697000Z
+ridge_regression,moderate,low,0,target_acquisition,,,2026-03-06T05:18:33.697000Z
+ridge_regression,moderate,moderate,0,target_acquisition,,,2026-03-06T05:18:33.697000Z
+ridge_regression,moderate,high,0,target_acquisition,,,2026-03-06T05:18:33.697000Z
+ridge_regression,high,low,0,target_acquisition,,,2026-03-06T05:18:33.697000Z
+ridge_regression,high,moderate,0,target_acquisition,,,2026-03-06T05:18:33.697000Z
+ridge_regression,high,high,0,target_acquisition,,,2026-03-06T05:18:33.697000Z
+ridge_regression,low,low,108,target_acquisition,,,2026-03-22T05:18:22.777000Z
+ridge_regression,low,moderate,0,target_acquisition,,,2026-03-22T05:18:22.777000Z
+ridge_regression,low,high,0,target_acquisition,,,2026-03-22T05:18:22.777000Z
+ridge_regression,moderate,low,0,target_acquisition,,,2026-03-22T05:18:22.777000Z
+ridge_regression,moderate,moderate,0,target_acquisition,,,2026-03-22T05:18:22.777000Z
+ridge_regression,moderate,high,0,target_acquisition,,,2026-03-22T05:18:22.777000Z
+ridge_regression,high,low,0,target_acquisition,,,2026-03-22T05:18:22.777000Z
+ridge_regression,high,moderate,0,target_acquisition,,,2026-03-22T05:18:22.777000Z
+ridge_regression,high,high,0,target_acquisition,,,2026-03-22T05:18:22.777000Z
+ridge_regression,low,low,606,target_acquisition,,,2026-04-15T05:18:01.268000Z
+ridge_regression,low,moderate,6,target_acquisition,,,2026-04-15T05:18:01.268000Z
+ridge_regression,low,high,0,target_acquisition,,,2026-04-15T05:18:01.268000Z
+ridge_regression,moderate,low,284,target_acquisition,,,2026-04-15T05:18:01.268000Z
+ridge_regression,moderate,moderate,3466,target_acquisition,,,2026-04-15T05:18:01.268000Z
+ridge_regression,moderate,high,0,target_acquisition,,,2026-04-15T05:18:01.268000Z
+ridge_regression,high,low,0,target_acquisition,,,2026-04-15T05:18:01.268000Z
+ridge_regression,high,moderate,45,target_acquisition,,,2026-04-15T05:18:01.268000Z
+ridge_regression,high,high,0,target_acquisition,,,2026-04-15T05:18:01.268000Z
+ridge_regression,low,low,385,target_acquisition,,,2026-04-23T05:18:12.588000Z
+ridge_regression,low,moderate,2,target_acquisition,,,2026-04-23T05:18:12.588000Z
+ridge_regression,low,high,0,target_acquisition,,,2026-04-23T05:18:12.588000Z
+ridge_regression,moderate,low,348,target_acquisition,,,2026-04-23T05:18:12.588000Z
+ridge_regression,moderate,moderate,3738,target_acquisition,,,2026-04-23T05:18:12.588000Z
+ridge_regression,moderate,high,0,target_acquisition,,,2026-04-23T05:18:12.588000Z
+ridge_regression,high,low,0,target_acquisition,,,2026-04-23T05:18:12.588000Z
+ridge_regression,high,moderate,600,target_acquisition,,,2026-04-23T05:18:12.588000Z
+ridge_regression,high,high,0,target_acquisition,,,2026-04-23T05:18:12.588000Z
+ridge_regression,low,low,27,target_acquisition,,,2026-05-17T05:17:34.218000Z
+ridge_regression,low,moderate,162,target_acquisition,,,2026-05-17T05:17:34.218000Z
+ridge_regression,low,high,0,target_acquisition,,,2026-05-17T05:17:34.218000Z
+ridge_regression,moderate,low,8,target_acquisition,,,2026-05-17T05:17:34.218000Z
+ridge_regression,moderate,moderate,1931,target_acquisition,,,2026-05-17T05:17:34.218000Z
+ridge_regression,moderate,high,1,target_acquisition,,,2026-05-17T05:17:34.218000Z
+ridge_regression,high,low,0,target_acquisition,,,2026-05-17T05:17:34.218000Z
+ridge_regression,high,moderate,3449,target_acquisition,,,2026-05-17T05:17:34.218000Z
+ridge_regression,high,high,610,target_acquisition,,,2026-05-17T05:17:34.218000Z
+xgboost,low,low,186,target_acquisition,,,2026-01-25T05:18:33.033000Z
+xgboost,low,moderate,0,target_acquisition,,,2026-01-25T05:18:33.033000Z
+xgboost,low,high,0,target_acquisition,,,2026-01-25T05:18:33.033000Z
+xgboost,moderate,low,19,target_acquisition,,,2026-01-25T05:18:33.033000Z
+xgboost,moderate,moderate,2,target_acquisition,,,2026-01-25T05:18:33.033000Z
+xgboost,moderate,high,0,target_acquisition,,,2026-01-25T05:18:33.033000Z
+xgboost,high,low,0,target_acquisition,,,2026-01-25T05:18:33.033000Z
+xgboost,high,moderate,0,target_acquisition,,,2026-01-25T05:18:33.033000Z
+xgboost,high,high,0,target_acquisition,,,2026-01-25T05:18:33.033000Z
+xgboost,low,low,0,target_acquisition,,,2026-02-26T05:18:27.071000Z
+xgboost,low,moderate,0,target_acquisition,,,2026-02-26T05:18:27.071000Z
+xgboost,low,high,0,target_acquisition,,,2026-02-26T05:18:27.071000Z
+xgboost,moderate,low,0,target_acquisition,,,2026-02-26T05:18:27.071000Z
+xgboost,moderate,moderate,12,target_acquisition,,,2026-02-26T05:18:27.071000Z
+xgboost,moderate,high,0,target_acquisition,,,2026-02-26T05:18:27.071000Z
+xgboost,high,low,0,target_acquisition,,,2026-02-26T05:18:27.071000Z
+xgboost,high,moderate,398,target_acquisition,,,2026-02-26T05:18:27.071000Z
+xgboost,high,high,10,target_acquisition,,,2026-02-26T05:18:27.071000Z
+xgboost,low,low,3675,target_acquisition,,,2026-03-06T05:18:33.697000Z
+xgboost,low,moderate,0,target_acquisition,,,2026-03-06T05:18:33.697000Z
+xgboost,low,high,0,target_acquisition,,,2026-03-06T05:18:33.697000Z
+xgboost,moderate,low,0,target_acquisition,,,2026-03-06T05:18:33.697000Z
+xgboost,moderate,moderate,0,target_acquisition,,,2026-03-06T05:18:33.697000Z
+xgboost,moderate,high,0,target_acquisition,,,2026-03-06T05:18:33.697000Z
+xgboost,high,low,0,target_acquisition,,,2026-03-06T05:18:33.697000Z
+xgboost,high,moderate,0,target_acquisition,,,2026-03-06T05:18:33.697000Z
+xgboost,high,high,0,target_acquisition,,,2026-03-06T05:18:33.697000Z
+xgboost,low,low,108,target_acquisition,,,2026-03-22T05:18:22.777000Z
+xgboost,low,moderate,0,target_acquisition,,,2026-03-22T05:18:22.777000Z
+xgboost,low,high,0,target_acquisition,,,2026-03-22T05:18:22.777000Z
+xgboost,moderate,low,0,target_acquisition,,,2026-03-22T05:18:22.777000Z
+xgboost,moderate,moderate,0,target_acquisition,,,2026-03-22T05:18:22.777000Z
+xgboost,moderate,high,0,target_acquisition,,,2026-03-22T05:18:22.777000Z
+xgboost,high,low,0,target_acquisition,,,2026-03-22T05:18:22.777000Z
+xgboost,high,moderate,0,target_acquisition,,,2026-03-22T05:18:22.777000Z
+xgboost,high,high,0,target_acquisition,,,2026-03-22T05:18:22.777000Z
+xgboost,low,low,612,target_acquisition,,,2026-04-15T05:18:01.268000Z
+xgboost,low,moderate,0,target_acquisition,,,2026-04-15T05:18:01.268000Z
+xgboost,low,high,0,target_acquisition,,,2026-04-15T05:18:01.268000Z
+xgboost,moderate,low,1178,target_acquisition,,,2026-04-15T05:18:01.268000Z
+xgboost,moderate,moderate,2572,target_acquisition,,,2026-04-15T05:18:01.268000Z
+xgboost,moderate,high,0,target_acquisition,,,2026-04-15T05:18:01.268000Z
+xgboost,high,low,0,target_acquisition,,,2026-04-15T05:18:01.268000Z
+xgboost,high,moderate,45,target_acquisition,,,2026-04-15T05:18:01.268000Z
+xgboost,high,high,0,target_acquisition,,,2026-04-15T05:18:01.268000Z
+xgboost,low,low,387,target_acquisition,,,2026-04-23T05:18:12.588000Z
+xgboost,low,moderate,0,target_acquisition,,,2026-04-23T05:18:12.588000Z
+xgboost,low,high,0,target_acquisition,,,2026-04-23T05:18:12.588000Z
+xgboost,moderate,low,1389,target_acquisition,,,2026-04-23T05:18:12.588000Z
+xgboost,moderate,moderate,2697,target_acquisition,,,2026-04-23T05:18:12.588000Z
+xgboost,moderate,high,0,target_acquisition,,,2026-04-23T05:18:12.588000Z
+xgboost,high,low,0,target_acquisition,,,2026-04-23T05:18:12.588000Z
+xgboost,high,moderate,600,target_acquisition,,,2026-04-23T05:18:12.588000Z
+xgboost,high,high,0,target_acquisition,,,2026-04-23T05:18:12.588000Z
+xgboost,low,low,0,target_acquisition,,,2026-05-17T05:17:34.218000Z
+xgboost,low,moderate,189,target_acquisition,,,2026-05-17T05:17:34.218000Z
+xgboost,low,high,0,target_acquisition,,,2026-05-17T05:17:34.218000Z
+xgboost,moderate,low,0,target_acquisition,,,2026-05-17T05:17:34.218000Z
+xgboost,moderate,moderate,1417,target_acquisition,,,2026-05-17T05:17:34.218000Z
+xgboost,moderate,high,523,target_acquisition,,,2026-05-17T05:17:34.218000Z
+xgboost,high,low,0,target_acquisition,,,2026-05-17T05:17:34.218000Z
+xgboost,high,moderate,195,target_acquisition,,,2026-05-17T05:17:34.218000Z
+xgboost,high,high,3864,target_acquisition,,,2026-05-17T05:17:34.218000Z

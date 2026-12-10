@@ -2,7 +2,7 @@
 
 **Status: implemented and integration-tested, Application Phase 1B.** OpenAPI is served at `/openapi.json`; frontend examples are in `data/demo/backend_v1/`. Forecast endpoints return `Archived validation forecast demonstration`. Actual LST is retrospective and is never an inference input. The test split is excluded.
 
-Implementation uses `/api/v1`. Route groups cover health/readiness, project, geometry, forecasts, vegetation, historical analysis, model analytics, and archived inference. See `reports/app_phase1b/api_endpoint_inventory.md` for methods and status. Responses use `{status,data,metadata}`, except standard GeoJSON and saved model metric documents. Errors use `{status:"error",error:{code,message,details?}}`. Query timestamps are timezone-aware and exact. Key paths include `/api/v1/forecasts/map` and `/api/v1/inference/archived`.
+Implementation uses `/api/v1`. Route groups cover health/readiness, project, geometry, forecasts, vegetation, historical analysis, model analytics, archived inference, and Heat Risk. See `reports/heat_risk_v1/openapi.json` for the generated live schema. Responses use `{status,data,metadata}`, except standard GeoJSON and saved model metric documents. Errors use `{status:"error",error:{code,message,details?}}`. Query timestamps are timezone-aware and exact. Key paths include `/api/v1/forecasts/map`, `/api/v1/heat-risk/map`, and `/api/v1/inference/archived`.
 
 Current genuine example combination: `Clement Town`, `2026-05-17T05:17:34.218000+00:00`, 24 h, Ridge; 400/400 cells (100.0% coverage). Example grid `G100_2105_33510` with predicted LST 36.7784792941494 °C. The eight authoritative GeoJSON files are now available under `data/app/v1/geometry/` and passed local spatial and prediction-join validation.
 
@@ -31,6 +31,20 @@ Current genuine example combination: `Clement Town`, `2026-05-17T05:17:34.218000
 | GET | /api/models/{model_id}/metrics | Metrics for known model | model_id | metrics, cohort, limitations | models/model_comparison.json | ID allowlist | 404 unknown ID | 1 day |
 | GET | /api/models/{model_id}/feature-importance | Existing model-specific explainability | model_id | importance_type and named features | models/feature_importance.json | no cross-scale comparison or causal wording | 200 unavailable if no valid source | 1 day |
 | POST | /api/inference/archived | Re-run approved archived validation record with trained model | {record_id, model_id} | {record_id, model_id, predicted_LST_Celsius, mode} | inference.py + approved validation feature parquet | record ID must exist in validation; model ID allowlisted; actual is not input; never accepts paths | 400 bad input; 404 unknown record/model; 503 model not loaded | Do not cache POST by default |
+
+### Heat Risk v1 endpoints
+
+Heat Risk classifications are calculated from regression-predicted Landsat LST and the frozen seasonal historical thresholds. They are relative surface heat categories, not validated human-health predictions. Every forecast selection is an exact archived validation combination; the test split is not served.
+
+| Method | Path | Purpose | Query/body | Response and bounds |
+|---|---|---|---|---|
+| GET | /api/v1/heat-risk/thresholds | Frozen seasonal thresholds, cutoff and support | none | Four seasons including explicit unsupported seasons |
+| GET | /api/v1/heat-risk/availability | Actual available region/model/horizon/acquisition combinations | region?, model?, horizon_hours? | Observed combinations only; no Cartesian-product inference |
+| GET | /api/v1/heat-risk/map | Per-grid categories, thresholds, coverage and retrospective fields | region, model, horizon_hours, target_acquisition_time_utc, issue? | At most 400 assigned grid cells, keyed by the authoritative `grid_id`; geometry is fetched separately |
+| GET | /api/v1/heat-risk/summary | Reconciled category totals, denominator definitions and LST range | same selection as map | No cell rows; percentages explicitly distinguish classified cells from all assigned cells |
+| GET | /api/v1/heat-risk/grid/{grid_id} | Minimal category/LST/NDVI fields plus expandable technical detail | same selection as map | One verified grid; actuals and errors are marked retrospective |
+| GET | /api/v1/heat-risk/metrics | Validation metrics by scope | scope, model?, region?, horizon?, target?, limit≤200, offset? | Overall, horizon, region, acquisition or acquisition-balanced |
+| GET | /api/v1/heat-risk/confusion-matrix | Validation confusion counts | scope, model?, region?, horizon?, target? | Fixed 3×3 category cells for selected grouping |
 
 ## Common response rules
 

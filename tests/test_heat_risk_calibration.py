@@ -64,6 +64,23 @@ def test_support_gate_returns_unavailable_for_unsupported_seasons():
         assert pd.isna(row.p50_celsius) and pd.isna(row.p90_celsius)
 
 
+def test_acquisition_weighting_prevents_one_large_scene_from_domination():
+    rows = []
+    times = [pd.Timestamp(f"2024-04-{day:02d}T05:00:00Z") for day in range(1, 6)]
+    for grid_i in range(500):
+        rows.append({"grid_id": f"dense-{grid_i}", "region_name": "FRI", "acquisition_time": times[0],
+                     "available_at": times[0]+pd.Timedelta(hours=1), "season": "MAM", "LST_Celsius": 0.0})
+    for acq_i, value in enumerate((10.0, 20.0, 30.0, 40.0), start=1):
+        rows.append({"grid_id": f"sparse-{acq_i}", "region_name": "FRI", "acquisition_time": times[acq_i],
+                     "available_at": times[acq_i]+pd.Timedelta(hours=1), "season": "MAM", "LST_Celsius": value})
+    thresholds, support, _ = calibrate_seasons(pd.DataFrame(rows))
+    mam = thresholds.set_index("season").loc["MAM"]
+    assert support["seasons"]["MAM"]["distinct_acquisitions"] == 5
+    assert mam.p50_celsius == 20.0
+    assert mam.p90_celsius == 40.0
+    assert mam.unweighted_p50_diagnostic_celsius == 0.0
+
+
 def test_cutoff_comes_from_frozen_validation_issue_metadata(tmp_path):
     path = tmp_path / "split.csv"
     pd.DataFrame([

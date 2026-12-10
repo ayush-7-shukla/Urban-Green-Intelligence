@@ -1,0 +1,30 @@
+{
+  "methodology_version": "heat-risk-v1.0.0",
+  "threshold_manifest_sha256": "e52f8d8a2a458ffa4489cacf177ae73e342143879b93960be11c406d2507ee7c",
+  "source_prediction_artifact": "data/app/v1/forecasting/archived_validation_predictions.parquet",
+  "source_prediction_sha256": "795e1908879bf4cf5a2e01de6ea956d8852404afb2310f398c67f9bb696472fb",
+  "source_partition_verified": "all rows explicitly marked validation; no test rows or targets loaded",
+  "derived_artifact": "data/app/heat_risk_v1/archived_validation_classifications.parquet",
+  "derived_sha256": "2b2aec96f615c83ff06ebf3821c8033c70de663a6296cdd93a3dc54ea38a5885",
+  "record_count": 120468,
+  "unique_model_record_keys": 120468,
+  "unique_target_acquisitions": 7,
+  "unique_grid_ids": 2194,
+  "unmatched_authoritative_geometry_ids": 0,
+  "category_rows": {
+    "moderate": 62347,
+    "low": 47945,
+    "high": 10176
+  },
+  "observed_category_rows": {
+    "moderate": 58854,
+    "low": 30942,
+    "high": 30672
+  },
+  "classification_status_rows": {
+    "available": 120468
+  },
+  "zero_division_policy": "Undefined precision/recall/F1 values are null when their denominator/support is zero. Macro precision averages defined classes; macro recall averages classes with observed support; macro F1 averages classes with actual or predicted support. Balanced accuracy averages recalls only over classes present in observed labels.",
+  "acquisition_balancing": "Compute each model's metrics separately for each target acquisition, then report the unweighted mean across acquisitions; rows/horizons/grids within each acquisition do not increase its metric weight.",
+  "held_out_test_accessed": false
+}

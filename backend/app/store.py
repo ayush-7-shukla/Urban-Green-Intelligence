@@ -9,6 +9,7 @@ import pandas as pd
 import pyarrow.parquet as pq
 from .config import Settings, settings
 from .errors import APIError, unavailable
+from src.heat_risk.classifier import thresholds_from_manifest
 
 log=logging.getLogger(__name__)
 
@@ -66,6 +67,10 @@ class DataStore:
                 self.manifest=json.loads(self.config.manifest_path.read_text(encoding="utf-8"))
                 if self.manifest.get("artifact_count")!=len(self.manifest.get("artifacts",[])): missing.append("manifest schema")
             missing.extend(k for k in required if not self.path(k).is_file())
+            heat_manifest_path=self.config.heat_risk_root/"classification_manifest.json"
+            heat_predictions_path=self.config.heat_risk_root/"archived_validation_classifications.parquet"
+            if not heat_manifest_path.is_file(): missing.append("heat-risk thresholds")
+            if not heat_predictions_path.is_file(): missing.append("heat-risk validation classifications")
             if not missing:
                 summary=self.read_json("summary"); regions=self.read_json("region_catalog"); av=self.read_json("availability")
                 registry=self.read_json("registry"); combo=av.get("combinations",[])
@@ -75,12 +80,24 @@ class DataStore:
                 # Validate small Parquet schemas only; no model or historical partition is loaded.
                 pred_cols=pq.ParquetFile(self.path("predictions")).schema.names
                 if not {"record_id","grid_id","model_name","target_acquisition_time","forecast_issue_time","predicted_LST_Celsius","actual_LST_Celsius"}.issubset(pred_cols): missing.append("forecast schema")
+                if heat_manifest_path.is_file() and heat_predictions_path.is_file():
+                    heat_manifest=json.loads(heat_manifest_path.read_text(encoding="utf-8"))
+                    thresholds_from_manifest(heat_manifest)
+                    eval_manifest_path=self.config.project_root/"reports/heat_risk_v1/classification_evaluation_manifest.json"
+                    if not eval_manifest_path.is_file(): missing.append("heat-risk evaluation manifest")
+                    else:
+                        eval_manifest=json.loads(eval_manifest_path.read_text(encoding="utf-8"))
+                        if eval_manifest.get("held_out_test_accessed") is not False: missing.append("heat-risk test-isolation metadata")
+                        if int(eval_manifest.get("record_count",-1)) != pq.ParquetFile(heat_predictions_path).metadata.num_rows: missing.append("heat-risk classification row count")
+                    heat_cols=pq.ParquetFile(heat_predictions_path).schema.names
+                    if not {"record_id","grid_id","model_name","target_acquisition_time","forecast_issue_time","forecast_horizon_hours","season","predicted_category","observed_category","classification_status","p50_celsius","p90_celsius"}.issubset(heat_cols): missing.append("heat-risk classification schema")
             status="ready" if not missing else "not_ready"
             self.startup_result={"status":status,"manifest_available":self.config.manifest_path.is_file(),
                 "required_artifacts_available":not any(x for x in missing if x in required),"missing_requirements":missing,
                 "geometry_available":self.path("regions").is_file() and self.path("grid").is_file(),
                 "forecast_available":self.path("predictions").is_file(),"vegetation_available":self.path("vegetation_dates").is_file(),
                 "historical_available":self.path("lst_acquisition").is_file() and self.path("veg_acquisition").is_file(),
+                "heat_risk_available":heat_predictions_path.is_file() and heat_manifest_path.is_file(),
                 "model_analytics_available":self.path("comparison").is_file() and self.path("features").is_file(),
                 "inference_artifacts_available":self.inference_artifacts_available(),"manifest_artifact_count":(self.manifest or {}).get("artifact_count")}
         except Exception as exc:
@@ -88,7 +105,7 @@ class DataStore:
             self.startup_result={"status":"not_ready","manifest_available":self.config.manifest_path.is_file(),
                 "required_artifacts_available":False,"missing_requirements":["artifact metadata could not be validated"],
                 "geometry_available":False,"forecast_available":False,"vegetation_available":False,
-                "historical_available":False,"model_analytics_available":False,"inference_artifacts_available":False}
+                "historical_available":False,"heat_risk_available":False,"model_analytics_available":False,"inference_artifacts_available":False}
         return self.startup_result
 
     def inference_artifacts_available(self):
@@ -140,6 +157,47 @@ class DataStore:
             raise unavailable("FORECAST_DATA_INVALID","Archived forecast data could not be validated.") from exc
 
     def availability_rows(self): return self.read_json("availability").get("combinations",[])
+
+    @lru_cache(maxsize=1)
+    def heat_risk_manifest(self):
+        p=self.config.heat_risk_root/"classification_manifest.json"
+        try:
+            manifest=json.loads(p.read_text(encoding="utf-8"))
+            thresholds_from_manifest(manifest)
+            return manifest
+        except Exception as exc:
+            log.exception("Heat-risk threshold manifest unavailable or invalid")
+            raise unavailable("HEAT_RISK_THRESHOLDS_INVALID","Frozen heat-risk thresholds could not be validated.") from exc
+
+    @lru_cache(maxsize=1)
+    def heat_risk_frame(self):
+        p=self.config.heat_risk_root/"archived_validation_classifications.parquet"
+        try:
+            frame=pd.read_parquet(p)
+            required={"record_id","grid_id","region_name","model_name","target_acquisition_time","forecast_issue_time",
+              "forecast_horizon_hours","season","predicted_category","observed_category","classification_status","p50_celsius","p90_celsius"}
+            if not required.issubset(frame.columns): raise ValueError("classification artifact schema is incomplete")
+            if frame.duplicated(["model_name","record_id"]).any(): raise ValueError("model-record key is not unique")
+            if frame.predicted_category.isna().any() or frame.observed_category.isna().any(): raise ValueError("category values may not be null; use no_data")
+            for col in ["forecast_issue_time","target_acquisition_time"]:
+                frame[f"__{col}"]=pd.to_datetime(frame[col],utc=True,errors="coerce")
+            if frame[["__forecast_issue_time","__target_acquisition_time"]].isna().any().any(): raise ValueError("invalid forecast/acquisition timestamps")
+            return frame
+        except Exception as exc:
+            log.exception("Heat-risk classification artifact invalid")
+            raise unavailable("HEAT_RISK_DATA_INVALID","Archived heat-risk classifications could not be validated.") from exc
+
+    def heat_risk_metrics(self,kind:str):
+        names={"overall":"classification_metrics.csv","horizon":"classification_metrics_by_horizon.csv","region":"classification_metrics_by_region.csv","acquisition":"classification_metrics_by_acquisition.csv","acquisition_balanced":"classification_metrics_acquisition_balanced.csv"}
+        if kind not in names: raise APIError(400,"INVALID_METRIC_SCOPE","Requested heat-risk metric scope is invalid.")
+        p=self.config.project_root/"reports/heat_risk_v1"/names[kind]
+        if not p.is_file(): raise unavailable("HEAT_RISK_METRICS_UNAVAILABLE","Heat-risk classification metrics are unavailable.")
+        return pd.read_csv(p)
+
+    def heat_risk_confusion(self):
+        p=self.config.project_root/"reports/heat_risk_v1/classification_confusion_matrices.csv"
+        if not p.is_file(): raise unavailable("HEAT_RISK_METRICS_UNAVAILABLE","Heat-risk confusion matrices are unavailable.")
+        return pd.read_csv(p)
 
     def model_registry(self): return self.read_json("registry").get("models",[])
 

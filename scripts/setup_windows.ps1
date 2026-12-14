@@ -82,9 +82,10 @@ try {
 
 Expand-Archive -LiteralPath $RuntimeZipPath -DestinationPath $ProjectRoot -Force
 if (-not (Test-Path $ManifestPath -PathType Leaf)) { throw "Missing extracted manifest: $ManifestPath" }
-$EmbeddedManifestHash = (Get-FileHash -LiteralPath $ManifestPath -Algorithm SHA256).Hash.ToLowerInvariant()
-$BundledManifestHash = (Get-FileHash -LiteralPath $PackageManifestPath -Algorithm SHA256).Hash.ToLowerInvariant()
-if ($EmbeddedManifestHash -ne $BundledManifestHash) { throw 'Embedded artifact manifest differs from runtime_package manifest.' }
+$EmbeddedManifest = Get-Content -LiteralPath $ManifestPath -Raw | ConvertFrom-Json
+$EmbeddedCanonical = ConvertTo-Json -InputObject $EmbeddedManifest -Depth 100 -Compress
+$BundledCanonical = ConvertTo-Json -InputObject $Manifest -Depth 100 -Compress
+if ($EmbeddedCanonical -cne $BundledCanonical) { throw 'Embedded artifact manifest differs from runtime_package manifest.' }
 foreach ($Artifact in $Manifest.artifacts) {
     $RelativePath = [string]$Artifact.path
     if ($RelativePath -match '(^|[\\/])(UGI_Test|test_partition)([\\/]|$)' -or $RelativePath -match '^data[\\/]final[\\/]') {

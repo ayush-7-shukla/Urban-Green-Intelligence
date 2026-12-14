@@ -2,6 +2,17 @@
 
 A reproducible, quality-controlled data pipeline for vegetation monitoring and clear-sky daytime Landsat land surface temperature analysis in six Dehradun study regions. Historical collection, final dataset preparation, ML Phase 1 and ML Phase 2 direct-model optimization are complete. Phase 2 used train-only rolling-origin selection and external validation; the held-out test partition remains locked and unevaluated.
 
+## Run the application on Windows
+
+```powershell
+git clone --branch feature/heat-risk-minimal-ui --single-branch https://github.com/ayush-7-shukla/Urban-Green-Intelligence.git
+Set-Location .\Urban-Green-Intelligence
+.\scripts\setup_windows.ps1
+.\scripts\start_app.ps1
+```
+
+Setup extracts the checksummed runtime package already bundled in `runtime_package/`, installs the Python lockfile and frontend dependencies, and verifies artifact hashes. The dashboard opens at `http://127.0.0.1:5173`. See [TEAM_SETUP_GUIDE.md](TEAM_SETUP_GUIDE.md) for requirements and troubleshooting. The destination repository is currently public.
+
 ## Environment
 
 ```powershell
